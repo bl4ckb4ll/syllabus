@@ -1,5 +1,7 @@
 # MIT history major
 
+[Follow-up](../follow-up/mit/README.md) adds 54 reading records from older syllabi for timetable-confirmed 2025–26 choices. It also documents the separate dated Three Kingdoms listing.
+
 The archived 2025–26 Bachelor of Science in History has eleven departmental slots. Seven are electives chosen with the major advisor. They must span at least two regions, a pre-1700 subject and a modern subject. The other four are a 21H.3xx seminar distinct from 21H.390, the required methods course 21H.390, a pre-thesis tutorial and the thesis. Methods and thesis supply the two communication-intensive subjects. The chart assigns 126–132 units to the major. [Degree chart](https://catalog.mit.edu/archive/2025-2026/degree-charts/history-course-21h/) · [Subject descriptions](https://catalog.mit.edu/archive/2025-2026/subjects/21h/)
 
 ## One possible set of readings

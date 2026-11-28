@@ -1,5 +1,7 @@
 # Yale College History
 
+[Follow-up](../follow-up/yale/README.md) adds 78 dated reading records while leaving the 2007–11 path at six of ten taught sections.
+
 Six of ten classroom courses on the reconstructed 2007–11 path have public book lists and meeting schedules. They name 53 distinct books or book sources in specific assignments. Three further titles have optional or background status. Four classroom reading lists are missing. The final two terms of the 12-term major are an independently researched senior essay.
 
 The six courses are France since 1871, The Civil War and Reconstruction Era, European Civilization, Early Modern England, The American Revolution, and Epidemics in Western Society. All fall between autumn 2007 and spring 2010. The path also includes Colonial Latin America, East Asia 500 to the Present, History of the Sunbelt, and Revolutionary Change in Twentieth-Century Latin America. Those four have contemporary catalog entries. Public syllabi for those particular sections remain unlocated. The catalog gives no universal bibliography for the student's senior essay. Course availability, regional designations and seminar status come from the bulletins for the corresponding academic years. The path is an example curriculum, without an individual transcript or verification of enrollment, timetabling of discussion sections, or approval by an adviser. [Historical requirements](https://bulletin.yale.edu/sites/default/files/ycps-2009-2010.pdf#page=370)

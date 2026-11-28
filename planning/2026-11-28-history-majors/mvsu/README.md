@@ -6,6 +6,8 @@ Six of seven named HI courses have book evidence. Including HI 361 as one exampl
 
 The two Turnipseed surveys use a single combined volume: the first assigns chapters 1–15, the second chapters 16–31. Rueber's section of the first survey specifies a different edition and volume. HI 490 separately lists recommended methods books and assigns excerpts from some of them on dated meetings. It also requires students to choose research and book-review material. Those choices cannot be recovered from a common class list.
 
+[Follow-up searches](../follow-up/mvsu/README.md) verified additional elective section identities and found a book excerpt reproduced in the research seminar’s review directions. The HI 432 reading list remains open.
+
 Evidence comes from the public university PDFs indexed for the original URLs. On recheck the departmental index served a website restoration notice, and direct file access from the research host returned HTTP 403 on the sample PDF. No original-PDF digest is asserted here. The older undated department curriculum page uses HI 315. The contemporaneous catalog and 2018 syllabi both specify HI 215.
 
 [2017–19 undergraduate catalog, History program and academic map](https://www.mvsu.edu/sites/default/files/mvsu_undergraduate_catalog_-_2017-2019_1-29-18_pdf.pdf) · [Department archive](https://www.mvsu.edu/syllabi-7)

@@ -1,6 +1,6 @@
 # A 36-credit Miami University history major
 
-Each of the 12 requirement slots has a Fall 2026 syllabus. These 42 named works include packet and sourcebook excerpts. Additional chapter citations, individual research and regional attribution are documented in the [course notes](README.md).
+Each of the 12 requirement slots has a Fall 2026 syllabus. These 44 named works include packet and sourcebook excerpts. Additional chapter citations, individual research and regional attribution are documented in the [course notes](README.md).
 
 ## HST 197 A · World History to 1500 · 100-level choice
 
@@ -27,6 +27,7 @@ Each of the 12 requirement slots has a Fall 2026 syllabus. These 42 named works 
 | Eckhardt Fuchs, Tokushi Kasahara, and Sven Saaler | A New Modern History of East Asia | Selections across weeks 3–15 |
 | Aizawa Seishisai | Shinron (New Theses) | Excerpts, 1825 |
 | Fukuzawa Yukichi | The Autobiography of Fukuzawa Yukichi | Excerpts |
+| John H. Miller | Modern East Asia: An Introductory History | Introduction and chapter 1; edition unspecified |
 
 [Section syllabus](https://syllabus.miamioh.edu/api2/doc-html/f181ktwyf)
 
@@ -116,6 +117,7 @@ Each of the 12 requirement slots has a Fall 2026 syllabus. These 42 named works 
 | Daina Ramey Berry and Kali Nicole Gross | A Black Women’s History of the United States | Selections from textbook, including chapters 4–5, 7–8 and 10 and conclusion |
 | Brenda Stevenson | The Contested Murder of Latasha Harlins | Week 13 |
 | Tera Hunter | To ’Joy My Freedom | Weeks 6–9 |
+| Alexis Wells-Oghoghomeh | The Souls of Womenfolk: The Religious Cultures of Enslaved Women in the Lower South | Chapter 4, The Birth and Death of Souls; edition unspecified |
 
 [Section syllabus](https://syllabus.miamioh.edu/api2/doc-html/sqztdqmzx)
 

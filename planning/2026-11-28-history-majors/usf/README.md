@@ -1,5 +1,7 @@
 # University of South Florida • History B.A.
 
+The [2026–27 Fuse transfer follow-up](../follow-up/usf/README.md) fills 9 of 10 printed major slots plus two admission courses and adds a named book from LAH 3200’s schedule. The section counts below describe the initial index.
+
 ## What a student reads
 
 In fall 2026, Larissa Kopytoff’s Historical Methods & Materials section assigned three entire books. They were John H. Arnold’s *History: A Very Short Introduction*, Arlette Farge’s *The Allure of the Archives*, and Trevor R. Getz and Liz Clarke’s *Abina and the Important Men* (third edition). In the same course number, Kyle Burke assigned Andrew Kirk’s graphic history *Doom Towns*, chapters of *The Information-Literate Historian*, and a chapter on reading a historical monograph from *How History Is Made*. Each student needs one methods section. [Kopytoff syllabus](https://usf.simplesyllabus.com/api2/doc-html/yybr7q50h/Fall-2026-HIS-3002-%28AC-HTY%29-601-Historical-Methods-Materials) · [Burke syllabus](https://usf.simplesyllabus.com/api2/doc-html/ykxj9rubg/Fall-2026-HIS-3002-%28AC-HTY%29-001-Historical-Methods-Materials) · [USF history advising](https://www.usf.edu/arts-sciences/departments/history/undergraduate/contact-us.aspx)
