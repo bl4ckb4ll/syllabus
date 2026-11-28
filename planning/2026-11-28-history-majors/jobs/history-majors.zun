@@ -1,0 +1,23 @@
+Blackball Syllabus • History majors
+Repository: bl4ckb4ll/syllabus
+Intake: planning/2026-11-28-history-majors/
+Starting main: b9cb6a92503475068abd5ddf0aa063498814797e
+Read the intake on research/history-major-books-2026-11-28 or its merged successor. Record the revision inspected. The two Sun Ultra passes have written results in jobs/sun-archive.md and jobs/sun-path.md. The prompts below can be rerun as evidence changes.
+
+SUN ULTRA 1 — Audit what the public archive covers.
+Start with each school's institutional catalog and public syllabus index. Reconcile exact term and section identifiers against an independent registrar roster. Count duplicates, cross-listings, missing sections and variants. Look for books in weekly schedules and packet citations. At Yale use the actual terms, instructors and cross-listings for the four missing taught courses. Save queries, dates, source locators and missing results. Emit an Earth job for each recoverable section and a dependent Moon job.
+
+EARTH 1 — Find the Mississippi History syllabus.
+Find Micah Rueber's spring 2018 MVSU HI 432-01, CRN 20134. The offering is documented in mvsu/banner-crosswalk.tsv. Search the department archive and public archived copies by instructor, term and CRN. Accept a section-matched syllabus or assigned reading schedule. Record the titles, roles, portions, edition and locator. If the search yields only the catalog or roster, log the attempt and leave the bibliography open.
+
+MOON 1 — Update the MVSU path.
+Use Earth 1's verified revision and section matches. Add supported readings to the section and book tables, then recalculate the seven named core courses and the thirteen HI slots independently. Retain the missing electives and individual research. A roster-only match adds zero book rows.
+
+SUN ULTRA 2 — Test whether the example fits the degree.
+Check the cohort rules, credits, terms, seminar prerequisites, distribution and timetable of each proposed path. Distinguish a feasible sequence from a one-term illustration and from examples spanning catalog years. Confirm abbreviated titles against the assigned passage and an identifiable edition. Report the changed counts and emit specific Earth and Moon jobs for the remaining gaps.
+
+EARTH 2 — Recover MIT's Three Kingdoms seminar.
+Find Emma Teng's fall 2025 21H.352J syllabus through its cross-listings in jobs/sun-path.md. Match instructor, term and actual assigned readings. Record book, week, extent, language variant and stable source. Check the subject against the 2025–26 seminar rule. If only a subject description survives, preserve it as offering evidence.
+
+MOON 2 — Add the MIT seminar variant.
+After Earth 2 supplies verified book and meeting rows at a named revision, add them as a dated alternative. Keep 21H.336's historical reading list intact. Recount assigned, optional and parallel-language volumes separately. Leave both individualized research slots visible.
