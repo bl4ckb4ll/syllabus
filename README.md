@@ -12,6 +12,8 @@ The repository is a bookshelf. Canonical books, papers, and other assigned readi
 
 `where would I read this and who would I read it with/` is a provenance and navigation view. Institutions, departments, courses, instructors, and terms point back to those canonical entries with symbolic links instead of duplicated files.
 
+[History majors and their books](planning/2026-11-28-history-majors/README.md) pairs public syllabi with degree requirements at ten institutions. Start with the course-by-course reading lists for Grinnell, Florida State, and Miami University.
+
 ## First corpus: philosophy at Florida State University
 
 The first target is the reading corpus represented by an FSU philosophy degree: the books, papers, and other texts actually assigned in FSU philosophy courses that make up a plausible complete philosophy-major path.

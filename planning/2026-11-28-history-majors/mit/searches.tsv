@@ -1,0 +1,7 @@
+date	surface	query_or_path	result_used
+2026-11-28	public web search	site:catalog.mit.edu degree chart history course 21H electives tutorial MIT History major 21H.390 Historical methods	Current degree chart led to dated archived chart and matching subject descriptions
+2026-11-28	public web search	site:ocw.mit.edu "Theories and Methods in the Study of History" readings 21H.390	21H.390 fall 2022 reading schedule
+2026-11-28	MIT catalog	/archive/2025-2026/subjects/21h/ and /archive/2025-2026/degree-charts/history-course-21h/	Verified departmental rules and nine distinct subject codes plus thesis and tutorial
+2026-11-28	MIT OCW	/sitemap.xml select loc containing /courses/21h-	81 course-level sitemap entries; nine selected by undergraduate subject identity and illustrative geographical balance
+2026-11-28	MIT OCW	follow the nine schedule and syllabus URLs in course-path.tsv	Sixteen standard syllabus/readings addresses plus two variant schedule names (readingsandvideos for 165 and readings-and-videos for 266); addresses recorded individually
+2026-11-28	public web search	MIT 21H.THT History Pre-Thesis Tutorial 21H.THU history thesis syllabus readings MIT history thesis handbook bibliography	Catalog describes individual research; no common book assignments established in this search

@@ -1,0 +1,44 @@
+Blackball Syllabus • History majors
+Repository: bl4ckb4ll/syllabus
+Intake: planning/2026-11-28-history-majors/
+Starting main: b9cb6a92503475068abd5ddf0aa063498814797e
+Read the intake on research/history-major-books-2026-11-28 or its merged successor. Record the revision inspected. The two Sun Ultra passes have written results in jobs/sun-archive.md and jobs/sun-path.md. Follow-up findings and their search receipts are in follow-up/README.md. The prompts below can be rerun as evidence changes.
+
+SUN ULTRA 1 — Audit what the public archive covers.
+Start with each school's institutional catalog and public syllabus index. Reconcile exact term and section identifiers against an independent registrar roster. Count duplicates, cross-listings, missing sections and variants. Look for books in weekly schedules and packet citations. At Yale use the actual terms, instructors and cross-listings for the four missing taught courses. Save queries, dates, source locators and missing results. Emit an Earth job for each recoverable section and a dependent Moon job.
+
+EARTH 1 — Find the Mississippi History syllabus.
+Find Micah Rueber's spring 2018 MVSU HI 432-01, CRN 20134. The offering is documented in mvsu/banner-crosswalk.tsv. Search the department archive and public archived copies by instructor, term and CRN. Accept a section-matched syllabus or assigned reading schedule. Record the titles, roles, portions, edition and locator. If the search yields only the catalog or roster, log the attempt and leave the bibliography open.
+
+MOON 1 — Update the MVSU path.
+Use Earth 1's verified revision and section matches. Add supported readings to the section and book tables, then recalculate the seven named core courses and the thirteen HI slots independently. Retain the missing electives and individual research. A roster-only match adds zero book rows.
+
+SUN ULTRA 2 — Test whether the example fits the degree.
+Check the cohort rules, credits, terms, seminar prerequisites, distribution and timetable of each proposed path. Distinguish a feasible sequence from a one-term illustration and from examples spanning catalog years. Confirm abbreviated titles against the assigned passage and an identifiable edition. Report the changed counts and emit specific Earth and Moon jobs for the remaining gaps.
+
+EARTH 2 — Recover MIT's Three Kingdoms seminar.
+Find Emma Teng's fall 2025 21H.352J syllabus through its cross-listings in jobs/sun-path.md. Match instructor, term and actual assigned readings. Record book, week, extent, language variant and stable source. Check the subject against the 2025–26 seminar rule. If only a subject description survives, preserve it as offering evidence.
+
+MOON 2 — Add the MIT seminar variant.
+After Earth 2 supplies verified book and meeting rows at a named revision, add them as a dated alternative. Keep 21H.336's historical reading list intact. Recount assigned, optional and parallel-language volumes separately. Leave both individualized research slots visible.
+
+SUN ULTRA 3 — Reconcile the courses most likely to change path completeness.
+Results and dated search receipts: third-pass/README.md. The cohort catalog now backs Grinnell's eight-course sample. Yale has a recent conditional Global path. USF, Miami, Chicago, MIT and Ole Miss retain the specific missing evidence named below. Run each Earth job against the pinned intake revision, then run its dependent Moon check.
+
+EARTH 3A — Resolve the Miami and USF historical-period slots.
+For Miami, recover one exact-term syllabus and assigned calendar from the pre-1500 list in third-pass/miami/README.md, or an official term-specific designation for HST 270O or 360A. For USF, locate a readable copy of the precise 2026–27 Fuse requirement and the entry catalog or registrar designation for a qualifying 1000-level history elective. Retrieve the syllabus for that exact offering.
+
+MOON 3A — Apply only the documented degree-slot evidence.
+Check course number, section, timing, credit and attribute against the relevant authority. Update the two example paths independently. An availability flag, plausible topic or incomplete roster cannot close a degree slot.
+
+EARTH 3B — Check the modern Yale Global example.
+Start at third-pass/yale/recent-global-path.tsv. Seek term-specific department or registrar documentation on the two non-HIST approvals, eligible geographic designations, second preindustrial course, the 2025 departmental seminar designation and the Summer 2024 travel seminar meeting time. Search for a final reading schedule for the Summer 2024 travel course or a schedule-compatible published replacement.
+
+MOON 3B — Recount Yale classroom and thesis credit.
+Confirm no meeting-time conflicts, ten distinct taught courses, five regions, two preindustrial courses, two qualifying departmental seminars and two senior-essay credits. Keep any draft or unknown approvals visible. Verify the historical 2007–11 path separately.
+
+EARTH 3C — Recover required-method and capstone reading evidence.
+For Chicago, seek a dated HIST 29803 class reading schedule. For Ole Miss, seek a dated HIST 4940 or HIST 4980 course reading calendar and the official 2026–27 major designations. For MIT, start with the dated 21H.134J and 21H.343J offerings in third-pass/mit/README.md. For MVSU, keep the two exact HI 432 sections separate from the Fall 2026 Ole Miss transfer equivalent.
+
+MOON 3C — Update the book index and denominators.
+Count syllabus-backed, planned, bookstore-adopted and student-selected research evidence with their own statuses. Accept only named sources with course/section identity and locators. Recheck cohort rules and meeting conflicts before closing a path. A no-purchase result or published research bibliography cannot establish a class assignment.

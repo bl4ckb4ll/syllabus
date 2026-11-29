@@ -1,0 +1,5 @@
+checked_utc_date	source	search_or_locator	result	sha256_if_downloaded
+2026-11-28	https://syllabus.miamioh.edu/api2/doc-library-search?subject_name=History&page=0&page_size=500	Exact subject_name=History	0 of 0	5ab9f19ad583924aee83edc5a669ed3d4f429f53f84da2e93322212492ace5f8
+2026-11-28	https://syllabus.miamioh.edu/api2/doc-library-search?subject_name=HST&page=0&page_size=500	Exact subject_name=HST	49 of 49 across terms; see sections.tsv	9fd44e0640162049538b6d1992ef08a0ced58268132cbf1b014f5a70d933b6cf
+2026-11-28	https://bulletin.miamioh.edu/arts-science/history-ba/	History BA, Program Requirements, geographical and period requirements	2026–27 rules	
+2026-11-28	https://miamioh.edu/academic-affairs/faculty-resources/sb1-faculty/public-syllabus-faq-miami.html	Institutional public syllabus posting and entrypoint	Public syllabus library	

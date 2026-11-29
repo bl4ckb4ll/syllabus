@@ -1,0 +1,6 @@
+capture_key	request_url	effective_url	http_status_or_error	bytes	sha256
+euro1-au15	https://home.uchicago.edu/~rfulton/Autumn%202015%20EuroCiv%20I%20Syllabus	https://home.uchicago.edu/~rfulton/Autumn%202015%20EuroCiv%20I%20Syllabus	200	56633	33775d49858a9f5f6d2194de39e28ab1c640fc3b2ea9ce75fbbd506be06fe967
+euro2-wi16	https://home.uchicago.edu/~rfulton/Winter%202016%20EuroCiv%20II%20Syllabus	https://home.uchicago.edu/~rfulton/Winter%202016%20EuroCiv%20II%20Syllabus	200	62108	372de5afe6d888a52819728b7c8334c0eb06c6ab06f69ad14882f87dd90f97ed
+animals-sp15	https://animalsinthemiddleages.blogspot.com/p/syllabus-2015.html	https://animalsinthemiddleages.blogspot.com/p/syllabus-2015.html	200	99764	2da159d5e68c722a15ee08d020630a07403882e00e76f2deca885536bf1995b9
+registrar-au15	https://timeschedules.uchicago.edu/view.php?dept=HIST&term=464	https://timeschedules.uchicago.edu/view.php?dept=HIST&term=464	200	433851	4bb7f03ca58a17d5b8c2a0d75c752a9820a28f8e91d7740566d42f0d71e758d6
+registrar-wi16	https://timeschedules.uchicago.edu/view.php?dept=HIST&term=465	https://timeschedules.uchicago.edu/view.php?dept=HIST&term=465	200	494720	5ed6dbd1e8eae018809e12f182fe177ac04b1004c401a6455bf0eae5cf202ffb
