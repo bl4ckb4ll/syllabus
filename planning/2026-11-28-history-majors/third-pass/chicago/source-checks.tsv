@@ -1,0 +1,21 @@
+capture_key	request_url	effective_url	http_status_or_error	bytes	sha256
+hist29619	https://guides.lib.uchicago.edu/HIST29619	https://guides.lib.uchicago.edu/HIST29619	200	49399	c72d08256369932c1e9cb614b4e494f78839036c0089b4d17bace42d8af858de
+hist29607	https://guides.lib.uchicago.edu/HIPS26207	https://guides.lib.uchicago.edu/HIPS26207	404		
+hist29632	https://guides.lib.uchicago.edu/hist29632	https://guides.lib.uchicago.edu/hist29632	200	55672	5f1a69f541404893185e850915981e41721423252de6442b77d7cb67b0c8369c
+hist29679	https://guides.lib.uchicago.edu/hist29679	https://guides.lib.uchicago.edu/hist29679	200	53030	f0f37c85ac2a78d073420d60d3e1499cb0004645fb0d859abcb3d724f8759785
+hist29670	https://guides.lib.uchicago.edu/HIST29670	https://guides.lib.uchicago.edu/HIST29670	200	52204	7b1c51ccef24c57519a4d3b0529335d37943a83a78093cfeeac51b970ded44d8
+hist29660	https://guides.lib.uchicago.edu/southsince1865	https://guides.lib.uchicago.edu/southsince1865	200	55141	fe1ad1e19248370a17285bbdc33e5c39a5330429ed614a59fb529794bb7cf9b5
+hist29625	https://guides.lib.uchicago.edu/europeanfamily	https://guides.lib.uchicago.edu/europeanfamily	200	53926	8071909e78e65b8ed7f3b0b73cd21c5a0beac7858a5822d4ee3262cf4844872b
+history-guides	https://guides.lib.uchicago.edu/history/guides	https://guides.lib.uchicago.edu/history/guides	200	61293	cbeda9ff1be052ada542a97f7054ba25b0f23563672f8759292ba687032de325
+uchicago-bookstore	https://uchicago.bncollege.com/course-material/course-finder	https://uchicago.bncollege.com/closed-site	200	107474	0bb1f1f8f944136ccbb8891fe4e16ac4e202f54b1afecd2ca3e2c5a5ed1acfcd
+teaching-archive	https://teachingdatabase.humanrights.uconn.edu/browse-all-syllabi/	https://teachingdatabase.humanrights.uconn.edu/browse-all-syllabi/	200	137725	2e61eb26e7be1169c13265633182851bf93c0c2ee49c3aa82b5e7f9fdd0a2d1f
+fulton	https://home.uchicago.edu/~rfulton/	https://home.uchicago.edu/~rfulton/	200	54964	d649696c3745664f757e1e848270179512ed9785c84895cc798b0a6ac1bb05be
+fultonfiction	https://home.uchicago.edu/~rfulton/Writing%20Historical%20Fiction.htm	https://home.uchicago.edu/~rfulton/Writing%20Historical%20Fiction.htm	200	61410	08d216c1dda097b6a5d2bbb0079f244ba977108b6bfe3aa9519e0a62922b8e1a
+catalog-2014-15	https://www.classes.cs.uchicago.edu/archive/2015/winter/12200-1/new.collegecatalog.uchicago.edu/thecollege/history/index.html	https://www.classes.cs.uchicago.edu/archive/2015/winter/12200-1/new.collegecatalog.uchicago.edu/thecollege/history/index.html	503		
+catalog-2018-19	https://collegecatalog.uchicago.edu/thecollege/archives/2018-2019/history/	https://collegecatalog.uchicago.edu/thecollege/archives/2018-2019/history/	503		
+catalog2019-alt	https://www.uchicago.edu/sites/collegecatalog.uchicago.edu/files/uploads/2018-2019-uchicago-catalog.pdf	https://www.uchicago.edu/sites/collegecatalog.uchicago.edu/files/uploads/2018-2019-uchicago-catalog.pdf	404		
+follett	https://www.bkstr.com/uchicagostore/shop/textbooks-and-course-materials	https://www.bkstr.com/uchicagostore/shop/textbooks-and-course-materials	200	30744	0788c3c80ab30001806b23c6947d8878394486866a85930242fe30a714bea055
+fulton-religion-sp19	https://home.uchicago.edu/~rfulton/Religion%20and%20History.pdf	https://home.uchicago.edu/~rfulton/Religion%20and%20History.pdf	200	98721	e120a460f8119b401f15d12720efc743714cbf2c90c44d50bdece47619d8004c
+fulton-alt-wi23	https://home.uchicago.edu/~rfulton/Alt-History.pdf	https://home.uchicago.edu/~rfulton/Alt-History.pdf	200	467676	c2771696e5ae2e10ea6169da9ed465c23fbdde6e220dc15477a87d4693ade89e
+fulton-medhist-au25	https://home.uchicago.edu/~rfulton/Studying%20Medieval%20History.pdf	https://home.uchicago.edu/~rfulton/Studying%20Medieval%20History.pdf	200	1506408	01429350c70a063484afad26bed2b079717aaf6627282494c86662a1e7688929
+spring15-registrar	https://timeschedules.uchicago.edu/view.php?dept=HIST&term=462	https://timeschedules.uchicago.edu/view.php?dept=HIST&term=462	200	511508	f4d6894e026fd0de4360a22a3195b14480ea761c3988bfae28f27ba0b0f25cc5

@@ -1,0 +1,12 @@
+subject_query_batch	selected_course_sections	results_url	http_status	bytes	sha256
+4	3320 001 | 3340 001 | 3490 001 | 3520 001 | 3600 001	https://ole-miss.bncollege.com/course-material-listing-page?bypassCustomerAdoptions=true	200	150093	be6894582562dfc50801b6e5c9d4765f83ee8df70abf9cd1aec00cea3039f148
+2	1600 001 | 1700 001 | 1800 001 | 1990 001 | 3010 001	https://ole-miss.bncollege.com/course-material-listing-page?bypassCustomerAdoptions=true	200	150091	8b04867d2f8a1aef8e177fc8c8996aa718a0a82cbd637ba7e2a306a16ce0eef4
+1	1200 001 | 1210 002 | 1300 001 | 1310 001 | 1500 001	https://ole-miss.bncollege.com/course-material-listing-page?bypassCustomerAdoptions=true	200	150099	3b08a8af7053782aa25a20cae6512a7bf6d025a829497a459677fd6e84c9f0d3
+3	3080 001 | 3120 001 | 3200 001 | 3260 002 | 3310 N01	https://ole-miss.bncollege.com/course-material-listing-page?bypassCustomerAdoptions=true	200	150087	251f3eb7b28b17a43753a2562bca75543f34f21f4aa7758ab4be51b04686edbd
+5	3610 01 | 3620 001 | 3680 001 | 3710 001 | 3750 001	https://ole-miss.bncollege.com/course-material-listing-page?bypassCustomerAdoptions=true	200	150094	8083305cdeb77c5d30d9774a72a4e6dd56c665d19da719f306fadd4a68a67fb5
+7	4090 001 | 4140 001 | 4150 0D1 | 4180 001 | 4200 001	https://ole-miss.bncollege.com/course-material-listing-page?bypassCustomerAdoptions=true	200	150093	8dd5b0f2d7ecc14b4c3af558ecd95f1cc9ba942674c80776871fa96bcc6dc6cf
+8	4220 0D1 | 4240 001 | 4250 N01 | 4320 N01 | 4370 001	https://ole-miss.bncollege.com/course-material-listing-page?bypassCustomerAdoptions=true	200	150091	ad72c60502ae269eb24cfc3b9201c05446df743064938a08136105214b0bf9a5
+6	3760 N01 | 3800 001 | 3810 001 | 4050 001 | 4060 001	https://ole-miss.bncollege.com/course-material-listing-page?bypassCustomerAdoptions=true	200	150089	574a1bd6edf349258dbac125363dca5606cd2705b5e8599433e2dcd2bb45f1d0
+10	4810 001 | 4910 001 | 4920 002 | 4930 001 | 4940 001	https://ole-miss.bncollege.com/course-material-listing-page?bypassCustomerAdoptions=true	200	150093	0d8f86137572b33152d1e64906024e5e8dae5d83e6aac802108c6f76e0408793
+11	4980 001 | 4990 001	https://ole-miss.bncollege.com/course-material-listing-page?bypassCustomerAdoptions=true	200	149357	f0f94e9412a6c0eae8a1a8eabd906285feccf731b0bcfcd80853359422b1e1fd
+9	4500 N01 | 4510 001 | 4520 N01 | 4600 001 | 4720 N01	https://ole-miss.bncollege.com/course-material-listing-page?bypassCustomerAdoptions=true	200	150087	a61e0b0a79bfa94cf9c572ebac2892b9340ecdb61871b9b107dfd7f6b23a765b

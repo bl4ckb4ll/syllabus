@@ -1,0 +1,4 @@
+observed_utc	request_key	url	status	bytes	sha256
+2026-11-29T01:53:02.575213+00:00	149017	https://campusstore.miamioh.edu/include/get-course-levels-options?format=json&s=149017&startlevel=1&c1=&c2=&c3=	200	2	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+2026-11-29T01:53:05.788073+00:00	149018	https://campusstore.miamioh.edu/include/get-course-levels-options?format=json&s=149018&startlevel=1&c1=&c2=&c3=	200	2	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+2026-11-29T01:53:08.682338+00:00	150061	https://campusstore.miamioh.edu/include/get-course-levels-options?format=json&s=150061&startlevel=1&c1=&c2=&c3=	200	2	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945

@@ -1,5 +1,7 @@
 # Additional history reading lists
 
+[Third-pass findings](../third-pass/README.md) update this second-pass snapshot and its counts.
+
 The second pass adds 310 reading records at six of the ten institutions. The book index now has 1,332 records. A record links a specific offering to an assigned or listed book, an excerpt’s source volume, or a separately identified primary work. Different sections can share the same book.
 
 | Institution | Added records | Coverage gained |

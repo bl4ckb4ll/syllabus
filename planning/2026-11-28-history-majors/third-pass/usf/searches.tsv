@@ -1,0 +1,10 @@
+target	request	observation
+Term populations	https://usf.simplesyllabus.com/api2/doc-library-search?search=AC.HTY&page=1&page_size=500	160 found, including Fall 2026 (81), Spring 2027 (59), and Summer 2026 (20). See sections.tsv for the 39 inspected undergraduate documents.
+Degree catalog	https://www.usf.edu/undergrad/faculty/undergrad-catalog.aspx	Academic affairs links to catalog catoid 23.
+Degree catalog	https://catalog.usf.edu/index.php?catoid=23	HTTP 403 on direct request.
+Degree program endpoint	https://catalog.usf.edu/preview_program.php?catoid=23	HTTP 403 on direct request.
+Degree catalog alternate	https://usf.catalog.acalog.com/index.php?catoid=23	HTTP 403.
+Bibliographic check	https://uncpress.org/9781469655123/an-intimate-economy/	Publisher identifies the tentative Finley reading.
+Bibliographic check	https://muse.jhu.edu/book/138324	Publisher record identifies the tentative Blanton reading.
+Bibliographic check	https://www2.archivists.org/usingarchives	Archival association identifies author and form of the scheduled methods guide.
+Degree catalog archive	https://index.commoncrawl.org/collinfo.json	Five CDX preview_program.php prefix requests across 2025–51 and 2026–34/39/43/47 returned HTTP 503. No archive-coverage finding follows.

@@ -1,0 +1,7 @@
+# Miami pre-1500 follow-up
+
+The worked History B.A. path has readings for all twelve example courses. The History department publishes a separate pre-1500 list. It includes HST 241, 243, 246, 313, 315, 324, 346, 353, 371, and 452. Its list does not resolve HST 270O Ancient Greece or HST 360A Pompeii. Both are dated topic syllabi on pre-1500 history.
+
+The public HST syllabus search returned the same 49 document identifiers as the previous pass, zero from the department's explicit pre-1500 list. That is a coverage observation for the public repository. It leaves room for offerings with missing syllabi. The official bookstore page listed Fall 2026, Winter 2027, and Spring 2027. Its unauthenticated first-level lookup returned zero campus choices for all three, so it did not provide section adoption evidence. The catalog supplies course descriptions, and the official faculty profile links Charlotte Goldy to HST 246 and 346. Those sources do not establish section reading lists. The provisional pre-1500 slot remains visible.
+
+[History department requirement lists](https://miamioh.edu/cas/departments/history/student-resources/academic-advising.html) · [Public syllabus search](https://syllabus.miamioh.edu/api2/doc-library-search?subject_name=HST&page=0&page_size=500) · [Bookstore request receipts](bookstore-requests.tsv) · [Goldy’s departmental profile](https://miamioh.edu/cas/academics/departments/history/emeriti-faculty/goldy/)

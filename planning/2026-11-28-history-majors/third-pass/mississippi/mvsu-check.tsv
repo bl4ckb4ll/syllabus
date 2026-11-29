@@ -1,0 +1,6 @@
+target	query_or_source	observed_result
+Spring 2018 HI 432-01 CRN 20134	"""HI 432"" ""20134"" (""course materials"" OR ""textbook"") ""Mississippi Valley State University"""	No section-specific reading list surfaced.
+Fall 2019 HI 432-01 CRN 10576	"""HI 432"" ""10576"" ""Mississippi Valley State"" textbook author course syllabus"	Search returned unrelated documents.
+University adoption vendors	"""Micah Rueber"" ""History of Mississippi"" (""course materials"" OR ""textbook"") site:gotextbooks.com OR site:bncollege.com OR site:ecampus.com OR site:redshelf.com"	No section-specific reading list surfaced.
+Campus bookstore	https://www.mvsu.edu/bookstore	The indexed description lists the campus bookstore and Go Textbooks as a buyback vendor. It does not link a historical textbook finder.
+Materials policy	https://mvsu.edu/sites/default/files/banner/Textbook-Access-and-Affordability-1.pdf	The policy identifies Student Records and the bookstore as the responsible units, without a searchable section-adoption archive.

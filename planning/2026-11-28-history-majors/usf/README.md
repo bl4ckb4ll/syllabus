@@ -1,5 +1,7 @@
 # University of South Florida • History B.A.
 
+[Third-pass term comparison](../third-pass/usf/README.md) adds Summer 2026 and Spring 2027 sections.
+
 The [2026–27 Fuse transfer follow-up](../follow-up/usf/README.md) fills 9 of 10 printed major slots plus two admission courses and adds a named book from LAH 3200’s schedule. The section counts below describe the initial index.
 
 ## What a student reads
