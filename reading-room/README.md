@@ -2,6 +2,12 @@
 
 The Reading Room opens a work at a place a student was assigned to read. The shelf starts with one text and one listening action. The book detail page holds the rest of the editions, recordings and lecture links. The browser can run the shelf with a static server. Reading and listening positions, notes and manual completion live in the browser.
 
+## History degree paths
+
+Open **History majors** in the Reading Room for three sequences drawn from public syllabi. Grinnell's eight courses form a chronological 32-credit example checked against the archived 2020–21 entry catalog. Florida State shows a 13-course, 39-credit example across class years. Miami shows a 12-course, 36-credit example with the formal pre-1500 designation still open. The latter two use Fall 2026 sections. [Syllabi and degree rules](../planning/2026-11-28-history-majors/README.md)
+
+The three paths preserve 79 Grinnell, 47 Florida State and 44 Miami reading records. Each course shows the recorded portion, edition and syllabus location where available. Some assignments give a chapter or source volume. Unnamed reserves and individual projects can add further reading. An existing Reading Room work page opens separately from the degree-path assignment and carries its own edition and access information. [Degree-path provenance](../planning/2026-11-29-history-bookshelves/README.md)
+
 ## Run and edit
 
 For open courses, per-reader study plans, reminders and reading questions, run `node reading-room/study/serve.mjs` from the checkout root and open [Open courses](http://127.0.0.1:8000/#open). [The study service](study/README.md) documents the public course records, private files, text commands and optional model.
@@ -20,6 +26,11 @@ For a static copy of the bookshelf, serve `reading-room/web` with `python3 -m ht
 | courses.tsv | One offering by instructor and term, with the source, program context and coverage stated separately. |
 | course-context.tsv | Department, review status and optional requirement slot. A listed course can have unknown readings. |
 | slots.tsv | The specific rule and dated evidence used to offer a choice of sections. |
+| degree-paths.tsv | One dated degree example with its kind, credit total, catalog and scope. |
+| degree-path-courses.tsv | One ordered course in a degree example, with the evidence for its requirement slot. |
+| degree-path-readings.tsv | One named reading record in a path and course, with its assignment evidence and any existing Reading Room work ID. |
+| degree-path-gaps.tsv | A specific limitation of the public reading evidence for a course or path. |
+| degree-path-copies.tsv | A reviewed external text linked to an assignment record, with its edition, translation or extent identified separately. |
 | assignments.tsv | An observed work in the scope stated for a course. Keep the actual chapters, pages, assigned edition and source locator. |
 | supplements.tsv | An additional assigned work reachable from a parent work. Cohn's Toews introduction is outside the five-title reserve list used in the comparison. |
 | works.tsv | Identity of a work across courses and editions. Use the same work ID across offerings. |

@@ -119,6 +119,7 @@ button:disabled {
 .mast-inner nav {
   margin-left:auto;
   display:flex;
+  flex-wrap:wrap;
   align-self:stretch;
   gap:26px;
   white-space:nowrap;
@@ -1291,6 +1292,38 @@ details[open]>summary:after {
 .review-status { color: var(--gold); margin-top: 9px; }
 .start-note { margin-top: 15px; }
 .mirror { margin-top: 6px; }
+
+.degree-schools h2 { margin: 0 0 .65rem; }
+.degree-schools ul,.degree-courses { list-style: none; margin: 0; padding: 0; }
+.degree-schools li + li { margin-top: .8rem; }
+.degree-totals { margin: 0 0 .5rem; font-weight: 650; }
+.degree-views { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.4rem 0 .9rem; }
+.degree-views [aria-current] { color: var(--paper); font-weight: 650; }
+.degree-courses > li + li .degree-course { border-top: 0; }
+.degree-course summary,.degree-reading summary,.degree-gaps summary { cursor: pointer; }
+.degree-meta { display: block; margin: .2rem 0; font-weight: 400; }
+.degree-course-body { padding: 0 0 .85rem 1rem; }
+.degree-course-body > .sourceLine { margin: .4rem 0 .8rem; }
+.degree-course-body .degree-reading { border-top: 1px solid var(--line); border-bottom: 0; }
+.degree-reading summary { padding-block: .75rem; }
+.degree-event { padding: 0 0 .85rem 1rem; }
+.degree-event + .degree-event { border-top: 1px solid var(--line); padding-top: .85rem; }
+.degree-event h3 { margin: 0 0 .4rem; font-size: 1.35rem; }
+.degree-event dl { margin: 0 0 .65rem; }
+.degree-event dl div { display: flex; flex-wrap: wrap; gap: .15rem .55rem; }
+.degree-event dt { font-weight: 650; }
+.degree-event dd { margin: 0; overflow-wrap: anywhere; }
+.degree-event .small { margin-top: .4rem; }
+.degree-copy { margin-top: .65rem; }
+.degree-repeat-link { margin: 0 0 .7rem 1rem; }
+.degree-gaps { margin-top: .5rem; }
+.degree-gaps ul { padding-left: 1.2rem; }
+.degree-gaps li + li { margin-top: .35rem; }
+
+@media(max-width:480px) {
+  .mast-inner nav { justify-content: flex-start; column-gap: .9rem; row-gap: 0; }
+  .degree-course-body,.degree-event { padding-left: .45rem; }
+}
 
 .study-first {display:grid;grid-template-columns:3fr 2fr;gap:2rem;align-items:center;background:var(--panel);border-block:1px solid var(--border);padding:clamp(1.25rem,3vw,2.5rem);margin-bottom:2rem}
 .study-first h2,.study-first h3,.study-hit h3,.study-journal h2 {margin:0}

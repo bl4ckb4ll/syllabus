@@ -131,3 +131,61 @@ for (const work of works.filter(w => w.text)) {
 console.log(assignments.length + ' course-to-work records, ' + unique(assignments.map(a => a.work)).size + ' distinct entries on ' + contexts.filter(c => c.status === 'reviewed').length + ' reviewed lists.');
 console.log(copies.length + ' access or companion links, ' + recordings.length + ' in-page recordings, ' + tracks.length + ' tracks.');
 console.log(hashes.length + ' reader text checksums match. Course choices, bounded differences, edition handling and access types passed.');
+
+const degreePaths = table('data/degree-paths.tsv');
+const degreeCourses = table('data/degree-path-courses.tsv');
+const degreeReadings = table('data/degree-path-readings.tsv');
+const degreeGaps = table('data/degree-path-gaps.tsv');
+const degreeCopies = table('data/degree-path-copies.tsv');
+const expectedDegrees = new Map([
+  ['grinnell-history-2020-2023', [8, 32, 79]],
+  ['fsu-history-2026-example', [13, 39, 47]],
+  ['miami-history-2026-example', [12, 36, 44]]
+]);
+assert.deepEqual(new Set(degreePaths.map(path => path.id)), new Set(expectedDegrees.keys()));
+assert.equal(degreePaths.length, expectedDegrees.size);
+assert.equal(unique(degreeReadings.map(row => row.id)).size, degreeReadings.length);
+assert.equal(unique(degreeCourses.map(row => row.path + '/' + row.course)).size, degreeCourses.length);
+const hasDegreeCourse = (path, id) => degreeCourses.some(row => row.path === path && row.course === id);
+for (const path of degreePaths) {
+  const [courseCount, credits, readingCount] = expectedDegrees.get(path.id);
+  const courses = degreeCourses.filter(row => row.path === path.id);
+  const readings = degreeReadings.filter(row => row.path === path.id);
+  assert.equal(courses.length, courseCount);
+  assert.equal(Number(path.expected_courses), courseCount);
+  assert.equal(readings.length, readingCount);
+  assert.equal(courses.reduce((total, row) => total + Number(row.credits), 0), credits);
+  assert.equal(Number(path.expected_credits), credits);
+  assert.deepEqual(courses.map(row => Number(row.order)), courses.map((_, i) => i + 1));
+  assert.ok(path.cohort && path.kind && path.scope);
+  https(path.catalog);
+}
+for (const row of degreeCourses) {
+  assert.ok(expectedDegrees.has(row.path));
+  assert.ok(row.requirement_slot && row.placement && row.code && row.title && row.term);
+  https(row.source);
+}
+for (const row of degreeReadings) {
+  assert.ok(hasDegreeCourse(row.path, row.course));
+  assert.ok(row.title && row.status && row.locator);
+  if (row.work_id) assert.ok(workIds.has(row.work_id));
+  https(row.source);
+}
+for (const row of degreeGaps) {
+  assert.ok(expectedDegrees.has(row.path) && row.description);
+  if (row.course) assert.ok(hasDegreeCourse(row.path, row.course));
+}
+for (const row of degreeCopies) {
+  assert.ok(degreeReadings.some(reading => reading.id === row.reading));
+  assert.ok(row.label && row.detail);
+  https(row.url);
+}
+assert.equal(degreeReadings.filter(row => row.work_id === 'arnold').length, 1);
+const stalinism = degreeReadings.filter(row => row.work_id === 'stalinism');
+assert.equal(stalinism.length, 2);
+assert.equal(unique(stalinism.map(row => row.course)).size, 2);
+assert.ok(stalinism.some(row => row.portion.includes('228')));
+assert.ok(stalinism.some(row => row.portion.includes('229')));
+assert.equal(degreeCopies.find(row => row.reading === 'g212fa23-grinnell-l073')?.url,
+  'https://www.americanyawp.com/text/05-the-american-revolution/');
+console.log(degreeCourses.length + ' history degree courses, ' + degreeReadings.length + ' sourced reading records across ' + degreePaths.length + ' paths.');

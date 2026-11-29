@@ -62,7 +62,7 @@ function paths() {
     '<div class="pagehead"><div><p class="kicker">Liberal arts / Courses</p><h1>'+esc(title)+'</h1>',
     '<p class="sub">'+esc(slot?.rule || 'Choose courses to see their documented reading lists.')+'</p>',
     slot ? '<p class="sourceLine path-rule">'+external('Degree requirements',slot.rule_url)+' '+external(slot.term_label,slot.term_url)+'</p>' : '',
-    '</div></div>',
+    '</div>'+link('Browse History majors','degree-path','aside-link')+'</div>',
     '<label class="field-label" for="path-school">College</label>'+select('path-school','College',schools.map(s=>[s,s]),school),
     '<div class="panel-group path-courses">'+choices.map(course=>courseCard(course,selected.includes(course.id),!!slot)).join('')+'</div>',
     '<section aria-label="Readings from your course choice"><div id="path-results"></div></section>',
