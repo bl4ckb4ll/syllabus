@@ -1,0 +1,14 @@
+stage	subject	revision	disposition	observation
+source	bl4ckb4ll/syllabus	b9a2d9898ce334125070de88b9cb419934d8e7bc	verified	13 proposed assignments require nine exact bodies: five Grinnell PDFs, two FSU and two Miami HTML fragments.
+source	dilapidated-shed/icu	a9e5e6089bdbf93d0209d673b93c783eb1957b44	verified	Shallow detached checkout reproduced documented source pin.
+build	ICU C transport	a9e5e6089bdbf93d0209d673b93c783eb1957b44	pass-native-transport-only	make check-native succeeded; no ICU CLI was produced by this target.
+build	ICU executable	a9e5e6089bdbf93d0209d673b93c783eb1957b44	blocked	Full make reached idris2 --build icu.ipkg and failed with error 127. Native Idriç executable and Scheme bootstrap were absent on PATH.
+source	isomorphisms/grease	e963958976eaa80a2517bae3fd34b0e5115ffcbe	verified	Shallow detached checkout reproduced the pin. Submodule is e9a54ad727d89cd593d0bfe56136046808ea81d2.
+source	dilapidated-shed/ithon	d6e83969f82512e920fb17b44326cb54f31d015c	verified	Shallow detached checkout reproduced checked-WARC workflow's native frontend pin. Presence of source is distinct from executable qualification.
+adapter	Grinnell PDFs	b9a2d9898ce334125070de88b9cb419934d8e7bc	blocked	No checked PDF-to-assignment adapter at this revision. WARC qualification extracts HTTP payloads only.
+adapter	Florida State and Miami HTML	b9a2d9898ce334125070de88b9cb419934d8e7bc	blocked	No checked assignment extractor for these Simple Syllabus sources. Existing classifier returns a candidate flag; the USF HTML extractor is legacy Python.
+capture	All nine proposed syllabus inputs	b9a2d9898ce334125070de88b9cb419934d8e7bc	not-run	ICU executable unavailable; no secondary downloader or synthetic acquisition receipt used.
+qualification	All thirteen proposed assignments	b9a2d9898ce334125070de88b9cb419934d8e7bc	not-run	No checked assignment extraction or offline replay was accepted.
+launch	Grease source/bin/osh	e9a54ad727d89cd593d0bfe56136046808ea81d2	blocked	Exact pinned source wrapper failed with exit 127: env python2 not found. Docker used by the existing hosted workflow is also absent.
+build	Ithon native ELF	d6e83969f82512e920fb17b44326cb54f31d015c	pass-native-build	./configure --without-ensurepip and make -j6 passed. Native ELF SHA-256 a7ffffe9c142c0663379c63be350227fbd7af777f53b9bedbe32b3da15acbf0b.
+replay	Reed captured homepage positive and classifier negative	d6e83969f82512e920fb17b44326cb54f31d015c	pass-control-only	Checked native WARC parser recreated existing homepage SHA-256 1c7f0300f3ed38ba847dace7cb95443c6a865f12396e561f37ba5166a619f894; classifier returned no assignment claim. Untyped module failed before receipt mutation.

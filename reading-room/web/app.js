@@ -91,7 +91,7 @@ function courseSourceLink(course) {
     : external('Inspect the syllabus',course.source,'textlink');
 }
 function crumbs(last) {
-  const from = breadcrumb === 'path' ? ['Reading by college','path'] : breadcrumb === 'compare' ? ['Compare syllabi','compare'] : breadcrumb === 'log' ? ['Reading log','log'] : ['Bookshelf','shelf'];
+  const from = breadcrumb === 'degree-path' ? ['History major',degreePathUI.backRoute()] : breadcrumb === 'path' ? ['Reading by college','path'] : breadcrumb === 'compare' ? ['Compare syllabi','compare'] : breadcrumb === 'log' ? ['Reading log','log'] : ['Bookshelf','shelf'];
   return `<div class="crumbs">${link(from[0],from[1])}<i>/</i><span>${esc(last)}</span></div>`;
 }
 // A contextual start describes the first assigned passage in a particular offering.
@@ -528,9 +528,9 @@ function renderRoute(autoplay=false) {
   reader=null;
   const token=++routeToken;
   const [page='shelf',id='',cid='',rid='']=location.hash.replace(/^#/,'').split('/').filter(Boolean);
-  const navPage=['open','plans','study'].includes(page)?'open':page==='compare'?'compare':page==='log'?'log':'shelf';
+  const navPage=['open','plans','study'].includes(page)?'open':['compare','log','degree-path'].includes(page)?page:'shelf';
   document.querySelectorAll('[data-nav]').forEach(el=>{if(el.dataset.nav===navPage)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
-  if(['shelf','compare','log','path'].includes(previousView))breadcrumb=previousView;
+  if(['shelf','compare','log','path','degree-path'].includes(previousView))breadcrumb=previousView;
   previousView=page;
   document.title='Blackball · Reading room';
   if(page==='shelf')shelf();
@@ -539,6 +539,7 @@ function renderRoute(autoplay=false) {
   else if(page==='log')logView();
   else if(page==='sources')sources();
   else if(page==='path')collegePath(id);
+  else if(page==='degree-path')degreePathUI.show(id,cid,token);
   else if(page==='book'){detail(id,cid);if(getBook(id))document.title=getBook(id).short+' · Blackball';}
   else if(page==='read'||page==='short')openReader(id,cid,page==='short',token);
   else if(page==='listen')openPlayer(id,cid,rid,autoplay);

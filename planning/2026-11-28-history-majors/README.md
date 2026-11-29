@@ -1,6 +1,6 @@
 # What books make up a history major?
 
-[Third-pass findings](third-pass/README.md) verify Grinnell’s original catalog and add readings or named adoptions at six schools.
+[Read these degree paths in the Reading Room](../../reading-room/README.md#history-degree-paths). [Third-pass findings](third-pass/README.md) verify Grinnell’s original catalog and add readings or named adoptions at six schools.
 
 Grinnell is the closest reconstruction of what one student could have read. Its eight sections ran from fall 2020 through fall 2023 and include both required research seminars, taught by different historians. The earlier courses supply the seminars’ prerequisites. The path contains 79 course–book pairs. A book counts when a professor assigns a chapter or excerpt as well as when they assign it in full. The college’s historical and current planning sheets and registrar entries substantiate the 32-credit reconstruction. The archived 2020–21 Interim Catalog confirms the requirements for this entry cohort. [Historical requirements and credits](third-pass/grinnell/README.md)
 
