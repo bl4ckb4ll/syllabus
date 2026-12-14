@@ -39,7 +39,7 @@ PHI 3670 supplies an unusually useful numbered reading schedule from George Sher
 
 ## Family reading and independent literature
 
-[History of education](history-of-education/) follows a cabinetmaker reading science, the development of high schools and Geiger’s history of American higher education. It includes readings for independent study and source-linked questions for model training.
+[History of education](history-of-education/) opens with [who kept the fruits of the work](history-of-education/literacy/work.md), from Louis Hughes’s account of an enslaved blacksmith to the unpaid years of Emmy Noether. It includes independent study, secondary and normal schools, Geiger’s history of higher education and source-linked questions for model training.
 
 - [Children's literature, folklore, and moral judgment](children's-literature/README.md) — a conversation-derived bookshelf, **not** a documented institutional course: novels, picture books, literary retellings, collected folktales and explicitly labeled critical comparisons.
 

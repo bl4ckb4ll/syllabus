@@ -1,6 +1,10 @@
-# Who taught whom to read?
+# Who had time to learn?
 
-Start with [Charlotte Forten](https://www.salemstate.edu/charlotte-forten). Her eighteen months at Salem Normal School included English literature, Latin, geometry, hydrostatics and optics. In 1862 she went to St. Helena Island in South Carolina to teach formerly enslaved pupils. On November 13 she recorded telling the children about Toussaint Louverture.
+[Start with Uncle Ben at the forge and Matilda at the saltworks](work.md). Louis Hughes shows who could claim the proceeds of their work. In the other direction, family money and the work of others could give a person time to learn before anyone had seen what they could do. The readings on Olive Bray, Emmy Noether and Emil Artin follow that support.
+
+## Who taught whom to read?
+
+[Charlotte Forten](https://www.salemstate.edu/charlotte-forten) spent eighteen months at Salem Normal School. Her subjects included English literature, Latin, geometry, hydrostatics and optics. In 1862 she went to St. Helena Island in South Carolina to teach formerly enslaved pupils. On November 13 she recorded telling the children about Toussaint Louverture.
 
 Three different histories can be written here. What did Forten have the opportunity to learn? What did she teach? What did her pupils take away? Her transcript, her journal and a pupil’s own work would answer different parts of those questions.
 
@@ -16,13 +20,13 @@ One figure describes a school’s package of boarding and education. The other d
 
 Lawrence Sheriff intended his foundation to educate local children, particularly those of Rugby and Brownsover. In 1864 the commissioners reported that families could move into Rugby to obtain the benefit and leave afterward. They found **no child of Brownsover on the foundation**. A rule about residence could distribute free instruction according to who could afford to move. See the commissioners’ discussion on pp. 267–268. Their account of who deserved the benefit is itself worth arguing with.
 
-For a named career, follow [Thomas Brassey](https://adb.anu.edu.au/biography/brassey-thomas-5339). The railway contractor’s son attended Rugby and University College, Oxford, entered Parliament and became governor of Victoria in 1895. Which evidence would tell us what proportion of Rugby boys followed comparable paths? A list of governors educated at Rugby uses a different starting population.
+[Thomas Brassey](https://doi.org/10.1093/ref:odnb/32047) spent part of his school holidays in France because his father’s railway business took the family there. He learned French. Imagine an examiner at Rugby hearing him speak it. What family expense or opportunity would be invisible in a perfectly accurate assessment of his French?
 
-### Two Grotons and two governors
+### Two Grotons
 
 [John Winthrop Jr.](https://portal.ct.gov/museumofcthistory/knowledge-base/articles/resources/governor-biographies/john-winthrop-jr) was born in Groton, Suffolk. His wealthy family sent him to Trinity College Dublin in 1622, when he was sixteen. His father later governed Massachusetts Bay. The son governed Connecticut.
 
-[Groton School in Massachusetts](https://www.groton.org/about/history?rc=0) opened in 1884. Its own history describes Peabody’s ambition to shape the sons of leading American business families. The [trustees’ announcement and the admissions history](https://libraetd.lib.virginia.edu/downloads/mc87pq65s?filename=1_Desjardins_Mark_1995_PHD.pdf#page=87) put the initial annual charge for instruction and board at $500, payable half-yearly in advance. Read pp. 129–134 too. Parents could arrange tutors, apply early and plan for years of fees. [Franklin Roosevelt](https://www.fdrlibrary.org/fdr-facts) had governesses and private tutors before he entered Groton in 1896. He went on to Harvard in 1900.
+[Groton School in Massachusetts](https://www.groton.org/about/history?rc=0) opened in 1884. Its own history describes Peabody’s ambition to shape the sons of leading American business families. The [trustees’ announcement and the admissions history](https://libraetd.lib.virginia.edu/downloads/mc87pq65s?filename=1_Desjardins_Mark_1995_PHD.pdf#page=87) put the initial annual charge for instruction and board at $500, payable half-yearly in advance. Read pp. 129–134 too. Parents could arrange tutors, apply early and plan for years of fees. [Franklin Roosevelt](https://www.fdrlibrary.org/fdr-facts) had governesses and private tutors before he entered Groton in 1896. Who was being paid to teach before the first school fee came due?
 
 ### The historical claim to test
 
@@ -30,7 +34,7 @@ Read [Geiger pp. 377–378](https://doi.org/10.2307/j.ctt7ztpf4.13) for the elit
 
 The younger Winthrop, Brassey and Roosevelt show how much a family could arrange. The normal schools, Forten’s pupils and the London readers below show how much learning a history confined to such families would miss. Read the named biographies as supplements to Geiger’s account of social class.
 
-[Fourteen records on wealth, schooling and public office](wealth.tsv)
+[Records on wealth, schooling, intellectual work and the proceeds of labor](wealth.tsv)
 
 ## The normal school as a place to get an education
 
@@ -80,4 +84,4 @@ Start with [the Sunday paper in the beer shop](https://www.gutenberg.org/cache/e
 
 Each record has a study question, an answer, an explanation and a source. Reserve the test, the credit criteria and the possible error for evaluation. The credit column describes sufficient content. Other sound explanations and documented challenges to a premise count. Keep partial answers, contradictions, failures to respond and faulty questions separate. Exact wording is useful for checking names or quotations when specifically requested.
 
-[Twelve comparisons with two further trials each](comparisons.tsv) connect the records. For a test of combining evidence, first teach the separate premises. Hold out all three questions in each comparison and their answers. For a test of an unfamiliar historical case, withhold all records for that case across the collection. Some of the changes supply new fictional evidence. Score whether the conclusion changes for the stated reason. An instruction to withhold evidence may call for an answer that something cannot be inferred. These public examples are for development, with no claim of secrecy or model performance.
+[Historical comparisons with two further trials each](comparisons.tsv) connect the records. For a test of combining evidence, first teach the separate premises. Hold out all three questions in each comparison and their answers. For a test of an unfamiliar historical case, withhold all records for that case across the collection. Some of the changes supply new fictional evidence. Score whether the conclusion changes for the stated reason. An instruction to withhold evidence may call for an answer that something cannot be inferred. These public examples are for development, with no claim of secrecy or model performance.
