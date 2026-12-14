@@ -2,6 +2,8 @@
 
 Roger L. Geiger, [*The History of American Higher Education*](../../Roger%20L.%20Geiger%20%E2%80%93%20The%20History%20of%20American%20Higher%20Education.md), through World War II. This is Blackball's reading and training collection. It carries no claim about required student reading.
 
+[Sixteen history lessons](general/) · [High schools](../secondary/) · [Samuel Downing and independent study](../independent-study/)
+
 ## How to read the examples
 
 A university could prepare its students for an occupation, teach habits associated with a social position and encourage investigation. Those functions changed at different rates. Read chapters 7, 8 and 9 alongside each other. The growth of practical subjects, organized research and student life often happened during the same decades. Geiger explains his arrangement in his [career account, p. 12](https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/4/125346/files/2024/12/career-outline.pdf#page=12).
