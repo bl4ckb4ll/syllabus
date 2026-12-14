@@ -2,7 +2,11 @@
 
 Roger L. Geiger, [*The History of American Higher Education*](../../Roger%20L.%20Geiger%20%E2%80%93%20The%20History%20of%20American%20Higher%20Education.md), through World War II. This is Blackball's reading and training collection. It carries no claim about required student reading.
 
+[Normal schools and teachers colleges](../literacy/) · [Twelve teacher education records](normal-schools.tsv)
+
 [Sixteen history lessons](general/) · [High schools](../secondary/) · [Samuel Downing and independent study](../independent-study/)
+
+Read the normal school passages on pp. 272–273 and 435–438 together with the account of educational access at Black institutions on pp. 470–471. The original 83 records and the small paired pilot omitted this history. The twelve new records stand separately so that earlier results keep their original meaning.
 
 ## How to read the examples
 

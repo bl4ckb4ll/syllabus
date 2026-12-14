@@ -1,6 +1,8 @@
 # History of education
 
-What could a person study, where, and on whose terms? These readings follow three routes that sometimes met.
+What could a person study, where, and on whose terms? Start with [Groton and Rugby, normal schools, literacy around the Civil War and Mayhew’s London](literacy/). What did a future teacher study? Who taught someone who could not go to school? How many people could share a newspaper?
+
+Three further readings trace different ways to study.
 
 1. [A cabinetmaker reading science](independent-study/). Read Samuel Downing on the moment a reader needs a book beyond his means. Compare two ways people assembled libraries before Carnegie.
 2. [American high schools](secondary/). In Boston, boys preparing for trades could be offered literary criticism, surveying and philosophy together. Follow the later arguments over a common curriculum and the expansion of graduation.

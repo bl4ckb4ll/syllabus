@@ -2,6 +2,10 @@
 
 These sixteen lessons draw on all twelve numbered chapters of Geiger. Each ID points to the source and page locator in [the wider collection](../facts.tsv). The North Carolina change in 1804 uses the legislative history at 03d. The study spans selected passages. It does not purport to cover every topic in the book.
 
+**For historical study**, start with [normal schools](../../literacy/) and the comparison of who could study what before and after the Civil War. The eight contrasts here were chosen so that each short answer could serve as the competing response for another question. They give a small reproducible test of recall. Their selection gives no ranking of the topics in Geiger.
+
+**For replication**, preserve the recorded prompts. For a fresh assessment, retire or revise three questions. [Women entered the first Hopkins medical class](https://www.hopkinsmedicine.org/about/history/women-med-ed), so 09d should avoid presuming an earlier exclusion by a functioning school. Antioch dates [Morgan’s presidency](https://commonthread.antioch.edu/magazine/a-portfolio-of-early-antioch-images/) to 1920 and the [cooperative program](https://co-op.antiochcollege.edu/partnership-basics/) to 1921. Attach 1921 to the program in 10h. In 11g identify the particular business program through its adaptation of its own university’s law-school case method, since general classroom debate does not identify a single school.
+
 Start with Yale and Antioch. Jeremiah Day defended the intellectual habits students acquired by working through a broad course. A century later Arthur Morgan thought periods at work could broaden liberal education. Would either account make sense if you knew only the names of courses?
 
 | Question | Read together |
