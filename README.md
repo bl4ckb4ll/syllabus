@@ -39,6 +39,8 @@ PHI 3670 supplies an unusually useful numbered reading schedule from George Sher
 
 ## Family reading and independent literature
 
+[History of education](history-of-education/geiger/README.md) collects Blackball’s independent study of Roger L. Geiger through World War II, with source-linked questions for model training.
+
 - [Children's literature, folklore, and moral judgment](children's-literature/README.md) — a conversation-derived bookshelf, **not** a documented institutional course: novels, picture books, literary retellings, collected folktales and explicitly labeled critical comparisons.
 
 ## Reconstructed courses
