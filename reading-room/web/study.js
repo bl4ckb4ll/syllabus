@@ -76,7 +76,7 @@ const studyUI = (() => {
       (filters.q.trim()?'<p>'+external('Search Class Central for “'+filters.q+'”','https://www.classcentral.com/search?q='+encodeURIComponent(filters.q),'textlink')+'</p>':'');
   }
   function profileForm() {
-    if (!available) return '<p class="box">To save a private plan, run the Reading Room study service. '+external('Run instructions','https://github.com/bl4ckb4ll/syllabus/tree/main/reading-room','textlink')+'</p>';
+    if (!available) return '<p class="box">To save a private plan, run the Reading Room study service. '+external('Run instructions','https://github.com/bl4ckb4ll/syllabus/tree/syllabus/reading-room','textlink')+'</p>';
     return '<div class="grid-detail"><section class="box"><h3>Start a private study plan</h3>' +
       form('new',formField('Name or nickname','<input name="name" autocomplete="off" maxlength="60" required>') + btn('Create my profile')) +
       '</section><details class="fold"><summary>Open an existing profile</summary>' +

@@ -3,7 +3,7 @@ name: grease parser checks
 on:
   push:
     branches:
-      - main
+      - syllabus
     paths:
       - 'parsers/*.grease'
       - '.github/workflows/book-filename-grease.yml'

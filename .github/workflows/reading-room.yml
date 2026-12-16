@@ -1,7 +1,7 @@
 name: Reading Room
 on:
   push:
-    branches: [main]
+    branches: [syllabus]
     paths: ['reading-room/**', '.github/workflows/reading-room.yml']
   pull_request:
     paths: ['reading-room/**', '.github/workflows/reading-room.yml']
