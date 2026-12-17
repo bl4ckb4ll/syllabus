@@ -1,5 +1,7 @@
 # syllabus
 
+[Liberal arts syllabi](reading-room/README.md#liberal-arts-syllabi) compares what instructors ask students to do with a book. Follow Plato’s *Apology* through three Texas classrooms, look at the Homestead strike in two labor history courses, or compare two concentrations in the same BA. [Course records and primary sources](reading-room/web/data/syllabi.tsv)
+
 ## What would I read at a particular college?
 
 | College | What you can read from the documented courses |
