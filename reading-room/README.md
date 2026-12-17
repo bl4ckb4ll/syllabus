@@ -2,6 +2,22 @@
 
 The Reading Room opens a work at a place a student was assigned to read. The shelf starts with one text and one listening action. The book detail page holds the rest of the editions, recordings and lecture links. The browser can run the shelf with a static server. Reading and listening positions, notes and manual completion live in the browser.
 
+## Liberal arts syllabi
+
+Choose **Liberal arts** or open `#syllabi`. Start with [Plato’s defense of Socrates](https://classics.mit.edu/Plato/apology.html). [Lamar State College Port Arthur](https://www2.lamarpa.edu/syllabus/Summer%20Sessions%202025/Bruno%20Julian/PHIL-1301-01%20-%20Introduction%20to%20Philosophy%20Syllabus.html) includes an essay on a favorite song. [UT Dallas](https://dox.utdallas.edu/syl154101) goes on to Foucault. [Texas A&M–San Antonio](https://apps.tamusa.edu/course-information/syllabi/Spring2026/Syllabus-PHIL-1301-%28Spring-2026%29.pdf) asks students to conduct and write up a Socratic conversation. Each class has its own evidence for PHIL 1301.
+
+**Search all** finds a teacher, place, book or assignment. **Compare two** puts any two sections side by side. The six subject comparisons cover philosophy, labor history, poetry, modern China, cultural anthropology and humanities core courses. The Grinnell course also appears in the history path as HIS 275-01, Fall 2021. It counts once here.
+
+**Degree paths** uses the UNC Greensboro [BA rules for humanities](https://catalog.uncg.edu/arts-sciences/liberal-and-professional-studies/liberal-and-interdisciplinary-studies-ba/liberal-and-interdisciplinary-studies-ba.pdf#page=4) and [social sciences](https://catalog.uncg.edu/arts-sciences/liberal-and-professional-studies/liberal-and-interdisciplinary-studies-ba/liberal-and-interdisciplinary-studies-ba.pdf#page=16). Each minimum 30-credit concentration has ten slots. Humanities combines 6 core credits, 12 distribution, 9 in one field and a 3-credit capstone. Social sciences combines 9 core and intermediate credits, 9 across departments, 9 more within one department and a 3-credit capstone. Blackball chose examples with literature and sociology emphases. The Fall 2026 sections span class years. Check prerequisites separately. In particular, SSC 350 follows SSC 300 and 301 and requires 12 hours in residence. Only a [catalog entry](https://catalog.uncg.edu/courses/ssc/) was established for SSC 301. That gap remains visible in the path and supplies no reading or assignment.
+
+### Record scope, 17 December 2026
+
+The [41 course records](web/data/syllabi.tsv) from 21 institutions comprise 21 course syllabi or equivalent course sites, 19 UNC Greensboro public summaries and one Westmont syllabus with proposed changes. They are a selection for comparing related assignments. Terms range from 2007 to 2026. Program links sometimes describe a different catalog year. A purchase list gives evidence about materials, not assigned pages. The questions and [reading exercises](web/data/syllabus-topics.tsv) are editorial. The [degree choices](web/data/syllabus-paths.tsv) refer to the same course IDs. The existing book comparison still operates on the separately documented work lists.
+
+This is a manual review of published material. Each record gives the source, a location in it, and program evidence. Original documents stay with the publishers. Original-byte capture and checked extraction remain pending. These records do not add canonical assignments or imply complete reading lists.
+
+For a portable edition run `node reading-room/source/syllabus-edition.mjs Blackball-liberal-arts.html` from the repository root with a fresh output filename. The file includes the guide, data, typography and interactive comparisons. The contents and course records remain readable without scripts. Opening external texts and syllabi requires a connection. Run `node --test reading-room/source/check-syllabi.mjs` to check the references, search, selection and export.
+
 ## History degree paths
 
 Open **History majors** in the Reading Room for three sequences drawn from public syllabi. Grinnell's eight courses form a chronological 32-credit example checked against the archived 2020–21 entry catalog. Florida State shows a 13-course, 39-credit example across class years. Miami shows a 12-course, 36-credit example with the formal pre-1500 designation still open. The latter two use Fall 2026 sections. [Syllabi and degree rules](../planning/2026-11-28-history-majors/README.md)

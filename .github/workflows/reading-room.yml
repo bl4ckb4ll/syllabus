@@ -15,4 +15,4 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - run: node reading-room/source/check-shelf.mjs
-      - run: node --test reading-room/source/check-open-study.mjs
+      - run: node --test reading-room/source/check-open-study.mjs reading-room/source/check-syllabi.mjs

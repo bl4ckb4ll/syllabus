@@ -91,7 +91,7 @@ function courseSourceLink(course) {
     : external('Inspect the syllabus',course.source,'textlink');
 }
 function crumbs(last) {
-  const from = breadcrumb === 'degree-path' ? ['History major',degreePathUI.backRoute()] : breadcrumb === 'path' ? ['Reading by college','path'] : breadcrumb === 'compare' ? ['Compare syllabi','compare'] : breadcrumb === 'log' ? ['Reading log','log'] : ['Bookshelf','shelf'];
+  const from = breadcrumb === 'syllabi' ? ['Liberal arts',syllabusGuide.backRoute()] : breadcrumb === 'degree-path' ? ['History major',degreePathUI.backRoute()] : breadcrumb === 'path' ? ['Reading by college','path'] : breadcrumb === 'compare' ? ['Compare syllabi','compare'] : breadcrumb === 'log' ? ['Reading log','log'] : ['Bookshelf','shelf'];
   return `<div class="crumbs">${link(from[0],from[1])}<i>/</i><span>${esc(last)}</span></div>`;
 }
 // A contextual start describes the first assigned passage in a particular offering.
@@ -254,7 +254,7 @@ function compare(leftId,rightId) {
     const c=getCourse(id);
     return `<div class="compare-card"><label for="cmp-${side}">${side==='left'?'First course':'Second course'}</label>${select('cmp-'+side,'Select '+side+' course',courseOptions(),id)}<h3>${esc(c.title)}</h3><p class="small">${esc(c.instructor)} · ${esc(c.term)}</p><p class="small" style="margin:9px 0">${esc(c.coverage)}</p>${courseSourceLink(c)}<details class="fold"><summary>Program and course context</summary><p class="small copyline">${esc(c.major)} ${external('Program or course record',c.catalog,'quietlink')}</p></details></div>`;
   };
-  content.innerHTML=`<div class="pagehead"><div><p class="kicker">Liberal arts <span>/</span> Courses</p><h1>Compare syllabi</h1><p class="sub">See which works appear on both reviewed lists and which appear on just one.</p></div></div><div class="panel-group">${panel('left',left)}${panel('right',right)}</div><div id="compare-result"></div>
+  content.innerHTML=`<div class="pagehead"><div><p class="kicker">Liberal arts <span>/</span> Courses</p><h1>Compare syllabi</h1><p class="sub">See which works appear on both reviewed lists and which appear on just one. <a class="textlink" href="#syllabi">Compare liberal arts assignments</a></p></div></div><div class="panel-group">${panel('left',left)}${panel('right',right)}</div><div id="compare-result"></div>
   <section class="unknown-form box"><h2>Check a title</h2><p class="small">Look for a work in these two lists, including one you expected to find.</p><label class="searchbox" style="margin-top:12px"><span class="sr-only">Title to look for</span><input id="compare-query" type="search" value="${esc(compareState.query)}" placeholder="Try America’s Unfinished Revolution"></label><div class="resultlist" id="lookup-result" aria-live="polite"></div></section>`;
   drawComparison();
   lookupComparison();
@@ -528,13 +528,14 @@ function renderRoute(autoplay=false) {
   reader=null;
   const token=++routeToken;
   const [page='shelf',id='',cid='',rid='']=location.hash.replace(/^#/,'').split('/').filter(Boolean);
-  const navPage=['open','plans','study'].includes(page)?'open':['compare','log','degree-path'].includes(page)?page:'shelf';
+  const navPage=['open','plans','study'].includes(page)?'open':['compare','log','degree-path','syllabi'].includes(page)?page:'shelf';
   document.querySelectorAll('[data-nav]').forEach(el=>{if(el.dataset.nav===navPage)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
-  if(['shelf','compare','log','path','degree-path'].includes(previousView))breadcrumb=previousView;
+  if(['shelf','compare','log','path','degree-path','syllabi'].includes(previousView))breadcrumb=previousView;
   previousView=page;
   document.title='Blackball · Reading room';
   if(page==='shelf')shelf();
   else if(page==='compare')compare(id,cid);
+  else if(page==='syllabi')syllabusGuide.show(id,cid,rid,token);
   else if(['open','plans','study'].includes(page))studyUI.show(page,id,token);
   else if(page==='log')logView();
   else if(page==='sources')sources();
