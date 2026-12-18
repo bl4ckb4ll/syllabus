@@ -4,11 +4,11 @@ The Reading Room opens a work at a place a student was assigned to read. The she
 
 ## History degree paths
 
-Open **History majors** to search books, authors and courses across ten colleges. Nine schools have example paths, with separate alternative sections. Chicago has a collection of surveys, electives and research colloquia. The [source guide](source/history/README.md) explains the public syllabus searches, Common Crawl queries, reading tables and unresolved gaps.
+Open **History majors** to search books, authors and courses across 81 schools. Open **School coverage** to filter the [national search](../planning/2026-12-18-history/README.md) by state, program reporting and evidence. Nine schools have example paths, with separate alternative sections. Chicago has a collection of surveys, electives and research colloquia. The [source guide](source/history/README.md) explains the public syllabus searches, Common Crawl queries, reading tables and unresolved gaps.
 
-The 1,885 records include repeated assignments, recommended material, bookstore adoptions and some proposals in a cancelled class. The reading index preserves course-specific portions and sources. Grinnell has a dated 32-credit sequence. Florida State and Miami use one term’s offerings across class years. Miami’s pre-1500 designation remains open. USF separates 30 major credits from six admission credits.
+The 2,301 records include repeated assignments, recommended material, bookstore adoptions and some proposals in a cancelled class. The reading index preserves course-specific portions and sources. Grinnell has a dated 32-credit sequence. Florida State and Miami use one term’s offerings across class years. Miami’s pre-1500 designation remains open. USF separates 30 major credits from six admission credits.
 
-Each record has Archive.org and AbeBooks searches. AbeBooks links may earn an affiliate commission. A matching catalog entry can still have restricted access. Use the dumbphone filter to see the 67 course records linked to a reader edition. Check its translation and starting passage before relying on it for an assignment.
+Each record has Archive.org and AbeBooks searches. AbeBooks links may earn an affiliate commission. A matching catalog entry can still have restricted access. Use the dumbphone filter to see the 83 course records linked to a reader edition. Check its translation and starting passage before relying on it for an assignment.
 
 ## Run and edit
 

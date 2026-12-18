@@ -6,6 +6,8 @@ import {resolve} from 'node:path';
 import assert from 'node:assert/strict';
 import {root, data, rows, additions, table} from './intake.mjs';
 import {addUSF} from './usf.mjs';
+import {addNational} from './national.mjs';
+import {projectCoverage} from './coverage.mjs';
 import {addMIT} from './mit.mjs';
 import {addYale} from './yale.mjs';
 import {readingISBNs} from './discover-archive.mjs';
@@ -24,6 +26,7 @@ export function rebuild() {
   addMIT(...result);
   addYale(...result);
   addUSF(...result);
+  addNational(...result);
   copies.push({reading:'mit-152-84', label:'Open Our Chinese Ally at the Internet Archive',
     url:'https://archive.org/details/OurChineseAlly/page/n1/mode/2up',
     detail:'MIT’s session 13 links this 1944 pamphlet. Reader access may vary.'});
@@ -37,7 +40,7 @@ export function rebuild() {
   return tables.map((key, index) => ({
     file: new URL(data + key + '.tsv', root),
     content: table(Object.keys(sources[index][0]), result[index])
-  }));
+  })).concat(projectCoverage(paths,courses,books));
 }
 
 export function checkProjection() {

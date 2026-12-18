@@ -1,6 +1,8 @@
 'use strict';
 
 const degreePathUI = (() => {
+  const nationalRevision = '9db495dd4a1c1be84424f5d6ac94bbdfdcff53b9';
+  const nationalGuide = 'https://github.com/bl4ckb4ll/syllabus/blob/' + nationalRevision + '/planning/2026-12-18-history/README.md';
   let tables;
   let lastRoute = 'degree-path';
 
@@ -24,7 +26,7 @@ const degreePathUI = (() => {
 
   function totals(path) {
     const readings = tables['degree-path-readings'].filter(r => r.path === path.id);
-    const label = path.kind === 'collection' ? 'sections' : 'slots';
+    const label = path.kind === 'collection' ? (+path.expected_courses === 1 ? 'section' : 'sections') : 'slots';
     const credit = path.id === 'usf-history-2026-fuse' ? ' · 30 major + 6 admission credits' :
       creditLabel(path, path.expected_credits);
     return `${esc(path.expected_courses)} ${label}${credit} · ${esc(countLabel(readings.length))}`;
@@ -32,22 +34,33 @@ const degreePathUI = (() => {
 
   function renderChooser(paths) {
     const schools = [...new Set(paths.map(path => path.school))].sort();
-    const count = tables['degree-path-readings'].length;
-    return `<div class="pagehead"><div><h1>History majors</h1>
-      <p class="sub">What would you read at ${schools.length} different colleges? Explore a sample major or compare individual sections. The ${count.toLocaleString('en-US')} records include repeat assignments, optional works and bookstore listings.</p></div></div>
-    <div class="history-search">
-      <label for="find-reading">Find a book, author or course across colleges</label>
-      <input id="find-reading" type="search" placeholder="Try Common Sense, Douglass or HIST 355">
-      <label><input id="phone-only" type="checkbox"> Available in the dumbphone catalog</label>
-      <p class="small" id="result-count" role="status"></p>
-    </div>
-    <div id="found-readings"></div>
-    <div id="history-schools" class="panel-group degree-schools">${schools.map(school => `<section class="compare-card">
+    const programs = new Set(paths.filter(p => p.kind !== 'collection').map(p => p.school));
+    const examples = schools.filter(s => programs.has(s));
+    const other = schools.filter(s => !programs.has(s));
+    const cards = group => `<div class="panel-group degree-schools">${group.map(school => `<section class="compare-card">
       <h2>${esc(school)}</h2><ul>${paths.filter(path => path.school === school).map(path => `<li>
         ${link(path.title, routeFor('degree-path', path.id), 'textlink')}
         <p class="small">${totals(path)}</p>
       </li>`).join('')}</ul>
     </section>`).join('')}</div>`;
+    const count = tables['degree-path-readings'].length;
+    return `<div class="pagehead"><div><h1>History majors</h1>
+      <p class="sub">What would you read at ${schools.length} different colleges? Explore a sample major or compare individual sections. The ${count.toLocaleString('en-US')} records include repeat assignments, optional works and bookstore listings.</p></div>
+      ${link('School coverage','degree-path/coverage','aside-link')}</div>
+    <div class="history-search">
+      <label for="find-reading">Find a book, author, course or school</label>
+      <input id="find-reading" type="search" placeholder="Try Common Sense, Douglass or HIST 355">
+      <label><input id="phone-only" type="checkbox"> Available in the dumbphone catalog</label>
+      <p class="small" id="result-count" role="status"></p>
+    </div>
+    <div id="found-readings"></div>
+    <div id="history-schools">
+      <h2>Example degree paths · ${examples.length} schools</h2>
+      ${cards(examples)}
+      <h2>Individual courses · ${other.length} schools</h2>
+      <p class="sub">These syllabi show what a section listed. The course may be an elective or an option outside the major.</p>
+      ${cards(other)}
+    </div>`;
   }
 
   function searchAcrossSchools(paths) {
@@ -100,7 +113,8 @@ const degreePathUI = (() => {
   function renderEvent(reading, course, showCourse, heading) {
     const book = reading.work_id && getBook(reading.work_id);
     const copies = tables['degree-path-copies'].filter(row => row.reading === reading.id);
-    const revision = reading.provenance.startsWith('planning/') ?
+    const revision = reading.provenance.startsWith('planning/2026-12-18-history/') ? nationalRevision :
+      reading.provenance.startsWith('planning/') ?
       '9c4ad1b2286b85902dbb13842b54ed9512465e68' : '9060375a8b8219665ce91856332a24bfe1d32ac5';
     const evidence = 'https://github.com/bl4ckb4ll/syllabus/blob/' + revision + '/' + reading.provenance;
     const fields = [
@@ -173,6 +187,102 @@ const degreePathUI = (() => {
     readings.filter(reading => reading.course === course.course), gaps.filter(gap => gap.course === course.course), courseById)).join('')}</ol>`}`;
   }
 
+  const hasLead = row => Number(row.web) + Number(row.cc_urls) + Number(row.portal) > 0;
+  const category = row => row.path ? 'books' : hasLead(row) ? 'leads' : 'open';
+  const statusLabels = {
+    first:'First-major graduate', second_only:'Second major only',
+    zero:'Zero awards reported', no_row:'No History row'
+  };
+  const crawlLabels = {
+    no_domain_rows:'No captures found', outside_edu:'Outside .edu search',
+    no_url_candidate:'No matching URL', url_candidates:'Possible URLs'
+  };
+
+  function renderCampus(row) {
+    const evidence = row.path ? link(countLabel(+row.readings),routeFor('degree-path',row.path),'textlink') :
+      hasLead(row) ? 'Possible source · needs review' : 'Reading list unknown';
+    const web = row.batches ? row.web + ' candidate URLs' : 'Outside grouped search';
+    return `<li class="campus">
+      <p class="overline">${esc(row.state)} · ${esc(row.city)} · IPEDS ${esc(row.unitid)}</p>
+      <h2>${esc(row.institution)}</h2>
+      <p>${evidence}</p>
+      <details><summary class="small">Search details</summary>
+        <p>${esc(statusLabels[row.report])} · ${esc(row.domains.split('|').join(', ') || 'Domain unknown')}</p>
+        <p>Web · ${esc(web)} · ${esc(row.extracted)} of ${esc(row.pdf_attempts)} PDFs yielded text</p>
+        <p>Common Crawl · ${esc(+row.cc_urls ? row.cc_urls + ' candidate URLs' : crawlLabels[row.cc_status])}</p>
+        ${+row.portal ? '<p>Public portal · ' + esc(row.portal) + ' section candidates</p>' : ''}
+        ${row.lead ? external('Inspect a candidate source',row.lead,'textlink') : ''}
+      </details>
+    </li>`;
+  }
+
+  function displayCoverage(directory) {
+    const reported = directory.filter(r => r.report !== 'no_row');
+    const count = kind => reported.filter(r => category(r) === kind).length;
+    const states = [...new Set(directory.map(r => r.state))].sort();
+    const records = directory.map(r => ({...r, words:keyText([r.institution,r.city,r.unitid,r.domains].join(' '))}))
+      .sort((a,b) => a.institution.localeCompare(b.institution,'en'));
+    const programs = reported.length.toLocaleString('en-US');
+    const extra = directory.filter(r => r.path && r.report === 'no_row');
+    const extraLinks = extra.map(r => link(r.institution,routeFor('degree-path',r.path),'textlink'));
+    content.innerHTML = `<div class="pagehead"><div>
+      <p class="kicker">History majors · December 2026</p>
+      <h1>School coverage</h1>
+      <p class="sub">Of ${programs} schools with a History bachelor’s record in 2024 or 2025, ${count('books')} have readings here. Another ${count('leads')} have leads to check. For ${count('open')}, the search found no lead.</p></div>
+      ${link('Browse readings','degree-path','aside-link')}</div>
+      <p class="coverage-note">The federal list includes second majors and programs reporting zero awards. ${extraLinks.join(', ')} has earlier readings outside that list. Choose the full directory to look for other schools.</p>
+      <div class="coverage-controls">
+        <label class="study-field">College, city or domain<input id="coverage-name" type="search" placeholder="School or city"></label>
+        <label class="study-field">State or territory<select id="coverage-state"><option value="">All</option>${states.map(s => '<option>' + esc(s) + '</option>').join('')}</select></label>
+        <label class="study-field">Directory<select id="coverage-frame">
+          <option value="reported">History records</option><option value="all">Full IPEDS directory</option>
+          <option value="first">First-major graduate</option><option value="second_only">Second major only</option>
+          <option value="zero">Zero awards</option><option value="no_row">No History row</option>
+        </select></label>
+        <label class="study-field">Evidence<select id="coverage-filter">
+          <option value="">All results</option><option value="books">Has readings</option>
+          <option value="leads">Leads to review</option><option value="open">No lead found</option>
+        </select></label>
+      </div>
+      <p class="small coverage-note">Schools can share a domain. Grouped searches can miss a site entirely. A lead can be a catalog, proposal or unrelated course. Only reviewed readings appear in the collection. ${external('Sources and search methods',nationalGuide,'textlink')}</p>
+      <p id="coverage-count" role="status"></p>
+      <ul class="campus-list" id="coverage-rows"></ul>
+      <button class="btn" id="coverage-more" type="button">Show more schools</button>`;
+    const field = name => content.querySelector('#coverage-' + name);
+    let limit = 30;
+    function refresh() {
+      const terms = keyText(field('name').value).split(' ');
+      const state = field('state').value, filter = field('filter').value, frame = field('frame').value || 'reported';
+      const results = records.filter(r => (frame === 'reported' ? r.report !== 'no_row' : frame === 'all' || frame === r.report) &&
+        (!state || r.state === state) && (!filter || category(r) === filter) && terms.every(t => r.words.includes(t)));
+      field('rows').innerHTML = results.slice(0,limit).map(renderCampus).join('');
+      field('count').textContent = results.length ? 'Showing ' + Math.min(limit, results.length) + ' of ' +
+        results.length + (results.length === 1 ? ' school' : ' schools') : 'No schools match. Try the full directory or clear a filter.';
+      field('more').hidden = results.length <= limit;
+    }
+    for (const key of ['name','state','filter','frame']) {
+      field(key).addEventListener(key === 'name' ? 'input' : 'change', () => { limit = 30; refresh(); });
+    }
+    field('more').addEventListener('click', () => { limit += 30; refresh(); });
+    refresh();
+  }
+
+  async function showCoverage(token) {
+    lastRoute = 'degree-path/coverage';
+    document.title = 'History school coverage · Blackball';
+    if (!tables.coverage) {
+      content.innerHTML = '<p>Opening the school directory…</p>';
+      try {
+        const [,rows] = await fetchTable('history-coverage');
+        tables.coverage = rows;
+      } catch {
+        if (token === routeToken) content.innerHTML = '<p>Could not open the directory.</p><button class="btn" data-action="retry">Retry</button>';
+        return;
+      }
+    }
+    if (token === routeToken) displayCoverage(tables.coverage);
+  }
+
   async function show(id, view, token) {
     if (!tables) {
       content.innerHTML = '<section class="loading"><h1>History majors</h1><p>Opening the degree paths…</p></section>';
@@ -184,6 +294,7 @@ const degreePathUI = (() => {
       }
     }
     if (token !== routeToken) return;
+    if (id === 'coverage') return showCoverage(token);
     const paths = tables['degree-paths'];
     const path = paths.find(row => row.id === id);
     document.title = (path ? path.school + ' History major' : 'History majors') + ' · Blackball';

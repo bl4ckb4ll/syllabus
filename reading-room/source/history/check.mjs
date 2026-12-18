@@ -16,10 +16,16 @@ const sourceLines = new Map();
 assert.equal(new Set(books.map(row => row.provenance)).size, books.length);
 for (const row of books) {
   const [file, line] = row.provenance.split('#L');
-  assert.match(file, /^(planning\/2026-11-28-history-majors\/[a-z0-9/-]+\.tsv|reading-room\/(web\/data\/yale-provenance\.md|source\/history\/miami-calendar\.tsv))$/);
+  assert.match(file, /^(planning\/2026-12-18-history\/[a-z]+\/readings\.tsv|planning\/2026-11-28-history-majors\/[a-z0-9/-]+\.tsv|reading-room\/(web\/data\/yale-provenance\.md|source\/history\/miami-calendar\.tsv))$/);
   if (!sourceLines.has(file)) sourceLines.set(file, read(file).split('\n'));
   const source = sourceLines.get(file)[Number(line)-1];
   assert.ok(Number(line) >= 2 && source?.trim(), row.id);
+  if (file.startsWith('planning/2026-12-18-history/')) {
+    const fields = source.split('\t');
+    assert.equal(row.id, fields[0] + '-r' + line);
+    assert.equal(row.title, fields[2]);
+    assert.equal(row.source, fields[8]);
+  }
   if (file.endsWith('.tsv') && /^(grinnell|fsu|miami)-history-20/.test(row.path)) {
     assert.ok(source.includes(row.source.split('#')[0]), row.provenance);
   }
@@ -91,7 +97,7 @@ const show = async (path, view) => {
   return content.innerHTML;
 };
 const home = await show();
-assert.equal(home.match(/class="compare-card"/g)?.length, 10);
+assert.equal(home.match(/class="compare-card"/g)?.length, 81);
 select('#find-reading').value = 'Common Sense';
 select('#find-reading').input();
 const results = select('#found-readings');
@@ -102,7 +108,7 @@ select('#phone-only').checked = true;
 select('#phone-only').change();
 const available = books.filter(b => ui.bookAccess.edition(b)).length;
 assert.equal(results.innerHTML.match(/href="sms:/g)?.length, available);
-assert.equal(available, 67);
+assert.equal(available, 83);
 assert.doesNotMatch(results.innerHTML, /A Domestic Drama in Six Acts/);
 assert.doesNotMatch(ui.bookAccess.render({id:'unknown',title:'Common Sense <script>'}), /sms:|<script>/);
 for (const b of works) {
@@ -125,3 +131,38 @@ for (const path of table('degree-paths')) {
 }
 console.log(books.length + ' source rows, ' + archive.length + ' ISBN matches, ' +
   (books.length + works.length) + ' affiliate searches, ' + available + ' history records with phone editions.');
+
+assert.match(home, /href="#degree-path\/coverage"/);
+const audit = await show('coverage');
+assert.match(audit,/School coverage/);
+const counter = select('#coverage-count');
+const displayed = select('#coverage-rows');
+assert.equal(counter.textContent,'Showing 30 of 1252 schools');
+select('#coverage-more').click();
+assert.equal(counter.textContent,'Showing 60 of 1252 schools');
+function filter(key,value) {
+  const control = select('#coverage-' + key);
+  control.value = value;
+  control[key === 'name' ? 'input' : 'change']();
+}
+filter('filter','leads');
+assert.equal(counter.textContent,'Showing 30 of 205 schools');
+assert.doesNotMatch(displayed.innerHTML, /reading records|undefined/);
+filter('filter','open');
+assert.equal(counter.textContent,'Showing 30 of 967 schools');
+filter('filter','books');
+filter('state','MI');
+assert.match(displayed.innerHTML,/University of Michigan-Ann Arbor/);
+filter('state','');
+filter('name','Mississippi Valley State');
+assert.match(counter.textContent,/No schools/);
+filter('frame','all');
+assert.match(displayed.innerHTML,/mvsu-history-2017-2019/);
+assert.match(displayed.innerHTML,/No History row/);
+filter('name','Colorado State University Fort Collins');
+assert.match(displayed.innerHTML,/colostate-history-samples/);
+const csu = await show('colostate-history-samples');
+assert.match(csu,/Required textbook/);
+assert.match(csu,/Reference textbook/);
+assert.match(csu,/history\/west\/readings.tsv#L/);
+console.log('National directory filters, pagination and campus links passed.');
