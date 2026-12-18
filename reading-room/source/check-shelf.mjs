@@ -140,7 +140,23 @@ const degreeCopies = table('data/degree-path-copies.tsv');
 const expectedDegrees = new Map([
   ['grinnell-history-2020-2023', [8, 32, 79]],
   ['fsu-history-2026-example', [13, 39, 47]],
-  ['miami-history-2026-example', [12, 36, 44]]
+  ['miami-history-2026-example', [12, 36, 47]],
+  ['mvsu-history-2017-2019', [13, 39, 18]],
+  ['mvsu-history-other', [4, 0, 4]],
+  ['olemiss-history-example', [11, 33, 25]],
+  ['reed-history-2010-2014', [9, 0, 105]],
+  ['reed-history-other', [11, 0, 123]],
+  ['chicago-history-sections', [15, 0, 193]],
+  ['olemiss-history-other', [35, 0, 79]],
+  ['grinnell-history-other', [11, 0, 96]],
+  ['fsu-history-other', [38, 0, 138]],
+  ['miami-history-other', [30, 0, 72]],
+  ['mit-history-2025-example', [11, 132, 160]],
+  ['mit-history-other', [5, 0, 55]],
+  ['yale-history-global-2024-2026', [12, 12, 125]],
+  ['yale-history-other', [14, 0, 149]],
+  ['usf-history-2026-fuse', [12, 36, 65]],
+  ['usf-history-other', [100, 0, 305]]
 ]);
 assert.deepEqual(new Set(degreePaths.map(path => path.id)), new Set(expectedDegrees.keys()));
 assert.equal(degreePaths.length, expectedDegrees.size);
@@ -180,7 +196,7 @@ for (const row of degreeCopies) {
   assert.ok(row.label && row.detail);
   https(row.url);
 }
-assert.equal(degreeReadings.filter(row => row.work_id === 'arnold').length, 1);
+assert.equal(degreeReadings.filter(row => row.work_id === 'arnold').length, 2);
 const stalinism = degreeReadings.filter(row => row.work_id === 'stalinism');
 assert.equal(stalinism.length, 2);
 assert.equal(unique(stalinism.map(row => row.course)).size, 2);
@@ -189,3 +205,5 @@ assert.ok(stalinism.some(row => row.portion.includes('229')));
 assert.equal(degreeCopies.find(row => row.reading === 'g212fa23-grinnell-l073')?.url,
   'https://www.americanyawp.com/text/05-the-american-revolution/');
 console.log(degreeCourses.length + ' history degree courses, ' + degreeReadings.length + ' sourced reading records across ' + degreePaths.length + ' paths.');
+
+await import('./history/check.mjs');
