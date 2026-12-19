@@ -1,6 +1,6 @@
 # Finding the books in a history major
 
-Start with the [ten-school collection](../../../planning/2026-11-28-history-majors/README.md). Each [reading](../../web/data/degree-path-readings.tsv) points to the institution’s evidence in `source`, a page or section in `locator` and the repository file and line in `provenance`. A reading is one recorded use in a course. Repeated assignments retain their own dates, portions and editions.
+The [first national search](../../../planning/2026-12-18-history/README.md) added 71 schools. The [follow-up](../../../planning/2026-12-18-history/followup/README.md) checked 613 distinct URLs, added 86 more schools and recorded which places still lack evidence. The initial examples come from the [ten-school collection](../../../planning/2026-11-28-history-majors/README.md). Each [reading](../../web/data/degree-path-readings.tsv) points to the institution’s evidence in `source`, a page or section in `locator` and the repository file and line in `provenance`. A reading is one recorded use in a course. Repeated assignments retain their own dates, portions and editions.
 
 ## Find a syllabus
 
@@ -25,13 +25,15 @@ Other intake sources include university PDFs, bookshop adoptions, professor site
 node reading-room/source/history/build.mjs
 node reading-room/source/history/build.mjs --write
 node reading-room/source/check-shelf.mjs
-node --test reading-room/source/history/*.test.mjs reading-room/source/check-open-study.mjs
+node --test planning/2026-12-18-history/*/*.test.mjs reading-room/source/history/*.test.mjs reading-room/source/check-open-study.mjs
 node reading-room/source/history/standalone.mjs /tmp/Blackball-history.html
 ```
 
-The first command checks for drift. The second rewrites the five degree tables. The three edited selections for Grinnell, Florida State and Miami and their copy annotations are retained as inputs. [intake.mjs](intake.mjs) joins other sections to the existing source tables. [mit.mjs](mit.mjs), [yale.mjs](yale.mjs) and [usf.mjs](usf.mjs) handle their school-specific rules. Keep the reviewed source tables append-only where possible. Recheck line anchors and IDs before moving rows. The standalone command writes a new file containing the same HTML, scripts, data, local texts and fonts. Reader accounts and hosted study services stay online.
+The first command checks for drift. The second rewrites the five degree tables and the school coverage directory. [national.mjs](national.mjs) imports reviewed sections. [major-examples.mjs](major-examples.mjs) checks the distribution of credits for Monticello and Chattanooga, including each missing course. [coverage.mjs](coverage.mjs) records search results separately. The three edited selections for Grinnell, Florida State and Miami and their copy annotations are retained as inputs. [intake.mjs](intake.mjs) joins other sections to the existing source tables. [mit.mjs](mit.mjs), [yale.mjs](yale.mjs) and [usf.mjs](usf.mjs) handle their school-specific rules. Keep the reviewed source tables append-only where possible. Recheck line anchors and IDs before moving rows. The standalone command writes a new file containing the same HTML, scripts, data, local texts and fonts. Reader accounts and hosted study services stay online.
 
 ## Find an edition
+
+See [the national access review](../../../planning/2026-12-18-history/README.md#access-evidence) and [the follow-up checks](../../../planning/2026-12-18-history/followup/access/README.md) for all three Archive searches, accepted candidates and phone catalog matches.
 
 ```
 node reading-room/source/history/discover-archive.mjs reading-room/web/data/degree-path-readings.tsv --save /tmp/history-archive > /tmp/archive-candidates.tsv

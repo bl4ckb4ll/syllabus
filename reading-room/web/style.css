@@ -1363,3 +1363,26 @@ details[open]>summary:after {
 .book-access .sourceLine { display: flex; gap: .5rem 1.2rem; flex-wrap: wrap; align-items: baseline; }
 .book-access a { overflow-wrap: anywhere; }
 .degree-meta,.degree-reading summary,.degree-course summary { overflow-wrap: anywhere; }
+
+.coverage-controls { display: grid; grid-template-columns: 2fr 1fr 1.5fr 1.3fr; gap: .85rem; margin-block: 1.6rem 1rem; }
+.coverage-note { max-width: 78ch; }
+.campus-list { margin: .75rem 0 1.4rem; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 0 1.5rem; }
+.campus { border-top: 1px solid var(--line); padding: 1rem 0; overflow-wrap: anywhere; }
+.campus h2 { font-size: 1.4rem; margin: .25rem 0; }
+.campus p { margin: .35rem 0; }
+.campus details { font-size: .9rem; }
+.campus summary { cursor: pointer; }
+#coverage-more[hidden] { display: none; }
+@media (max-width: 850px) { .coverage-controls { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .coverage-controls { grid-template-columns: 1fr; } }
+
+.history-pairs { display: flex; flex-wrap: wrap; gap: .65rem 1.5rem; padding: 0 0 1.25rem; }
+.history-pair { display: grid; gap: 2rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.history-pair section { min-width: 0; overflow-wrap: anywhere; }
+.history-pair .study-field { margin-bottom: .65rem; }
+.history-pair select { max-width: 100%; min-width: 0; text-overflow: ellipsis; }
+.history-pair h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin: 1rem 0 .5rem; }
+.compare-reading { border-top: 1px solid var(--line); padding: .7rem 0; }
+.compare-reading > p { margin: .1rem 0 .35rem; }
+.compare-reading > .degree-reading { margin: .3rem 0; }
+@media (max-width: 690px) { .history-pair { grid-template-columns: minmax(0, 1fr); } }
