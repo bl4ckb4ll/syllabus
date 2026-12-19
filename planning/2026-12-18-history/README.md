@@ -1,8 +1,12 @@
 # Where can someone see what a History major reads?
 
+The [follow-up search](followup/README.md) brings the collection to **2,945 reading records at 167 schools**. It includes a record of each URL checked, two more major examples, and a review of editions for all 644 additional readings.
+
+## First national pass
+
 [Open the Reading Room](../../reading-room/README.md) and select **History majors** for the books. **School coverage** shows the search results for each institution, including the places where we have no books yet. The [coverage table](../../reading-room/web/data/history-coverage.tsv) also works without the site.
 
-On December 18, 2026, we have **2,301 reading records at 81 institutions** in 29 states and DC. One record is a use or listing in a specific section. A text may appear in several classes, as a single assigned chapter or as an optional reference. The [earlier collection](../2026-11-28-history-majors/) includes nine example degree paths and a Chicago collection. This pass adds 71 schools, 120 section examples and 416 reading records. Some sections teach nonmajors as well. A section may have no established place in the current major.
+The first national pass on December 18, 2026 yielded **2,301 reading records at 81 institutions** in 29 states and DC. One record is a use or listing in a specific section. A text may appear in several classes, as a single assigned chapter or as an optional reference. The [earlier collection](../2026-11-28-history-majors/) includes nine example degree paths and a Chicago collection. This pass adds 71 schools, 120 section examples and 416 reading records. Some sections teach nonmajors as well. A section may have no established place in the current major.
 
 ## What remains
 

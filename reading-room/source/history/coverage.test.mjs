@@ -1,14 +1,14 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {reportingUnits} from './coverage.mjs';
-import {national,collections} from './national.mjs';
+import {national,collections,later} from './national.mjs';
 import {rows,data} from './intake.mjs';
 
 const list = rows(data+'history-coverage.tsv');
 const programs = list.filter(r=>r.report !== 'no_row');
 const read = file => rows(national+file+'.tsv');
 const readings = rows(data+'degree-path-readings.tsv');
-const newRows = readings.filter(b=>b.provenance.startsWith(national));
+const newRows = readings.filter(b=>b.provenance.startsWith(national) && !b.provenance.startsWith(later));
 
 test('retain both annual hostnames, separate campuses and strongest reporting status',()=>{
   const first = {unitid:'1',domain:'one.edu',status:'second_only',institution:'A'};
@@ -26,11 +26,11 @@ test('directory, domain leads and reviewed reading counts remain distinct',()=>{
   assert.equal(programs.filter(r=>!['GU','PR'].includes(r.state)).length,1245);
   assert.equal(programs.filter(r=>r.batches).length,1252);
   assert.deepEqual(['first','second_only','zero'].map(s=>programs.filter(r=>r.report===s).length),[1200,6,46]);
-  assert.equal(programs.filter(r=>r.path).length,80);
-  assert.equal(programs.filter(r=>!r.path && +r.web + +r.portal + +r.cc_urls).length,205);
-  assert.equal(list.filter(r=>r.path).length,81);
-  assert.equal(list.reduce((n,r)=>n+Number(r.readings),0),2301);
-  assert.equal(list.reduce((n,r)=>n+Number(r.courses),0),484);
+  assert.equal(programs.filter(r=>r.path).length,166);
+  assert.equal(programs.filter(r=>!r.path && +r.web + +r.portal + +r.cc_urls).length,138);
+  assert.equal(list.filter(r=>r.path).length,167);
+  assert.equal(list.reduce((n,r)=>n+Number(r.readings),0),2945);
+  assert.equal(list.reduce((n,r)=>n+Number(r.courses),0),644);
   assert.equal(list.find(r=>r.unitid==='166683').report,'second_only');
   const missing = list.find(r=>r.unitid==='176044');
   assert.ok(missing.report==='no_row' && +missing.readings>0);

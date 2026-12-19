@@ -2,7 +2,8 @@
 
 const degreePathUI = (() => {
   const nationalRevision = '9db495dd4a1c1be84424f5d6ac94bbdfdcff53b9';
-  const nationalGuide = 'https://github.com/bl4ckb4ll/syllabus/blob/' + nationalRevision + '/planning/2026-12-18-history/README.md';
+  const followupRevision = 'ca730aab1a2b69f45885de9cd69fae51d0b5cd99';
+  const nationalGuide = 'https://github.com/bl4ckb4ll/syllabus/blob/' + followupRevision + '/planning/2026-12-18-history/followup/README.md';
   let tables;
   let lastRoute = 'degree-path';
 
@@ -47,6 +48,11 @@ const degreePathUI = (() => {
     return `<div class="pagehead"><div><h1>History majors</h1>
       <p class="sub">What would you read at ${schools.length} different colleges? Explore a sample major or compare individual sections. The ${count.toLocaleString('en-US')} records include repeat assignments, optional works and bookstore listings.</p></div>
       ${link('School coverage','degree-path/coverage','aside-link')}</div>
+    <div class="history-pairs">
+      ${link('Compare two courses','degree-path/compare','textlink')}
+      ${link('Arkansas · all 11 course lists','degree-path/uam-history-2023','textlink')}
+      ${link('Chattanooga · 10 of 13','degree-path/utc-history-2016','textlink')}
+    </div>
     <div class="history-search">
       <label for="find-reading">Find a book, author, course or school</label>
       <input id="find-reading" type="search" placeholder="Try Common Sense, Douglass or HIST 355">
@@ -113,7 +119,8 @@ const degreePathUI = (() => {
   function renderEvent(reading, course, showCourse, heading) {
     const book = reading.work_id && getBook(reading.work_id);
     const copies = tables['degree-path-copies'].filter(row => row.reading === reading.id);
-    const revision = reading.provenance.startsWith('planning/2026-12-18-history/') ? nationalRevision :
+    const revision = reading.provenance.startsWith('planning/2026-12-18-history/followup/') ? followupRevision :
+      reading.provenance.startsWith('planning/2026-12-18-history/') ? nationalRevision :
       reading.provenance.startsWith('planning/') ?
       '9c4ad1b2286b85902dbb13842b54ed9512465e68' : '9060375a8b8219665ce91856332a24bfe1d32ac5';
     const evidence = 'https://github.com/bl4ckb4ll/syllabus/blob/' + revision + '/' + reading.provenance;
@@ -187,6 +194,80 @@ const degreePathUI = (() => {
     readings.filter(reading => reading.course === course.course), gaps.filter(gap => gap.course === course.course), courseById)).join('')}</ol>`}`;
   }
 
+  function compareSections(pair) {
+    const bySchool = new Map();
+    const paths = new Map(tables['degree-paths'].map(p=>[p.id,p]));
+    const assigned = new Set(tables['degree-path-readings'].map(r=>r.course));
+    const courses = tables['degree-path-courses'].filter(c=>assigned.has(c.course));
+    const byId = new Map(courses.map(c=>[c.course,c]));
+    const schoolOf = c => paths.get(c.path).school;
+    for (const course of courses) {
+      const school = schoolOf(course);
+      if (!bySchool.has(school)) bySchool.set(school,[]);
+      bySchool.get(school).push(course);
+    }
+    const schools = [...bySchool.keys()].sort((a,b)=>a.localeCompare(b,'en'));
+    const sides = ['left','right'];
+    const parts = (pair || '').split('~');
+    const picked = ['utc-2100','utc-4020'].map((id,i)=>byId.get(parts[i]) || byId.get(id));
+    const options = (rows,selected) => rows.map(([value,label]) =>
+      `<option value="${esc(value)}"${value===selected?' selected':''}>${esc(label)}</option>`).join('');
+    const button = (a,b,label) => link(label,'degree-path/compare/'+a+'~'+b,'textlink');
+    content.innerHTML = `<div class="pagehead"><div><h1>Compare History courses</h1>
+      <p class="sub">Select two sections. Open a title for its assigned pages, edition and source.</p></div>
+      ${link('All colleges','degree-path','aside-link')}</div>
+      <div class="history-pairs">
+        ${button('utc-2100','utc-4020','Methods and capstone')}
+        ${button('bu-200-s19','bu-200-f19','Two instructors at Boston University')}
+        ${button('uprm-3241-d-2017','uprm-3242-d-2017','Puerto Rico I and II')}
+        ${button('uam-3513','unm-491-fa16','Historiography at two schools')}
+      </div>
+      <div class="history-pair">${sides.map((side,i)=>`<section>
+        <label class="study-field">School ${i+1}<select id="school-${side}">${options(schools.map(s=>[s,s]),schoolOf(picked[i]))}</select></label>
+        <label class="study-field">Section ${i+1}<select id="section-${side}"></select></label>
+        <div id="books-${side}"></div></section>`).join('')}</div>
+      <p>${link('All colleges','degree-path','textlink')}</p>`;
+    document.title='Compare History courses · Blackball';
+    function draw(i) {
+      const c=picked[i], path=paths.get(c.path);
+      const list=tables['degree-path-readings'].filter(r=>r.course===c.course);
+      const status=new Map();
+      for(const r of list)status.set(r.status,(status.get(r.status)||0)+1);
+      const shared = new Set(tables['degree-path-readings'].filter(r=>r.course===picked[1-i].course).map(r=>keyText(r.title)));
+      content.querySelector('#books-'+sides[i]).innerHTML=`
+        <h2>${esc(c.title)}</h2>
+        <p class="small">${[c.code,c.term,c.instructor].filter(Boolean).map(esc).join(' · ')}</p>
+        <p>${esc(c.placement)}</p>
+        <p class="sourceLine">${external('Course source',c.source,'textlink')} ${link('Program context',routeFor('degree-path',path.id),'textlink')}</p>
+        <p class="small">${[...status].map(([s,n])=>n+' × '+esc(s)).join(' · ')}</p>
+        ${list.map(r=>`<div class="compare-reading">
+          <span class="small">${esc(r.status)}${shared.has(keyText(r.title))?' · Same title in both':''}</span>
+          ${renderReading([r],byId)}
+          ${r.portion?'<p class="small">'+esc(r.portion)+'</p>':''}
+        </div>`).join('')}`;
+    }
+    function refresh() {
+      picked.forEach((_,i)=>draw(i));
+      lastRoute = 'degree-path/compare/'+picked.map(c=>c.course).join('~');
+      if (typeof history!=='undefined' && typeof location!=='undefined' && location.hash!=='#'+lastRoute) {
+        try { history.replaceState(null,'','#'+lastRoute); } catch { /* File viewers may disallow URL changes. */ }
+      }
+    }
+    sides.forEach((side,i)=>{
+      const school=content.querySelector('#school-'+side);
+      const section=content.querySelector('#section-'+side);
+      function populate() {
+        const choices=bySchool.get(schoolOf(picked[i]));
+        section.innerHTML=options(choices.map(c=>[c.course,[c.code,c.term,c.instructor,c.title].filter(Boolean).join(' · ')]),picked[i].course);
+      }
+      populate();
+      school.addEventListener('change',()=>{picked[i]=bySchool.get(school.value)[0];populate();refresh();});
+      section.addEventListener('change',()=>{picked[i]=byId.get(section.value);refresh();});
+    });
+    refresh();
+  }
+
+
   const hasLead = row => Number(row.web) + Number(row.cc_urls) + Number(row.portal) > 0;
   const category = row => row.path ? 'books' : hasLead(row) ? 'leads' : 'open';
   const statusLabels = {
@@ -209,6 +290,7 @@ const degreePathUI = (() => {
       <details><summary class="small">Search details</summary>
         <p>${esc(statusLabels[row.report])} · ${esc(row.domains.split('|').join(', ') || 'Domain unknown')}</p>
         <p>Web · ${esc(web)} · ${esc(row.extracted)} of ${esc(row.pdf_attempts)} PDFs yielded text</p>
+        ${+row.checked ? '<p>Follow-up · ' + esc(row.readable) + ' of ' + esc(row.checked) + ' URLs yielded text. Contents may be unrelated.</p>' : ''}
         <p>Common Crawl · ${esc(+row.cc_urls ? row.cc_urls + ' candidate URLs' : crawlLabels[row.cc_status])}</p>
         ${+row.portal ? '<p>Public portal · ' + esc(row.portal) + ' section candidates</p>' : ''}
         ${row.lead ? external('Inspect a candidate source',row.lead,'textlink') : ''}
@@ -294,6 +376,7 @@ const degreePathUI = (() => {
       }
     }
     if (token !== routeToken) return;
+    if (id === 'compare') return compareSections(view);
     if (id === 'coverage') return showCoverage(token);
     const paths = tables['degree-paths'];
     const path = paths.find(row => row.id === id);

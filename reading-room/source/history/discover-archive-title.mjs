@@ -2,6 +2,8 @@
 // Use one collection's readings.tsv (IDs derived from course and line), or a
 // table with stable IDs. Review title, author, volume and edition by hand.
 // node discover-archive-title.mjs readings.tsv --save /tmp/archive > candidates.tsv
+// Optional second pass only for explicit misses from discover-archive.mjs:
+// node discover-archive-title.mjs readings.tsv --isbn-misses isbn-results.tsv --save /tmp/archive
 // Use --offline /tmp/archive to replay the same response bytes.
 import {readFile, writeFile, mkdir} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
@@ -25,10 +27,42 @@ function terms(row) {
 }
 const sha256 = b => createHash('sha256').update(b).digest('hex');
 
-export async function findCopies(rows, get) {
+// Hand off only if every valid ISBN for the reading returned an explicit miss.
+// A partial result, stale identity, network error or rejected match cannot do so.
+function confirmedMisses(rows, text) {
+  const [header,...lines] = text.replace(/\r?\n$/, '').split(/\r?\n/);
+  const fields = header.split('\t');
+  for (const key of ['reading','isbn','identifier','assigned_title','assigned_author','status']) {
+    if (!fields.includes(key)) throw Error('Missing ISBN result field ' + key);
+  }
+  const index = new Map(rows.map(row => [row.id,{row, codes:new Set(readingISBNs(row)), seen:new Map()}]));
+  for (const line of lines) {
+    const cells = line.split('\t');
+    if (cells.length !== fields.length) throw Error('Malformed ISBN result');
+    const r = Object.fromEntries(fields.map((key,i) => [key,cells[i]]));
+    const entry = index.get(r.reading);
+    if (!entry || compact(entry.row.title) !== r.assigned_title || compact(entry.row.author) !== r.assigned_author)
+      throw Error('Mismatched reading in ISBN result ' + r.reading);
+    if (!entry.codes.size && !r.isbn && !r.identifier && ['missing','invalid'].includes(r.status)) continue;
+    const previous = entry.seen.get(r.isbn);
+    if (!entry.codes.has(r.isbn) || (previous && previous !== r.status) ||
+        !(r.status === 'no match' && !r.identifier || r.status === 'review' && r.identifier))
+      throw Error('Unconfirmed ISBN status for ' + r.reading);
+    entry.seen.set(r.isbn,r.status);
+  }
+  const misses = new Set();
+  for (const {row,codes,seen} of index.values()) {
+    if (codes.size !== seen.size) throw Error('Missing ISBN result for ' + row.id);
+    if (codes.size && [...seen.values()].every(s => s === 'no match')) misses.add(row.id);
+  }
+  return misses;
+}
+
+export async function findCopies(rows, get, isbnResults) {
+  const misses = isbnResults === undefined ? null : confirmedMisses(rows,isbnResults);
   const queries = new Map();
   for (const r of rows) {
-    if (readingISBNs(r).length) continue;
+    if (misses ? !misses.has(r.id) : readingISBNs(r).length) continue;
     const search = terms(r);
     if (!search) continue;
     if (!queries.has(search.clause)) queries.set(search.clause, {...search, readings:[]});
@@ -98,10 +132,12 @@ export function parseReadings(text) {
 }
 
 async function main() {
-  const {positionals, values} = parseArgs({allowPositionals:true, options:{save:{type:'string'}, offline:{type:'string'}}});
+  const {positionals, values} = parseArgs({allowPositionals:true, options:{save:{type:'string'}, offline:{type:'string'}, 'isbn-misses':{type:'string'}}});
   if (positionals.length !== 1 || (values.save && values.offline))
-    throw Error('Usage: node discover-archive-title.mjs readings.tsv [--save DIR | --offline DIR]');
+    throw Error('Usage: node discover-archive-title.mjs readings.tsv [--isbn-misses ISBN_RESULTS.tsv] [--save DIR | --offline DIR]');
   const rows = parseReadings(await readFile(positionals[0],'utf8'));
+  const previous = values['isbn-misses'];
+  const isbnResults = previous === undefined ? undefined : await readFile(previous,'utf8');
   if (values.save) await mkdir(values.save,{recursive:true});
   const out = await findCopies(rows, async url=>{
     const filename = sha256(url)+'.json';
@@ -111,7 +147,7 @@ async function main() {
     const bytes = Buffer.from(await res.arrayBuffer());
     if (values.save) await writeFile(resolve(values.save,filename),bytes);
     return bytes;
-  });
+  }, isbnResults);
   const fields = ['reading','identifier','title','creator','year','access','assigned_title','author','edition','query','batch_hash','page','pages','status'];
   console.log(fields.join('\t'));
   for (const match of out) console.log(fields.map(k=>compact(match[k])).join('\t'));

@@ -70,3 +70,24 @@ test('incomplete, changing or invalid results stop the search', async () => {
     ? first : JSON.stringify({response:{start:250, numFound:250, docs:[]}})), /changing/);
   await assert.rejects(findCopies(input, () => '{}'), /Unexpected response/);
 });
+
+const isbnOutput = 'reading\tisbn\tidentifier\tassigned_title\tassigned_author\tstatus\n';
+const misses = 'first\t9781250117120\t\tThe Story of American Freedom\tEric Foner\tno match\n';
+const isbnRows = [{...record,id:'first',isbn:'9781250117120'}];
+test('a separate title pass recovers only explicit ISBN misses and keeps edition context', async () => {
+  const catalogResponse = catalog([{identifier:'candidate1',title:record.title,creator:'Foner, Eric'}]);
+  const rows = [{...isbnRows[0],edition:'2002'}, {...record,id:'other'}];
+  const result=await findCopies(rows, async()=>catalogResponse, isbnOutput+misses+
+    'other\t\t\tThe Story of American Freedom\tEric Foner\tmissing\n');
+  assert.deepEqual(result.map(r=>[r.reading,r.identifier,r.edition]),[['first','candidate1','2002']]);
+  const multiple = [{...isbnRows[0],isbn:'9781250117120, 9780743202190'}];
+  assert.deepEqual(await findCopies(multiple,async()=>catalogResponse,isbnOutput+misses+
+    'first\t9780743202190\texact1\tThe Story of American Freedom\tEric Foner\treview\n'),[]);
+});
+test('invalid, incomplete or mismatched ISBN result sets fail before title lookup', async () => {
+  const forbidden=()=>{throw Error('unexpected lookup')};
+  await assert.rejects(findCopies(isbnRows,forbidden,isbnOutput),/Missing ISBN result/);
+  await assert.rejects(findCopies(isbnRows,forbidden,isbnOutput+misses.replace('Foner','Anderson')),/Mismatched/);
+  await assert.rejects(findCopies(isbnRows,forbidden,isbnOutput+misses.replace('no match','unavailable')),/Unconfirmed/);
+  await assert.rejects(findCopies(isbnRows,forbidden,isbnOutput+misses+misses.replace('no match','review').replace('\t\t','\titem1\t')),/Unconfirmed/);
+});

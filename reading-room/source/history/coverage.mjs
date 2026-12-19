@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {pathToFileURL} from 'node:url';
 import {readFileSync,writeFileSync} from 'node:fs';
 import {root, data, rows, table} from './intake.mjs';
-import {national} from './national.mjs';
+import {national,followup} from './national.mjs';
 
 const read = name => rows(national + name + '.tsv');
 export const statuses = ['first','second_only','zero','no_row'];
@@ -41,7 +41,9 @@ export function coverage(paths, courses, books) {
   const captures = groupBy(read('cc-national/output/candidates'),'unitid');
   const targets = new Map(read('portals/targets').map(r => [r.slug,r.unitid]));
   const portal = groupBy(read('portals/sections').map(r => ({...r,unitid:targets.get(r.slug)})),'unitid');
-  const campuses = read('campuses');
+  const campuses = read('campuses').concat(followup.flatMap(folder=>read('followup/'+folder+'/campuses')));
+  const queue = groupBy(read('followup/queue'),'unitid');
+  const attempts = new Map(read('followup/receipts').map(r=>[r.url,r]));
   const assigned = new Map(campuses.map(r => [r.unitid,r]));
   assert.equal(assigned.size, campuses.length);
   assert.equal(new Set(campuses.map(r => r.school)).size, campuses.length);
@@ -65,11 +67,14 @@ export function coverage(paths, courses, books) {
     const ids = new Set(examples.map(p => p.id));
     const courseCount = ids.size ? courses.filter(c => ids.has(c.path)).length : 0;
     const readingCount = ids.size ? books.filter(b => ids.has(b.path)).length : 0;
-    const first = extracted[0]?.url || pages[0]?.source ||
+    const checked = (queue.get(unitid) || []).filter(l=>attempts.has(l.url));
+    const text = checked.filter(l=>attempts.get(l.url).status==='extracted');
+    const first = text.find(l=>extracted.some(r=>r.url===l.url))?.url || text.find(l=>/syllab/i.test(l.url))?.url ||
+      text[0]?.url || extracted[0]?.url || pages[0]?.source ||
       matches.find(m => m.signal.includes('syllabus') && m.signal.includes('course') && m.url.startsWith('https://'))?.url ||
       captures.get(unitid)?.find(m => m.url.startsWith('https://'))?.url;
     output.push({unitid,institution,state,city,report,domains:[...domains].join('|'),batches:batches.join('|'),
-      web:urls.size,pdf_attempts:lookup(pdfs).length,extracted:extracted.length,portal:pages.length,
+      web:urls.size,checked:checked.length,readable:text.length,pdf_attempts:lookup(pdfs).length,extracted:extracted.length,portal:pages.length,
       cc_status:cc.status,cc_urls:cc.total,lead:first || '',path:examples[0]?.id || '',
       courses:courseCount,readings:readingCount});
   }

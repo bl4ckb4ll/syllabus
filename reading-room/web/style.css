@@ -1375,3 +1375,14 @@ details[open]>summary:after {
 #coverage-more[hidden] { display: none; }
 @media (max-width: 850px) { .coverage-controls { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 480px) { .coverage-controls { grid-template-columns: 1fr; } }
+
+.history-pairs { display: flex; flex-wrap: wrap; gap: .65rem 1.5rem; padding: 0 0 1.25rem; }
+.history-pair { display: grid; gap: 2rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.history-pair section { min-width: 0; overflow-wrap: anywhere; }
+.history-pair .study-field { margin-bottom: .65rem; }
+.history-pair select { max-width: 100%; min-width: 0; text-overflow: ellipsis; }
+.history-pair h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin: 1rem 0 .5rem; }
+.compare-reading { border-top: 1px solid var(--line); padding: .7rem 0; }
+.compare-reading > p { margin: .1rem 0 .35rem; }
+.compare-reading > .degree-reading { margin: .3rem 0; }
+@media (max-width: 690px) { .history-pair { grid-template-columns: minmax(0, 1fr); } }

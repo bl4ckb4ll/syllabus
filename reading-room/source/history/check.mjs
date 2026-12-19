@@ -16,7 +16,7 @@ const sourceLines = new Map();
 assert.equal(new Set(books.map(row => row.provenance)).size, books.length);
 for (const row of books) {
   const [file, line] = row.provenance.split('#L');
-  assert.match(file, /^(planning\/2026-12-18-history\/[a-z]+\/readings\.tsv|planning\/2026-11-28-history-majors\/[a-z0-9/-]+\.tsv|reading-room\/(web\/data\/yale-provenance\.md|source\/history\/miami-calendar\.tsv))$/);
+  assert.match(file, /^(planning\/2026-12-18-history\/(?:followup\/)?[a-z]+\/readings\.tsv|planning\/2026-11-28-history-majors\/[a-z0-9/-]+\.tsv|reading-room\/(web\/data\/yale-provenance\.md|source\/history\/miami-calendar\.tsv))$/);
   if (!sourceLines.has(file)) sourceLines.set(file, read(file).split('\n'));
   const source = sourceLines.get(file)[Number(line)-1];
   assert.ok(Number(line) >= 2 && source?.trim(), row.id);
@@ -97,7 +97,7 @@ const show = async (path, view) => {
   return content.innerHTML;
 };
 const home = await show();
-assert.equal(home.match(/class="compare-card"/g)?.length, 81);
+assert.equal(home.match(/class="compare-card"/g)?.length, 167);
 select('#find-reading').value = 'Common Sense';
 select('#find-reading').input();
 const results = select('#found-readings');
@@ -108,7 +108,7 @@ select('#phone-only').checked = true;
 select('#phone-only').change();
 const available = books.filter(b => ui.bookAccess.edition(b)).length;
 assert.equal(results.innerHTML.match(/href="sms:/g)?.length, available);
-assert.equal(available, 83);
+assert.equal(available, 108);
 assert.doesNotMatch(results.innerHTML, /A Domestic Drama in Six Acts/);
 assert.doesNotMatch(ui.bookAccess.render({id:'unknown',title:'Common Sense <script>'}), /sms:|<script>/);
 for (const b of works) {
@@ -146,10 +146,10 @@ function filter(key,value) {
   control[key === 'name' ? 'input' : 'change']();
 }
 filter('filter','leads');
-assert.equal(counter.textContent,'Showing 30 of 205 schools');
+assert.equal(counter.textContent,'Showing 30 of 138 schools');
 assert.doesNotMatch(displayed.innerHTML, /reading records|undefined/);
 filter('filter','open');
-assert.equal(counter.textContent,'Showing 30 of 967 schools');
+assert.equal(counter.textContent,'Showing 30 of 948 schools');
 filter('filter','books');
 filter('state','MI');
 assert.match(displayed.innerHTML,/University of Michigan-Ann Arbor/);
@@ -166,3 +166,20 @@ assert.match(csu,/Required textbook/);
 assert.match(csu,/Reference textbook/);
 assert.match(csu,/history\/west\/readings.tsv#L/);
 console.log('National directory filters, pagination and campus links passed.');
+
+const compare = await show('compare','utc-2100~utc-4020');
+assert.match(compare,/Compare History courses/);
+assert.match(select('#books-left').innerHTML,/Preface and chapters 1–7/);
+assert.match(select('#books-right').innerHTML,/Selected sections of chapters 1–6/);
+assert.match(select('#books-right').innerHTML,/Same title in both/);
+assert.doesNotMatch(select('#section-left').innerHTML,/utc-world-gap/);
+select('#school-right').value='University of Puerto Rico at Mayagüez';
+select('#school-right').change();
+assert.match(select('#section-right').innerHTML,/uprm-3241-d-2017/);
+select('#section-right').value='uprm-3242-d-2017';
+select('#section-right').change();
+assert.match(select('#books-right').innerHTML,/uprm-3242-d-2017-r/);
+assert.doesNotMatch(select('#books-left').innerHTML,/Same title in both/);
+assert.match(await show('uam-history-2023'),/33 credits/);
+assert.match(await show('utc-history-2016'),/Choose a different World course/);
+console.log('Course comparison, shared titles and historical degree examples passed.');

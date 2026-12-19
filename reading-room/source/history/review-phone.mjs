@@ -34,7 +34,7 @@ const extra = {
   paine:['Common Sense and Related Writings'],
   douglass:['Narrative of the Life of Frederick Douglass','Narrative of Frederick Douglass','Frederick Douglass Narrative','Narrative of the Life'],
   stowe:['Uncle Tom’s Cabin'], locke:['Second Treatise on Civil Government','Second Treatise of Civil Government','Second Treatise'],
-  engels:['Condition of the Working Class in England'], equiano:['Interesting Narrative','Life of Olaudah Equiano'],
+  engels:['Condition of the Working Class in England'], equiano:['Interesting Narrative','Life of Olaudah Equiano','Life of Equiano'],
   herodotus:['Histories','The History'], thucydides:['Peloponnesian War'],
   northup:['12 Years a Slave'], atreus:['Eumenides','Libation Bearers','Oresteia'],
   dubois:['Souls of Black Folk'], anabasis:['Anabasis of Cyrus'],

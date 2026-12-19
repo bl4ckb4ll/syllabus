@@ -1,17 +1,24 @@
 // Editorial intake is explicit. Neither search hits nor index entries can add books.
 import assert from 'node:assert/strict';
+import {arrangeExample,orderedSections} from './major-examples.mjs';
 import {rows} from './intake.mjs';
 
 export const national = 'planning/2026-12-18-history/';
 export const collections = ['wi','midwest','portals','south','northeast','texas','greatlakes','west','eastern'];
 
+export const followup = ["atlantic","interior","newengland","pacific","plains","prairie","local","chattanooga","puerto"];
+export const later = national+'followup/';
+
 export function addNational(paths, courses, books, gaps, copies) {
   const courseIds = new Set(courses.map(c => c.course));
   const schoolNames = new Set(paths.map(p => p.school));
-  for (const folder of collections) {
+  for (const folder of [...collections, ...followup.map(f=>'followup/'+f), 'followup/alaska']) {
     const input = national + folder + '/';
     const programs = new Map();
-    for (const {slug, school, catalog, scope} of rows(input + 'schools.tsv')) {
+    // Additional sections retain the original Fairbanks school and course order.
+    const supplemental = folder==='followup/alaska';
+    if (supplemental) programs.set('uaf',paths.find(p=>p.id==='uaf-history-samples'));
+    for (const {slug, school, catalog, scope} of supplemental ? [] : rows(input + 'schools.tsv')) {
       assert.ok(!programs.has(slug) && !schoolNames.has(school), school);
       schoolNames.add(school);
       const path = {id:slug + '-history-samples', school, catalog, scope, kind:'collection',
@@ -27,9 +34,10 @@ export function addNational(paths, courses, books, gaps, copies) {
       courseIds.add(c.course);
       const section = {...c, path:path.id, order:++path.expected_courses, requirement_slot:'Section sample'};
       sections.set(c.course,section);
-      courses.push(section);
     }
     const remaining = new Set(sections.keys());
+    for (const program of programs.values()) arrangeExample(input,program,sections,paths,gaps);
+    courses.push(...orderedSections(programs,sections));
     const file = input + 'readings.tsv';
     for (const [i, r] of rows(file).entries()) {
       const section = sections.get(r.course);
@@ -40,6 +48,9 @@ export function addNational(paths, courses, books, gaps, copies) {
       if (/^The American Yawp Reader$/i.test(r.title)) {
         copies.push({reading:id, label:'Read The American Yawp Reader online', url:'https://www.americanyawp.com/reader/',
           detail:'Primary sources organized by chapter.'});
+      } else if (r.course==='uam-1023' && r.title==='World History, Volume 2: From 1400') {
+        copies.push({reading:id,label:'Read World History, Volume 2 at OpenStax',
+          url:'https://openstax.org/details/books/world-history-volume-2',detail:'The instructor links the free online edition.'});
       } else if (/^The American Yawp(?:$|:)/i.test(r.title)) {
         copies.push({reading:id, label:'Read The American Yawp online', url:'https://www.americanyawp.com/',
           detail:'Open textbook. Check the syllabus for the volume and chapter numbers.'});
@@ -48,5 +59,5 @@ export function addNational(paths, courses, books, gaps, copies) {
     assert.deepEqual([...remaining], [], 'Section lacks a reading');
     for (const path of programs.values()) assert.ok(path.expected_courses, path.id);
   }
-  copies.push(...rows(national + 'access/copies.tsv'));
+  copies.push(...rows(national + 'access/copies.tsv'), ...rows(later + 'access/copies.tsv'));
 }
