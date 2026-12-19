@@ -1,0 +1,14 @@
+reader	key	mappings	source_url	bytes	source_git_blob_sha1	start_found
+inferno-longfellow	4	1	https://raw.githubusercontent.com/standardebooks/dante-alighieri_the-divine-comedy_henry-wadsworth-longfellow/44145f1165d9d6258ce6bee4723ac17475845ab5/src/epub/text/inferno.xhtml	431987	ad35792f833eac9066b05471ed3d156ce6f246ca	yes
+paine	6	2	https://raw.githubusercontent.com/GITenberg/Common-Sense_147/83b86080b873e9ab3799ee3ff37ed208c10daa86/147-0.txt	148133	cb0c5ecc80d1d64a1b95c39c459795c4bacb986e	yes
+prince	8	1	https://raw.githubusercontent.com/GITenberg/The-History-of-Mary-Prince-a-West-Indian-Slave_17851/ccdc16469518df74004f0880a15c6d16dcd43979/17851.txt	172518	6f478d1c8b8a89bf15ac2b5218ebcce5e8653bcc	yes
+northup	9	1	https://raw.githubusercontent.com/GITenberg/Twelve-Years-a-Slave--13-Narrative-of-Solomon-Northup-a-Citizen-of-New-York-Kidnapped-in-Wash__45631/32f900ca484018defd85bf765f191ebe34cf671f/45631.txt	503814	cd642fb9a859bb54b1f23def7f68ab9433cf1933	yes
+locke	10	1	https://raw.githubusercontent.com/GITenberg/Second-Treatise-of-Government_7370/ccf880caa69480d374c536bb6f506079d309aa5e/7370.txt	338612	1d3da7f8c8acdfad62801ca173aa7f1de54ccce0	yes
+federalist	13	1	https://raw.githubusercontent.com/GITenberg/The-Federalist-Papers_1404/7effe9c7518aa38e80f23664419a3e28b7993127/1404.txt	1186923	facb3256fe41a3d856ecc92e122c0ec59553e1aa	yes
+stowe	14	3	https://raw.githubusercontent.com/GITenberg/Uncle-Tom-s-Cabin_203/88272587e97c09eb25b32cf04fff83137fbde4a7/203-0.txt	1075565	15ec10be8f5d8ba185fbf6b08d46b08e3d87af4f	yes
+dubois	15	1	https://raw.githubusercontent.com/GITenberg/The-Souls-of-Black-Folk_408/3cea9665d80cf2b395bb7ed79e76d06459628aa0/408.txt	428531	9faca4a7a2d747270fd9c87f3a8bfb4a9db8ed81	yes
+equiano	16	4	https://www.gutenberg.org/cache/epub/15399/pg15399.txt	479263	39f960de9e8549acb954161fbe63ffb35626bf13	yes
+douglass	17	5	https://raw.githubusercontent.com/GITenberg/Narrative-of-the-Life-of-Frederick-Douglass-an-American-Slave_23/2a7853fe25d271a1e10bc0e4e55982a313be9adc/23.txt	248399	c47b7d5baa1a64000cefe7060f740d89904d8e82	yes
+manifesto	19	2	https://raw.githubusercontent.com/GITenberg/The-Communist-Manifesto_61/6890cd5387259416683ce7744f6cb55676413029/61.txt	94275	6b77229ffcac25df8e97f9e8492cf5a8e08855db	yes
+yellow-wallpaper	22	2	https://raw.githubusercontent.com/GITenberg/The-Yellow-Wallpaper_1952/ce7c5bc1a5cf0fe23bcb265545a900365dbae29c/1952-0.txt	51185	2e37c144e0308909a09d163bc019909fe480e7ee	yes
+iliad	28	1	https://raw.githubusercontent.com/GITenberg/The-Iliad_2199/f12180f6352c763be11901f7ca6b04cb4737409e/2199.txt	843123	b9f7149f7ce07678664d69cc40e8691bdee23531	yes
