@@ -4,6 +4,8 @@ The Reading Room opens a work at a place a student was assigned to read. The she
 
 ## History degree paths
 
+[Open the History catalog](https://bl4ckb4ll.github.io/syllabus/) or [build the same HTML file locally](source/pages/README.md). It includes the History catalog, comparison and coverage views. Reader accounts, notes, full texts and the optional study service stay outside this edition.
+
 Open **History majors** to search books, authors and courses across 167 schools. Choose **Compare two courses** to see which titles two sections share and how much of each text they assign. Try the two Boston University sections of HI 200. Open **School coverage** to filter the [national search](../planning/2026-12-18-history/followup/README.md) by state, program reporting and evidence. Eleven schools have example paths. The Arkansas at Monticello example draws on ten years of syllabi to show one possible set of 11 courses. The Chattanooga example leaves a World history course and two electives open. Chicago has a collection of surveys, electives and research colloquia. The [source guide](source/history/README.md) explains the public syllabus searches, Common Crawl queries, reading tables and unresolved gaps.
 
 The 2,945 records include repeated assignments, recommended material, bookstore adoptions and some proposals in a cancelled class. The reading index preserves course-specific portions and sources. Grinnell has a dated 32-credit sequence. Florida State and Miami use one term’s offerings across class years. Miami’s pre-1500 designation remains open. USF separates 30 major credits from six admission credits.
