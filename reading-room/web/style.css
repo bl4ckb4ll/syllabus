@@ -1347,3 +1347,19 @@ details[open]>summary:after {
   .study-first {gap:1.1rem}.study-choices {padding:1rem 0 0;border-left:0;border-top:1px solid var(--border)}
   .study-hit {display:block}.mast-inner nav {flex-wrap:wrap;gap:0 .7rem}
 }
+
+.history-search { display: grid; gap: .65rem; max-width: 42rem; margin: 0 0 1.5rem; }
+.history-search input[type=search] { width: 100%; min-width: 0; }
+.history-search input[type=checkbox] { accent-color: var(--gold); }
+.history-search label:first-child { font-weight: 650; }
+.history-search #result-count { margin: 0; }
+.history-results { margin-bottom: 2rem; }
+.history-results h2 { margin: 0 0 .3rem; }
+.history-results > .textlink { display: inline-block; margin-bottom: 1rem; }
+.book-access { margin: .85rem 0; padding: .85rem 1rem; background: var(--panel); border-left: 2px solid var(--gold); overflow-wrap: anywhere; }
+.book-access p { margin: 0; }
+.book-access p + p { margin-top: .55rem; }
+.book-access code { color: var(--paper); font-size: 1rem; user-select: all; }
+.book-access .sourceLine { display: flex; gap: .5rem 1.2rem; flex-wrap: wrap; align-items: baseline; }
+.book-access a { overflow-wrap: anywhere; }
+.degree-meta,.degree-reading summary,.degree-course summary { overflow-wrap: anywhere; }
