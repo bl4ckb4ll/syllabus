@@ -33,7 +33,7 @@ const degreePathUI = (() => {
     return `${esc(path.expected_courses)} ${label}${credit} · ${esc(countLabel(readings.length))}`;
   }
 
-  function renderChooser(paths) {
+  function renderChooser(paths, introduction) {
     const schools = [...new Set(paths.map(path => path.school))].sort();
     const programs = new Set(paths.filter(p => p.kind !== 'collection').map(p => p.school));
     const examples = schools.filter(s => programs.has(s));
@@ -45,17 +45,17 @@ const degreePathUI = (() => {
       </li>`).join('')}</ul>
     </section>`).join('')}</div>`;
     const count = tables['degree-path-readings'].length;
-    return `<div class="pagehead"><div><h1>History majors</h1>
+    const heading = introduction || `<div class="pagehead"><div><h1>History majors</h1>
       <p class="sub">What would you read at ${schools.length} different colleges? Explore a sample major or compare individual sections. The ${count.toLocaleString('en-US')} records include repeat assignments, optional works and bookstore listings.</p></div>
       ${link('School coverage','degree-path/coverage','aside-link')}</div>
     <div class="history-pairs">
       ${link('Compare two courses','degree-path/compare','textlink')}
       ${link('Arkansas · all 11 course lists','degree-path/uam-history-2023','textlink')}
       ${link('Chattanooga · 10 of 13','degree-path/utc-history-2016','textlink')}
-    </div>
-    <div class="history-search">
+    </div>`;
+    return heading + `<div class="history-search">
       <label for="find-reading">Find a book, author, course or school</label>
-      <input id="find-reading" type="search" placeholder="Try Common Sense, Douglass or HIST 355">
+      <input id="find-reading" type="search" placeholder="Try Douglass or HIST 355">
       <label><input id="phone-only" type="checkbox"> Available in the dumbphone catalog</label>
       <p class="small" id="result-count" role="status"></p>
     </div>
@@ -69,7 +69,7 @@ const degreePathUI = (() => {
     </div>`;
   }
 
-  function searchAcrossSchools(paths) {
+  function searchAcrossSchools(paths, pageSize = Infinity) {
     const field = content.querySelector('#find-reading');
     const phoneOnly = content.querySelector('#phone-only');
     const results = content.querySelector('#found-readings');
@@ -85,6 +85,7 @@ const degreePathUI = (() => {
       });
       return {path, byCourse, index};
     });
+    let limit = pageSize;
     function search() {
       const query = keyText(field.value);
       const terms = query.split(' ');
@@ -98,15 +99,25 @@ const degreePathUI = (() => {
         const hits = index.filter(({r, words}) => (!phoneOnly.checked || bookAccess.edition(r)) &&
           terms.every(word => words.includes(word)));
         if (!hits.length) return '';
+        const visible = hits.slice(0, Math.max(0, limit - total));
         total += hits.length;
+        if (!visible.length) return '';
         return `<section class="history-results"><h2>${esc(path.school)}</h2>
           ${link(path.title, routeFor('degree-path', path.id), 'textlink')}
-          ${hits.map(({r}) => renderReading([r], byCourse, true)).join('')}</section>`;
+          ${visible.map(({r}) => renderReading([r], byCourse, true)).join('')}</section>`;
       }).join('');
-      count.textContent = countLabel(total);
+      count.textContent = countLabel(total) + (total > limit ? ' · Showing the first ' + limit : '');
+      if (total > limit) {
+        const more = document.createElement('button');
+        more.className = 'btn';
+        more.textContent = 'Show more readings';
+        more.addEventListener('click', () => { limit += pageSize; search(); });
+        results.append(more);
+      }
     }
-    field.addEventListener('input', search);
-    phoneOnly.addEventListener('change', search);
+    function reset() { limit = pageSize; search(); }
+    field.addEventListener('input', reset);
+    phoneOnly.addEventListener('change', reset);
   }
 
   function renderGaps(gaps) {
@@ -167,7 +178,7 @@ const degreePathUI = (() => {
   function renderIndex(readings, courseById) {
     const grouped = new Map();
     for (const reading of readings) {
-      const key = reading.work_id && getBook(reading.work_id) ? `work:${reading.work_id}` : reading.id;
+      const key = reading.work_id ? `work:${reading.work_id}` : reading.id;
       if (!grouped.has(key)) grouped.set(key, []);
       grouped.get(key).push(reading);
     }
@@ -233,7 +244,15 @@ const degreePathUI = (() => {
       const list=tables['degree-path-readings'].filter(r=>r.course===c.course);
       const status=new Map();
       for(const r of list)status.set(r.status,(status.get(r.status)||0)+1);
-      const shared = new Set(tables['degree-path-readings'].filter(r=>r.course===picked[1-i].course).map(r=>keyText(r.title)));
+      const other = tables['degree-path-readings'].filter(r=>r.course===picked[1-i].course);
+      const shared = new Set(other.map(r=>keyText(r.title)));
+      // The two HI 200 lists give Browning's book with and without its subtitle.
+      const ordinaryMen = new Set(['bu-200-s19-r56', 'bu-200-f19-r65']);
+      function matchLabel(r) {
+        if (shared.has(keyText(r.title))) return ' · Same title in both';
+        if (ordinaryMen.has(r.id) && other.some(b=>ordinaryMen.has(b.id))) return ' · Same work in both';
+        return '';
+      }
       content.querySelector('#books-'+sides[i]).innerHTML=`
         <h2>${esc(c.title)}</h2>
         <p class="small">${[c.code,c.term,c.instructor].filter(Boolean).map(esc).join(' · ')}</p>
@@ -241,7 +260,7 @@ const degreePathUI = (() => {
         <p class="sourceLine">${external('Course source',c.source,'textlink')} ${link('Program context',routeFor('degree-path',path.id),'textlink')}</p>
         <p class="small">${[...status].map(([s,n])=>n+' × '+esc(s)).join(' · ')}</p>
         ${list.map(r=>`<div class="compare-reading">
-          <span class="small">${esc(r.status)}${shared.has(keyText(r.title))?' · Same title in both':''}</span>
+          <span class="small">${esc(r.status)}<span class="match">${matchLabel(r)}</span></span>
           ${renderReading([r],byId)}
           ${r.portion?'<p class="small">'+esc(r.portion)+'</p>':''}
         </div>`).join('')}`;
@@ -280,7 +299,13 @@ const degreePathUI = (() => {
   };
 
   function renderCampus(row) {
-    const evidence = row.path ? link(countLabel(+row.readings),routeFor('degree-path',row.path),'textlink') :
+    const paths = tables['degree-paths'];
+    const school = paths.find(p=>p.id===row.path)?.school;
+    const choices = school ? paths.filter(p=>p.school===school) : [];
+    const evidence = choices.length > 1 ? choices.map(p=>{
+      const count = tables['degree-path-readings'].filter(r=>r.path===p.id).length;
+      return link(p.title + ' · ' + countLabel(count), routeFor('degree-path',p.id),'textlink');
+    }).join('<br>') : row.path ? link(countLabel(+row.readings),routeFor('degree-path',row.path),'textlink') :
       hasLead(row) ? 'Possible source · needs review' : 'Reading list unknown';
     const web = row.batches ? row.web + ' candidate URLs' : 'Outside grouped search';
     return `<li class="campus">
@@ -365,7 +390,7 @@ const degreePathUI = (() => {
     if (token === routeToken) displayCoverage(tables.coverage);
   }
 
-  async function show(id, view, token) {
+  async function show(id, view, token, options = {}) {
     if (!tables) {
       content.innerHTML = '<section class="loading"><h1>History majors</h1><p>Opening the degree paths…</p></section>';
       try {
@@ -386,8 +411,8 @@ const degreePathUI = (() => {
       content.innerHTML = `<section class="loading"><h1>History major unavailable</h1>${link('Browse History majors', 'degree-path', 'textlink')}</section>`;
       return;
     }
-    content.innerHTML = path ? renderPath(path, view) : renderChooser(paths);
-    if (!path) searchAcrossSchools(paths);
+    content.innerHTML = path ? renderPath(path, view) : renderChooser(paths, options.introduction);
+    if (!path) searchAcrossSchools(paths, options.pageSize);
   }
 
   return {show, backRoute: () => lastRoute};
