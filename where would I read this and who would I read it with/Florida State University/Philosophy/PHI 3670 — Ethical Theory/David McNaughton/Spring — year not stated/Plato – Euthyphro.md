@@ -1,1 +1,0 @@
-../../../../../../Plato – Euthyphro.md
