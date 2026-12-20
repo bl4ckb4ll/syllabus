@@ -1,0 +1,14 @@
+order	course	credits	requirement_slot	area	level	gap
+1	utc-1110	3	Introductory survey 1	-	1000	-
+2	utc-1120	3	Introductory survey 2	-	1000	-
+3	utc-2100	3	Research methods	-	2000	-
+4	utc-2440	3	Advanced survey 1	US	2000	-
+5	utc-2210	3	Advanced survey 2	Europe	2000	-
+6	utc-3920	3	Interpreting US history	US	3000	-
+7	utc-3270	3	Interpreting European history	Europe	3000	-
+8	utc-3940	3	Interpreting World history	World	3000	-
+9	utc-world-gap	3	Second World course	World	3000	Choose a different World course at the 3000 level, such as HIST 3620 Modern China. PDF p. 163 lists options. No section or readings verified.
+10	utc-4020	3	Capstone	-	4000	-
+11	utc-4500	3	Advanced History seminar	-	4000	-
+12	utc-elective-one-gap	3	History elective 1	-	-	Three elective credits unfilled. The sample plan on PDF p. 65 suggests a distinct 3000- or 4000-level History course. No syllabus selected.
+13	utc-elective-two-gap	3	History elective 2	-	-	Three further History elective credits unfilled. No second elective syllabus selected. See PDF pp. 65 and 164.
