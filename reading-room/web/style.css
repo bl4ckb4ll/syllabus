@@ -1404,3 +1404,14 @@ details[open]>summary:after {
 @media(max-width:780px){.ph-controls {grid-template-columns:1fr}}
 
 #ph-jump {max-width:100%; white-space:normal; text-align:left}
+
+.ph-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0}
+.ph-pair select {width:100%;max-width:100%}
+.ph-program {min-width:0;background:var(--panel);border:1px solid var(--border);padding:1.2rem;border-radius:12px}
+.ph-program:only-child {grid-column:1/-1}
+.ph-program h2 {line-height:1.12;margin:.5rem 0}
+.ph-program dt {color:var(--gold);font-weight:600;margin-top:1rem}
+.ph-program dd {margin:.15rem 0 .7rem}
+.ph-program .ph-rule {margin-top:1rem}
+.ph-program ul {padding-left:1.2rem}
+@media(max-width:660px){.ph-pair {grid-template-columns:1fr;gap:.6rem}}

@@ -6,7 +6,7 @@ const philosophyUI = (() => {
     sample:'Sample', draft:'Draft', other:'Outside scope', variant:'Alternate version',
     unresolved:'Unresolved identity', required:'Required', scheduled:'Scheduled',
     listed:'Listed only', optional:'Optional', bibliography:'Bibliography'};
-  const tableNames = ['courses','readings','linked','programs','coverage','matches','archive','links','phone'];
+  const tableNames = ['courses','readings','linked','programs','coverage','matches','archive','links','phone','majors','frame','gaps','index','sourcesCatalog'];
   const filter = {query:'', scope:'assigned', school:''};
   const includesAssignment = r => ['scheduled','required'].includes(r.status);
 
@@ -134,12 +134,13 @@ const philosophyUI = (() => {
     const schools = data.coverage.slice().sort((a,b)=>a.school.localeCompare(b.school));
     content.innerHTML = '<div class="ph-view"><div class="subhead"><p class="kicker">Blackball · College reading lists</p>'+
       '<h1>Philosophy</h1><p class="sub">'+total('assignments')+' required or scheduled readings in '+total('assigned_documents')+
-      ' dated documents from '+a.length+' schools.</p><p>Find a book, see which portions a class read, or check the school’s major requirements.</p></div>'+
+      ' dated documents from '+a.length+' schools.</p><p>Find a book, see which portions a class read, or check the school’s major requirements.</p>'+
+      link('Compare philosophy curricula','philosophy/curricula','btn')+'</div>'+
       '<div class="ph-controls"><label class="searchbox"><span class="sr-only">Search readings and courses</span><input id="ph-query" type="search" placeholder="Work, author, course or instructor" value="'+esc(filter.query)+'"></label>'+
       select('ph-school','School',[['','All 167 schools'],...schools.map(s=>[s.domain,s.school])],filter.school)+
       select('ph-scope','Evidence', [['assigned','Dated assignments'],['major','Major code matches'],['core','General education code matches'],['all','All documents'],['other','Optional, bibliography or listed'],['phone','Dumbphone editions'],['gaps','Outside assignment count'],['coverage','School coverage and majors']],filter.scope)+'</div>'+
       '<details class="fold"><summary>Scope and downloads</summary><p>357 selected URLs yielded 349 different files. We reviewed individual passages and some schedules remain partial. A record can describe a whole text or one session. Repeated texts count separately. Samples, drafts, master outlines, uncertain terms, variants and attribution problems are outside dated totals. No complete degree is implied.</p>'+
-      '<p>School coverage and majors includes historical programs and schools without readings. The original roster came from History. '+external('Review the evidence and methods','https://github.com/bl4ckb4ll/blackball/tree/50f8ec7dac0b2623caaa974a14fc9c791c56bf16/education/philosophy/readings','textlink')+'</p><div class="sourceLine">'+
+      '<p>School coverage and majors includes historical programs and schools without readings. The original roster came from History. '+external('Review the evidence and methods','https://github.com/bl4ckb4ll/blackball/tree/695cd515e83f237dc448da1639da0d8319a0706e/education/philosophy/readings','textlink')+'</p><div class="sourceLine">'+
       tableNames.map(n=>'<a href="data/philosophy-'+n+'.tsv" download>'+n+'.tsv</a>').join(' ')+'</div></details>'+
       '<p id="ph-count" role="status" class="small"></p><div id="ph-results"></div></div>';
     for (const field of ['query','school','scope']) {
@@ -153,12 +154,17 @@ const philosophyUI = (() => {
     }
     refresh();
   }
-  async function show(id,token) {
+  async function show(id,token,left,right) {
     content.innerHTML='<p class="loading">Opening philosophy readings…</p>';
     try {
       data=await (loading ||= load());
       if (token!==routeToken) return;
       document.title='Philosophy · Blackball';
+      if (id==='curricula') return curriculaUI.show(data,left,right,program);
+      if (id==='school' && data.coverage.some(r=>r.domain===left)) {
+        Object.assign(filter,{query:'',scope:'assigned',school:left});
+        return browse();
+      }
       if (id) detail(id); else browse();
     } catch (error) {
       loading=null;
