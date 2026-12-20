@@ -69,38 +69,37 @@ each command from the repository root. Use a fresh output directory for each bui
 4. `node reading-room/source/pages/check.mjs preview` checks the actual document, compares a second build byte for byte and renders the course and reading views for all 177 paths.
 5. For browser acceptance use `node reading-room/source/pages/browser-check.mjs preview/index.html` with Playwright available to Node and its Chromium installed, or set `CHROMIUM_PATH` to a verified Chromium executable. This local check starts a temporary loopback server with only `/syllabus/` available. It also opens the file directly. It blocks unsolicited requests, checks layouts at 320, 360 and 1280 CSS pixels, exercises the selectors and clipboard in a fresh browser context and inspects link targets without sending messages.
 
-## Enable public hosting after review
+## Publishing a reviewed update
 
-The workflow in [curriculum-pages.yml](../../../.github/workflows/curriculum-pages.yml)
-runs read-only checks on pull requests. There is no deployment on push,
-merge, preview build, or a manual run with **Publish** unchecked.
-Only the deployment job has Pages and OIDC write permissions. It requires
-a successful build and explicit manual selection of publication on
-`bl4ckb4ll/syllabus` at `refs/heads/syllabus`.
+[Open the public catalog](https://bl4ckb4ll.github.io/syllabus/) or
+[compare HI 200 sections](https://bl4ckb4ll.github.io/syllabus/#degree-path/compare/bu-200-s19~bu-200-f19).
 
-1. Review the History changes and this patch together. The integration base
-   is [reading/national-history at 19b1045](https://github.com/bl4ckb4ll/syllabus/tree/19b1045c8e0aa8df5f1428590a86d317c10a16c0),
-   which includes [reading/history-book-access at ac370da](https://github.com/bl4ckb4ll/syllabus/tree/ac370da92e24653c5503fe8381360da7b02a10ef).
-   Integrate both the collection and Pages changes into the protected default
-   branch, [syllabus](https://github.com/bl4ckb4ll/syllabus/tree/syllabus),
-   through normal review. Resolve any later branch drift and rerun the checks.
-2. In [Pages settings](https://github.com/bl4ckb4ll/syllabus/settings/pages),
-   choose **Build and deployment → Source → GitHub Actions**. No template,
-   separate branch, custom domain or visibility change is needed. Under
-   [Environments](https://github.com/bl4ckb4ll/syllabus/settings/environments),
-   restrict `github-pages` deployments to the branch `syllabus` and retain
-   any required reviewers.
-3. In [Actions](https://github.com/bl4ckb4ll/syllabus/actions), open
-   **Curriculum Pages → Run workflow**. Select `syllabus`. Leave **Publish
-   this build to GitHub Pages** unchecked for a verification-only run.
-   When public release is authorized, run again with the box checked.
-   Approve the environment if required.
-4. Open the URL reported by the successful deployment. With default project
-   hosting it should be `https://bl4ckb4ll.github.io/syllabus/`. Verify a
-   comparison in a fresh browser, reload it and open an evidence row before
-   sharing. For rollback, restore a previously reviewed revision through
-   the normal review process and manually deploy again. To take the site
-   offline, use **Unpublish site** in Pages settings.
+GitHub Pages serves the root of the [gh-pages branch](https://github.com/bl4ckb4ll/syllabus/tree/gh-pages).
+It contains only the checked HTML and an empty `.nojekyll` marker to skip
+Jekyll processing. Merging changes into the default branch does not
+replace the public catalog.
+
+1. Run the build and checks above on the reviewed source. Compare the SHA-256
+   with the one printed by the **Curriculum Pages** build on that revision.
+2. In a separate clean checkout of the latest `gh-pages` branch, replace
+   only `index.html` with the verified file. Preserve the empty marker.
+   Review the two-file tree and commit the change with its source revision
+   and HTML SHA-256. Push normally with a verified publishing account.
+3. Check the [Pages deployment](https://github.com/bl4ckb4ll/syllabus/actions?query=branch%3Agh-pages)
+   for that exact commit. Reload a shared comparison and follow an evidence
+   link. To roll back, restore the previous checked HTML in a new commit.
+
+### Optional manual Actions deployment
+
+The [Curriculum Pages workflow](../../../.github/workflows/curriculum-pages.yml)
+runs read-only checks on pull requests. For a future switch to direct artifact
+deployment, first select **GitHub Actions** as the source in
+[Pages settings](https://github.com/bl4ckb4ll/syllabus/settings/pages).
+Restrict the `github-pages` environment to `syllabus` and retain any required
+reviewers. Then open [Curriculum Pages](https://github.com/bl4ckb4ll/syllabus/actions/workflows/curriculum-pages.yml),
+choose **Run workflow** on `syllabus` and check **Publish this build to GitHub Pages**.
+An unchecked run only verifies the build. After switching sources, updating
+the branch alone will no longer publish the site.
 
 GitHub documents [publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site),
 [custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)

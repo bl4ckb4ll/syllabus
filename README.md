@@ -1,5 +1,7 @@
 # syllabus
 
+**[Browse History reading lists at 167 schools](https://bl4ckb4ll.github.io/syllabus/)** · [Compare two Boston University sections](https://bl4ckb4ll.github.io/syllabus/#degree-path/compare/bu-200-s19~bu-200-f19) · [Check school coverage](https://bl4ckb4ll.github.io/syllabus/#degree-path/coverage)
+
 ## What would I read at a particular college?
 
 | College | What you can read from the documented courses |
