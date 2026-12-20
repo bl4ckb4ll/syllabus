@@ -105,3 +105,72 @@ test('Archive and reader routes are reviewed subsets',()=>{
     assert.equal(r.access,'Access restricted');
   }
 });
+
+test('program outlines add no synthetic assignments or general education rules',()=>{
+  const programs = read('programs');
+  const schools = index(read('index'),'domain');
+  const majors = index(read('majors'),'domain');
+  const sample = index(read('coverage'),'domain');
+  const sources = index(read('sourcesCatalog'),'url');
+  const matches = read('matches').filter(m=>['prescribed','distribution','elective','choose-one'].includes(m.rule));
+  const linked = new Set(matches.map(m=>m.document).filter(id=>courses.get(id).kind==='offering' &&
+    [...works.values()].some(r=>r.course===id && ['required','scheduled'].includes(r.status))));
+  assert.equal(majors.size,383);
+  assert.equal(schools.size,majors.size+sample.size);
+  for (const r of [...programs,...majors.values()]) {
+    const url = new URL(r.source_url);
+    assert.ok(['http:','https:'].includes(url.protocol) && r.locator);
+    assert.ok(sources.has(r.source_url.split('#')[0]),r.source_url);
+  }
+  for (const [id,s] of schools) {
+    if (majors.has(id)) {
+      const m = majors.get(id);
+      assert.equal(s.school,m.school);
+      assert.ok(!sample.has(id) && s.origin==='outline' && s.support===m.support);
+      assert.ok(m.program && (m.prescribed || m.choices || m.upper_level || m.capstone));
+      assert.deepEqual([s.assignments,s.assigned_documents,s.linked_documents],['','','']);
+    } else {
+      const old = sample.get(id);
+      assert.equal(old.school,s.school);
+      assert.equal(s.origin,'history');
+      assert.equal(s.support==='none',old.major_rules==='0');
+      assert.equal(s.assignments,old.assignments);
+      assert.equal(s.assigned_documents,old.assigned_documents);
+      assert.equal(Number(s.linked_documents),[...linked].filter(id=>courses.get(id).school===s.school).length);
+    }
+  }
+  assert.equal(linked.size,47);
+  assert.equal([...schools.values()].filter(r=>r.support==='direct').length,479);
+  assert.equal([...schools.values()].filter(r=>r.support==='indexed').length,27);
+  assert.equal([...majors.values()].filter(r=>r.catalog_year).length,174);
+});
+
+test('national gaps use reporting units and retain zero rows separately',()=>{
+  const frame = index(read('frame'),'unitid');
+  const gaps = index(read('gaps'),'unitid');
+  const schools = index(read('index'),'domain');
+  const seen = new Set();
+  for (const r of schools.values()) {
+    if (!r.unitid) continue;
+    for (const id of r.unitid.split('|')) {
+      assert.ok(!seen.has(id));
+      seen.add(id);
+      assert.equal(frame.get(id).state,r.state);
+      assert.equal(gaps.has(id),r.support==='none');
+    }
+  }
+  assert.equal(schools.get('ohio.edu').unitid,'204857');
+  assert.equal(schools.get('csbsju.edu').unitid,'174747|174792');
+  assert.ok(gaps.has('483124') && !gaps.has('104151'));
+  for (const [id,u] of frame) {
+    const status = Number(u.first2024)||Number(u.first2025) ? 'first' :
+      Number(u.second2024)||Number(u.second2025) ? 'second_only' : 'zero';
+    assert.equal(status,u.status);
+    if (!seen.has(id)) assert.equal(gaps.get(id).reason,'catalog pending');
+  }
+  for (const [id,{reason,...row}] of gaps) assert.deepEqual(row,frame.get(id));
+  assert.equal(frame.size,757);
+  assert.equal([...frame.values()].filter(u=>u.status!=='zero').length,691);
+  assert.equal([...gaps.values()].filter(u=>u.status!=='zero').length,204);
+  assert.equal(gaps.size,258);
+});

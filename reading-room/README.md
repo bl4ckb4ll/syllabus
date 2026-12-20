@@ -60,3 +60,5 @@ The built-in texts are generated data in `web/text`, loaded only when opened. Th
 ## Philosophy
 
 Open **Philosophy** for 4,835 assigned reading records across 68 schools, including specific chapters, dates, sources and editions where available. [Review scope, evidence and access](source/philosophy/README.md) describe all 349 documents and the independent program review for 167 schools.
+
+Choose **Compare philosophy curricula** for 383 additional program outlines and selected rules at 123 schools from the original sample. [Compare schools offline](source/philosophy/README.md#compare-major-requirements).

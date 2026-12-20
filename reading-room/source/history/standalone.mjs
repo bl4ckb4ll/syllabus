@@ -4,7 +4,8 @@ import {readFileSync, readdirSync, writeFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 
 const output = process.argv[2];
-const philosophy = process.argv[3] === '--philosophy';
+const curricula = process.argv[3] === '--curricula';
+const philosophy = curricula || process.argv[3] === '--philosophy';
 assert.ok(output?.endsWith('.html'), 'Provide an output .html path');
 const web = new URL('../../web/', import.meta.url);
 const read = name => readFileSync(new URL(name, web), 'utf8');
@@ -31,7 +32,7 @@ const images = Object.fromEntries(readdirSync(new URL('assets/', web))
 const source = script.map(read).join('\n').replace('src="assets/${img}"', 'src="${offlineImages[img]}"')
   .replace('src="assets/douglass.jpg"', 'src="${offlineImages[\'douglass.jpg\']}"')
   .replace("location.hash.replace(/^#/,'')", "(location.hash || '#" +
-    (philosophy ? 'philosophy' : 'degree-path') + "').replace(/^#/,'')");
+    (curricula ? 'philosophy/curricula' : philosophy ? 'philosophy' : 'degree-path') + "').replace(/^#/,'')");
 const licenses = ['instrument', 'dmsans'].map(font => read('assets/' + font + '-license.txt'));
 const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 const inline = [

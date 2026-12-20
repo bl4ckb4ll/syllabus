@@ -540,7 +540,7 @@ function renderRoute(autoplay=false) {
   else if(page==='sources')sources();
   else if(page==='path')collegePath(id);
   else if(page==='degree-path')degreePathUI.show(id,cid,token);
-  else if(page==='philosophy')philosophyUI.show(id,token);
+  else if(page==='philosophy')philosophyUI.show(id,token,cid,rid);
   else if(page==='book'){detail(id,cid);if(getBook(id))document.title=getBook(id).short+' · Blackball';}
   else if(page==='read'||page==='short')openReader(id,cid,page==='short',token);
   else if(page==='listen')openPlayer(id,cid,rid,autoplay);
