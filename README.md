@@ -19,6 +19,8 @@ The repository is a bookshelf. Canonical books, papers, and other assigned readi
 
 [History majors and their books](planning/2026-12-18-history/followup/README.md) covers 167 schools. Compare sections, browse 11 example degree paths and check the [national search record](reading-room/web/data/history-coverage.tsv).
 
+[Philosophy assignments and major requirements](reading-room/source/philosophy/README.md) connects the reviewed syllabi to reading access and separates course assignments from catalog evidence.
+
 ## First corpus: philosophy at Florida State University
 
 The first target is the reading corpus represented by an FSU philosophy degree: the books, papers, and other texts actually assigned in FSU philosophy courses that make up a plausible complete philosophy-major path.

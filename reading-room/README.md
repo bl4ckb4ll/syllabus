@@ -54,3 +54,7 @@ To add an offering, keep the syllabus repository’s existing acquisition conven
 ## Reader assets
 
 The built-in texts are generated data in `web/text`, loaded only when opened. The provenance TSV records the exact upstream Git blob, SHA-256, catalog record and scope of the work. Obtain inputs from those pinned sources under the names listed in the table. With Python and lxml installed, run `python3 reading-room/source/rebuild_texts.py INPUT_DIRECTORY reading-room/web/text`. It runs the extractors, checks source and output, and combines their provenance records. Opening, downloading or hearing a copy is independent of the reader’s explicit completion mark.
+
+## Philosophy
+
+Open **Philosophy** for 4,835 assigned reading records across 68 schools, including specific chapters, dates, sources and editions where available. [Review scope, evidence and access](source/philosophy/README.md) describe all 349 documents and the independent program review for 167 schools.
