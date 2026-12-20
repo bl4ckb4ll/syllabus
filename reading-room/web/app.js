@@ -528,7 +528,7 @@ function renderRoute(autoplay=false) {
   reader=null;
   const token=++routeToken;
   const [page='shelf',id='',cid='',rid='']=location.hash.replace(/^#/,'').split('/').filter(Boolean);
-  const navPage=['open','plans','study'].includes(page)?'open':['compare','log','degree-path'].includes(page)?page:'shelf';
+  const navPage=['open','plans','study'].includes(page)?'open':['compare','log','degree-path','philosophy'].includes(page)?page:'shelf';
   document.querySelectorAll('[data-nav]').forEach(el=>{if(el.dataset.nav===navPage)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
   if(['shelf','compare','log','path','degree-path'].includes(previousView))breadcrumb=previousView;
   previousView=page;
@@ -540,6 +540,7 @@ function renderRoute(autoplay=false) {
   else if(page==='sources')sources();
   else if(page==='path')collegePath(id);
   else if(page==='degree-path')degreePathUI.show(id,cid,token);
+  else if(page==='philosophy')philosophyUI.show(id,token);
   else if(page==='book'){detail(id,cid);if(getBook(id))document.title=getBook(id).short+' · Blackball';}
   else if(page==='read'||page==='short')openReader(id,cid,page==='short',token);
   else if(page==='listen')openPlayer(id,cid,rid,autoplay);

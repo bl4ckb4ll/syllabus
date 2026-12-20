@@ -1386,3 +1386,21 @@ details[open]>summary:after {
 .compare-reading > p { margin: .1rem 0 .35rem; }
 .compare-reading > .degree-reading { margin: .3rem 0; }
 @media (max-width: 690px) { .history-pair { grid-template-columns: minmax(0, 1fr); } }
+
+/* Philosophy keeps catalog rules separate from course documents. */
+.ph-view {max-width: 960px; margin:0 auto 3rem; overflow-wrap:anywhere}
+.ph-controls {display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:.6rem; margin:1.25rem 0}
+.ph-controls .searchbox input,.ph-controls select {width:100%; max-width:100%}
+.ph-controls>* {min-width:0}
+.ph-view .fold {margin:1rem 0}
+.ph-view .fold p {margin:.5rem 0}
+.ph-rule,.ph-work {border-top:1px solid var(--line); padding:1rem 0}
+.ph-view h2 {font-size:1.9rem; margin:1.5rem 0 .7rem}
+.ph-view h3 {font-size:1.35rem; line-height:1.25; margin:.45rem 0}
+.ph-view p {margin:.4rem 0}
+.ph-alert {color:var(--gold)}
+#ph-results {display:grid; gap:.85rem}
+#ph-count {margin-bottom:1rem}
+@media(max-width:780px){.ph-controls {grid-template-columns:1fr}}
+
+#ph-jump {max-width:100%; white-space:normal; text-align:left}
