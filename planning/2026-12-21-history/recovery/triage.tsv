@@ -1,0 +1,139 @@
+unitid	institution	prior_urls	prior_text	changed_bytes	attempts	status	courses	readings	source_ids	attempt_ids	prior_ids
+100751	The University of Alabama	3	0	0	0	no_prior_text	0	0			6b03d06d7c56|a6edf4ca0d84|5d440c55e93b
+104151	Arizona State University Campus Immersion	8	1	0	3	readings	1	4	173146d7299b	173146d7299b|25619dea5f16|559a9ce1d28a	559a9ce1d28a|83ee37f003e6|d852ec8f77a5|8acba52a542e|a63e6c158fdd|410654ae4f91|766d2f4aeb8f|db3d7cf767a3
+106467	Arkansas Tech University	2	2	0	2	objectives	0	0		157238113047|1f9ce4226a92	1f9ce4226a92|157238113047
+106704	University of Central Arkansas	1	1	0	1	cv	0	0		d192e0a00cf4	d192e0a00cf4
+108092	University of Arkansas-Fort Smith	1	0	0	1	no_prior_text	0	0		eb7af976e5fc	91d47643d8fe
+110565	California State University-Fullerton	1	0	0	0	no_prior_text	0	0			773e6c5b2f9a
+110635	University of California-Berkeley	8	7	5	7	section_search	0	0		032de0140035|4439cfddeab8|5220fa459e8d|66b0577826b4|721a9b1e3f24|9f0c3262e1cf|d3670af86925	032de0140035|4439cfddeab8|66b0577826b4|d3670af86925|9f0c3262e1cf|cedae36a2139|721a9b1e3f24|5220fa459e8d
+110662	University of California-Los Angeles	1	0	0	0	no_prior_text	0	0			4efd3b8c8811
+110671	University of California-Riverside	1	1	1	1	schedule	0	0		6a2e7fdcf7d1	6a2e7fdcf7d1
+117140	University of La Verne	1	0	0	1	no_prior_text	0	0		f1f49bce5723	1b2183b587c6
+117946	Loyola Marymount University	1	1	0	1	index	0	0		c5fbb392f18e	c5fbb392f18e
+120254	Occidental College	4	1	0	1	readings	1	7	24dbc41dcab5	24dbc41dcab5	7414feee5395|32f8b954cb43|1c3e993c549a|24dbc41dcab5
+121150	Pepperdine University	1	1	0	1	readings	2	5	4742286e4a7d	4742286e4a7d	4742286e4a7d
+123961	University of Southern California	5	1	0	1	campus	0	0		3377a4c8ed10	3377a4c8ed10|b104aa12210c|32467ffcaea2|51e7708ed110|11a0dcc07bb1
+126562	University of Colorado Denver/Anschutz Medical Campus	1	1	0	1	readings	1	3	809e18186419	809e18186419	809e18186419
+127060	University of Denver	2	0	0	0	no_prior_text	0	0			55190a441aa9|84cc1d542ac4
+127741	University of Northern Colorado	1	0	0	0	no_prior_text	0	0			ba51acf253cf
+128106	Colorado State University Pueblo	1	1	0	1	overview	0	0		aa25a1d6eba1	aa25a1d6eba1
+129941	University of New Haven	1	1	0	1	schedule	0	0		38a00f9586dc	38a00f9586dc
+130697	Wesleyan University	3	3	2	3	catalog	0	0		69127ed960ba|9d2cae7e88b7|afea2fa2fe89	afea2fa2fe89|69127ed960ba|9d2cae7e88b7
+131283	The Catholic University of America	1	0	0	0	no_prior_text	0	0			e7c82f3a3ede
+131496	Georgetown University	11	0	0	0	no_prior_text	0	0			e4495b40dd53|f8e02275091d|f077028b8d60|34fbd3446d01|abcf137912da|aebe3b8893a6|6e27af053d90|4f035392dc47|7e43430e45ef|aa4967c30296|cf67b2f6c42a
+131520	Howard University	1	1	0	1	catalog	0	0		204f7174050a	204f7174050a
+136950	Rollins College	1	0	0	0	no_prior_text	0	0			685711e4de1e
+138558	Abraham Baldwin Agricultural College	3	0	0	0	no_prior_text	0	0			4db922bb420f|78919be0162d|473916736005
+139311	Clayton  State University	6	6	5	6	readings	1	2	73b8b381440f	04fd84611a1a|73b8b381440f|99feed7cf770|ce002b05938a|eb08f45e99af|f6c9d59441da	04fd84611a1a|ce002b05938a|f6c9d59441da|73b8b381440f|eb08f45e99af|99feed7cf770
+139940	Georgia State University	1	1	0	1	campus	0	0		998a738e3b1a	998a738e3b1a
+139968	Gordon State College	3	0	0	0	no_prior_text	0	0			c9bafdd7ef96|f496c09466b3|3ba20c3d5edb
+141264	Valdosta State University	2	0	0	0	no_prior_text	0	0			d7f2acf651df|9a2b0de05a2b
+141334	University of West Georgia	3	3	0	3	descriptions	0	0		2c9f6e1a0b05|772922d4dfe4|fa3e234e9657	2c9f6e1a0b05|772922d4dfe4|fa3e234e9657
+142328	Lewis-Clark State College	3	0	0	0	no_prior_text	0	0			0833fed1596c|acb0330f1194|5ea5a8258021
+142522	Brigham Young University-Idaho	2	2	0	2	other_subject	0	0		6c29d06b5cbb|c091f65b87e8	c091f65b87e8|6c29d06b5cbb
+144892	Eastern Illinois University	3	3	0	3	readings	1	1	0a35d3e7e037	0a35d3e7e037|208f9a74297b|b8df479c2608	0a35d3e7e037|b8df479c2608|208f9a74297b
+145619	Benedictine University	1	1	0	1	catalog	0	0		da987aa4318b	da987aa4318b
+147679	North Park University	1	0	0	0	no_prior_text	0	0			117ec7211321
+147767	Northwestern University	2	2	0	2	readings	1	11	9ce35536f0b9	9ce35536f0b9|dbfe4c6757d7	dbfe4c6757d7|9ce35536f0b9
+147776	Northeastern Illinois University	1	1	0	1	schedule	0	0		d6a9157c76f5	d6a9157c76f5
+149781	Wheaton College	2	2	0	2	catalog	0	0		7cbafe4fbc5a|9ef3ead0b074	9ef3ead0b074|7cbafe4fbc5a
+150136	Ball State University	6	5	0	5	readings	3	16	9bd6ffd97a4a|4d9c3376b982|af59de502516	3f4cdb946c4e|4d9c3376b982|9bd6ffd97a4a|af59de502516|baea15aa84c2	3f4cdb946c4e|baea15aa84c2|9bd6ffd97a4a|fcb20b49241c|4d9c3376b982|af59de502516
+151102	Purdue University Fort Wayne	2	2	0	2	template	0	0		7b9bcc09beb1|ed4c26dc94f3	ed4c26dc94f3|7b9bcc09beb1
+152390	Saint Mary's College	1	1	0	1	catalog	0	0		eefdcdd35646	eefdcdd35646
+152673	Wabash College	7	5	0	7	campus	0	0		040387f9485b|0face72fd7d3|769bdcd24c54|7b68f1c62f73|9e3b5a6b146d|b7f0c3857f4f|f86874defb28	b7f0c3857f4f|769bdcd24c54|040387f9485b|7b68f1c62f73|0face72fd7d3|bfa5aaf9d45c|e8daa982f4d7
+153162	Cornell College	4	0	0	4	no_prior_text	0	0		3d56aa52a15e|d978e58f9b9a|de169aeb434e|e2377dbcce1d	d978e58f9b9a|e2377dbcce1d|3d56aa52a15e|de169aeb434e
+154518	Waldorf University	1	1	0	1	descriptions	0	0		243368080277	243368080277
+155681	Pittsburg State University	1	0	0	0	no_prior_text	0	0			b4ed1a95dc47
+156125	Wichita State University	1	1	0	1	catalog	0	0		3388cc1c1b5b	3388cc1c1b5b
+156408	Centre College	1	0	0	0	no_prior_text	0	0			cd47d7acacd5
+157289	University of Louisville	1	0	0	0	no_prior_text	0	0			867bc05ebfd1
+159391	Louisiana State University and Agricultural & Mechanical College	5	0	0	0	no_prior_text	0	0			d03a9b633163|32d5e15043b1|d7af95f20cd5|ddf8b5f62e1e|b9d734ff92e8
+160038	Northwestern State University of Louisiana	1	0	0	1	no_prior_text	0	0		6a5e5149da16	f4b3dda66a31
+162928	Johns Hopkins University	6	0	0	0	no_prior_text	0	0			ad24e909b3b3|2e818d81ed24|0962b9820687|6adb81110dfa|f4fc900d223d|b328f0aea1ab
+163851	Salisbury University	1	0	0	0	no_prior_text	0	0			31414523c82e
+165015	Brandeis University	1	0	0	0	no_prior_text	0	0			ad3b9a3be22f
+165820	Fitchburg State University	1	0	0	0	no_prior_text	0	0			bf348d29031e
+168342	Williams College	1	0	0	0	no_prior_text	0	0			77e632765666
+171456	Northern Michigan University	1	1	0	1	other_subject	0	0		855b8ca73de8	855b8ca73de8
+173124	Bemidji State University	2	2	0	2	catalog	0	0		1f5872d0180b|42f409a0e2c3	1f5872d0180b|42f409a0e2c3
+174020	Metropolitan State University	2	2	0	2	schedule	0	0		1ae5902808b6|9713cb118013	9713cb118013|1ae5902808b6
+174358	Minnesota State University Moorhead	1	1	0	1	catalog	0	0		3c08c137dc9d	3c08c137dc9d
+176947	Central Methodist University-College of Liberal Arts and Sciences	1	1	1	1	conflict	0	0		bacd96602094	bacd96602094
+177065	Columbia College	6	6	0	6	readings	1	3	0edd29905117	0edd29905117|102b2b3f02fa|2eb18685465e|4681af2a9ba8|edbb92a3f1e7|fc637077a98a	2eb18685465e|4681af2a9ba8|102b2b3f02fa|fc637077a98a|edbb92a3f1e7|0edd29905117
+179159	Saint Louis University	1	1	0	1	descriptions	0	0		b8762667da87	b8762667da87
+182670	Dartmouth College	3	0	0	0	no_prior_text	0	0			e9db87c97417|afc479fd6adf|218a07c49b8f
+186201	Ramapo College of New Jersey	1	1	0	1	other_subject	0	0		5237db2b1ce5	5237db2b1ce5
+186584	Seton Hall University	1	1	0	1	other_subject	0	0		51ff904ee8aa	51ff904ee8aa
+186876	Stockton University	1	0	0	0	no_prior_text	0	0			5cade9b0b9c6
+189097	Barnard College	2	0	0	0	no_prior_text	0	0			9261641ebc31|88a373fed24f
+190150	Columbia University in the City of New York	1	0	0	0	no_prior_text	0	0			a014e1a77abb
+190415	Cornell University	3	3	1	3	restricted	0	0		af8340682465|ce844de9bfbd|fe6f4b677dd5	ce844de9bfbd|fe6f4b677dd5|af8340682465
+190549	CUNY Brooklyn College	1	0	0	0	no_prior_text	0	0			17f6e6cc2dc0
+190576	CUNY Graduate School and University Center	6	6	0	6	graduate	0	0		0b457dc19ca5|48fa84d0a9aa|5886c8875ea2|b0674f3def43|f91f137870d0|f9a5549b8b93	f9a5549b8b93|48fa84d0a9aa|f91f137870d0|0b457dc19ca5|b0674f3def43|5886c8875ea2
+191241	Fordham University	1	0	0	0	no_prior_text	0	0			eaeea8c81a12
+191968	Ithaca College	1	1	0	1	catalog	0	0		2b1b2d18014a	2b1b2d18014a
+192819	Marist University	1	1	0	1	readings	1	3	bddfcb622c0b	bddfcb622c0b	bddfcb622c0b
+195003	Rochester Institute of Technology	1	0	0	0	no_prior_text	0	0			a53a305228b6
+195164	St Bonaventure University	2	2	0	2	catalog	0	0		98a7a0a668ad|e60f8fb06f7a	98a7a0a668ad|e60f8fb06f7a
+195526	Skidmore College	1	1	0	1	model	0	0		02daa2a85982	02daa2a85982
+196088	University at Buffalo	2	2	0	2	other_subject	0	0		09195dc48808|95f64f43830a	09195dc48808|95f64f43830a
+196097	Stony Brook University	3	0	0	2	no_prior_text	0	0		df0c136e7bf6|f82afb9f97ce	1db0cecb6033|e0e4f2f44d3c|465ee7c2dab3
+196680	Excelsior University	1	1	1	1	unspecified	0	0		bcebcb00ef3c	bcebcb00ef3c
+197869	Appalachian State University	1	1	0	1	other_source	0	0		e00308c99241	e00308c99241
+199139	University of North Carolina at Charlotte	2	1	1	1	resources	0	0		a6aec785d571	7b75282f4122|a6aec785d571
+199272	William Peace University	1	0	0	0	no_prior_text	0	0			0abd7f96a9d8
+200004	Western Carolina University	1	1	1	1	student_work	0	0		8e18a0730f71	8e18a0730f71
+200800	University of Akron Main Campus	1	0	0	0	no_prior_text	0	0			d783e060f618
+204200	Mount St. Joseph University	1	0	0	0	no_prior_text	0	0			d323779c0b7b
+204802	Ohio University-Eastern Campus	1	1	0	1	shared_exam	0	0		ca65d6d7b416	ca65d6d7b416
+204820	Ohio University-Chillicothe Campus	1	1	0	1	shared_exam	0	0		ca65d6d7b416	ca65d6d7b416
+204839	Ohio University-Southern Campus	1	1	0	1	shared_exam	0	0		ca65d6d7b416	ca65d6d7b416
+204848	Ohio University-Lancaster Campus	1	1	0	1	shared_exam	0	0		ca65d6d7b416	ca65d6d7b416
+204857	Ohio University-Main Campus	1	1	0	1	shared_exam	0	0		ca65d6d7b416	ca65d6d7b416
+204866	Ohio University-Zanesville Campus	1	1	0	1	shared_exam	0	0		ca65d6d7b416	ca65d6d7b416
+206507	Wilmington College	1	1	0	1	readings	1	5	45cd32612b30	45cd32612b30	45cd32612b30
+206622	Xavier University	1	0	0	1	no_prior_text	0	0		6292a3049065	95e79dba73d1
+208646	Eastern Oregon University	3	0	0	0	no_prior_text	0	0			d7b922b36c00|15d6a9149ecb|1991780087a9
+213020	Indiana University of Pennsylvania	5	0	0	0	no_prior_text	0	0			e37d51729fe3|f3c3ee1227fa|94d07adbafff|dc0233c55225|2b7e0691658e
+213367	La Salle University	2	2	0	2	catalog	0	0		7580a3fd8e19|a02ccb7034be	7580a3fd8e19|a02ccb7034be
+213385	Lafayette College	2	2	0	2	readings	1	3	f54e7019834a	08a4b135276c|f54e7019834a	f54e7019834a|08a4b135276c
+213996	Messiah University	10	4	1	5	readings	4	30	5d35bccc386c|9085b87194bb|4748935c845d|8cafa6fe7f99	4748935c845d|5d35bccc386c|8cafa6fe7f99|9085b87194bb|db394e025ede	9eee049db62a|db394e025ede|698d74c92482|de913204a708|a7fb0e9e013e|1d0241f4a4ef|03403351e386|5d35bccc386c|4748935c845d|8cafa6fe7f99
+214777	Pennsylvania State University-Main Campus	3	2	1	2	catalog	0	0		2aca0e2d3e5f|2f1a5b3ff7aa	64d1e75db76d|2aca0e2d3e5f|2f1a5b3ff7aa
+215062	University of Pennsylvania	1	0	0	0	no_prior_text	0	0			cd59baf4114f
+215655	Robert Morris University	4	4	0	4	store_referral	0	0		4570069e6e97|9dc830a7f233|b4b4f22d1e9a|fcf5274cd092	4570069e6e97|b4b4f22d1e9a|fcf5274cd092|9dc830a7f233
+216287	Swarthmore College	2	0	0	0	no_prior_text	0	0			cc3544ad646c|908592e38259
+216339	Temple University	2	2	0	2	readings	1	2	b92fead797f9	b92fead797f9|d26c18ef8ca5	d26c18ef8ca5|b92fead797f9
+216597	Villanova University	1	1	0	1	descriptions	0	0		7fd999933d6f	7fd999933d6f
+216764	West Chester University of Pennsylvania	1	1	0	1	sample	0	0		c016afc2a470	c016afc2a470
+216807	Westminster College	7	7	0	7	readings	2	6	6f599cd66bbf|cd9adf1d5d9d	0853db521532|6f599cd66bbf|8d6d917a12a9|99d94bd93c87|cb101011d930|cd9adf1d5d9d|ec0003697d4c	ec0003697d4c|99d94bd93c87|cb101011d930|8d6d917a12a9|6f599cd66bbf|cd9adf1d5d9d|0853db521532
+218663	University of South Carolina-Columbia	5	0	0	0	no_prior_text	0	0			f18a62039aad|aae4a43627a6|92068147e98b|03d89709afa8|f84d333463e0
+218724	Coastal Carolina University	6	6	0	6	proposal	0	0		163237a30aae|30c4d6b3158a|344773275883|3a43c4008de2|57060c2dec34|93197bcc6d3f	30c4d6b3158a|344773275883|93197bcc6d3f|163237a30aae|3a43c4008de2|57060c2dec34
+220075	East Tennessee State University	1	0	0	0	no_prior_text	0	0			295ff93b80c3
+220862	University of Memphis	2	1	0	1	blank_form	0	0		f7139ca3435d	9eb7f947d79f|f7139ca3435d
+221838	Tennessee State University	4	0	0	0	no_prior_text	0	0			1ec9c2601774|0147cd29ab16|524228383ee8|c96046a93c1c
+222178	Abilene Christian University	1	1	0	1	other_subject	0	0		06a3ed7e5ba8	06a3ed7e5ba8
+222831	Angelo State University	4	0	0	0	no_prior_text	0	0			f450e4ffb39e|747117f09bd2|9705e9411438|d52c1b351876
+225575	Huston-Tillotson University	3	0	0	0	no_prior_text	0	0			1ba98148e999|735840bd7a12|1983802e5b38
+228981	Texas Lutheran University	3	3	2	3	readings	1	2	9362015a23ba	64bc33870198|88476670355c|9362015a23ba	88476670355c|64bc33870198|9362015a23ba
+229115	Texas Tech University	9	9	7	9	readings	1	4	fe5ec0a43030	1e4736bba918|8aabe02852da|8c394f38bf58|8edd34f09af0|9fb19e7301f7|aad3a1cbe1a6|bf4a6a067799|d42f910aee73|fe5ec0a43030	8edd34f09af0|bf4a6a067799|1e4736bba918|aad3a1cbe1a6|8c394f38bf58|8aabe02852da|9fb19e7301f7|d42f910aee73|fe5ec0a43030
+229160	Texas Wesleyan University	1	0	0	1	no_prior_text	0	0		274afdc99d12	da1a98c2c819
+229780	Wayland Baptist University	6	3	0	3	readings	3	3	d2d6f3af80bf|92d04525df76|d27546c2440d	92d04525df76|d27546c2440d|d2d6f3af80bf	67823cf6f86f|5b39c417403e|87c3fd360bb2|d2d6f3af80bf|92d04525df76|d27546c2440d
+229814	West Texas A & M University	1	0	0	0	no_prior_text	0	0			c18388faf130
+230038	Brigham Young University	1	1	1	1	outcomes	0	0		bf314fa78499	bf314fa78499
+230737	Utah Valley University	4	0	0	0	no_prior_text	0	0			98e6aee22d01|9e75a97ce500|63d00ec619c0|c77cb93c92f3
+230782	Weber State University	1	1	0	2	readings	1	3	0804a98bd2b5	0804a98bd2b5|a3d54b10d060	a3d54b10d060
+232557	Liberty University	6	6	1	6	course_guide	0	0		035b9e8eb09e|1cd149aa45d0|57384d3a771b|5a403faca195|795253bf4686|92d8440abcb7	5a403faca195|795253bf4686|57384d3a771b|92d8440abcb7|035b9e8eb09e|1cd149aa45d0
+233277	Radford University	3	3	0	3	descriptions	0	0		a1fa931e64ee|a8a5d792b5ba|b32d57a758e2	b32d57a758e2|a8a5d792b5ba|a1fa931e64ee
+234076	University of Virginia-Main Campus	2	1	0	1	campus	0	0		84ccaab55cd4	1604178253be|84ccaab55cd4
+235316	Gonzaga University	1	0	0	0	no_prior_text	0	0			a2e46517de86
+236133	Northwest University	1	1	0	1	resources	0	0		0520fdec8706	0520fdec8706
+237011	Western Washington University	1	1	1	1	resources	0	0		15f660869d53	15f660869d53
+237367	Fairmont State University	2	2	0	2	program_review	0	0		1277648908e2|5d766d168b54	5d766d168b54|1277648908e2
+238032	West Virginia University	4	2	2	2	index	0	0		29635c5198a4|cb4bd1a67996	29635c5198a4|cb4bd1a67996|a24424d81ad9|7bbac5eaf943
+238616	Concordia University-Wisconsin	2	2	0	2	dual_credit	0	0		748524ad9017|d23131fe4b33	d23131fe4b33|748524ad9017
+239105	Marquette University	1	1	0	1	descriptions	0	0		4d49b7565610	4d49b7565610
+240480	University of Wisconsin-Stevens Point	10	0	0	0	no_prior_text	0	0			2f92083c6b52|6f2acc9bfff0|7a84b7ebd9f2|942ddb138d06|30df80f79546|8e6ef701319e|ad5d571e3eda|eebf8161e409|6b5cb28f7bd0|dc80928b4c8a
+243744	Stanford University	2	1	0	4	readings	1	6	40525c04b68b	40525c04b68b|a4ef2ff457d3|c1fdaf0f7e47|f9f4f682cca6	d46c34e0778b|f9f4f682cca6
+247649	Landmark College	1	0	0	0	no_prior_text	0	0			f23b0765d0ea
+441937	California State University-Channel Islands	2	2	0	2	recommendation_only	0	0		12a5bedc429e|d4c1da7533ff	d4c1da7533ff|12a5bedc429e
+483124	Arizona State University Digital Immersion	8	1	0	1	campus	0	0		559a9ce1d28a	559a9ce1d28a|83ee37f003e6|d852ec8f77a5|8acba52a542e|a63e6c158fdd|410654ae4f91|766d2f4aeb8f|db3d7cf767a3
