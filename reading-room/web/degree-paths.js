@@ -3,14 +3,22 @@
 const degreePathUI = (() => {
   const nationalRevision = '9db495dd4a1c1be84424f5d6ac94bbdfdcff53b9';
   const followupRevision = 'ca730aab1a2b69f45885de9cd69fae51d0b5cd99';
-  const nationalGuide = 'https://github.com/bl4ckb4ll/syllabus/blob/' + followupRevision + '/planning/2026-12-18-history/followup/README.md';
+  const expansionRevision = '8012788da2a790609dd46984de0e55f9520cf00b';
+  const nationalGuide = 'https://github.com/bl4ckb4ll/syllabus/blob/394207e5c374f66c2e1d1b45956d79511fbf6cc6/planning/2026-12-21-history/README.md';
   let tables;
   let lastRoute = 'degree-path';
 
   async function load() {
-    const names = ['degree-paths', 'degree-path-courses', 'degree-path-readings', 'degree-path-gaps', 'degree-path-copies', 'degree-path-links', 'degree-path-archive'];
+    const names = ['degree-paths', 'degree-path-courses', 'degree-path-readings', 'degree-path-gaps', 'degree-path-copies', 'degree-path-links', 'degree-path-archive',
+      'history-index', 'history-majors', 'history-matches'];
     const entries = await Promise.all(names.map(fetchTable));
     const result = Object.fromEntries(entries);
+    const byUnit = key => new Map(result[key].map(r=>[r.unitid,r]));
+    result.outlines = byUnit('history-majors');
+    result.units = byUnit('history-index');
+    const schools = new Map(result['degree-paths'].map(p=>[p.id,p.school]));
+    result.bySchool = new Map(result['history-index'].filter(r=>r.path).map(r=>[schools.get(r.path),r]));
+    result.placements = new Map(result['history-matches'].map(m=>[m.course,m]));
     bookAccess.register(result);
     return result;
   }
@@ -130,7 +138,8 @@ const degreePathUI = (() => {
   function renderEvent(reading, course, showCourse, heading) {
     const book = reading.work_id && getBook(reading.work_id);
     const copies = tables['degree-path-copies'].filter(row => row.reading === reading.id);
-    const revision = reading.provenance.startsWith('planning/2026-12-18-history/followup/') ? followupRevision :
+    const revision = reading.provenance.startsWith('planning/2026-12-21-history/') ? expansionRevision :
+      reading.provenance.startsWith('planning/2026-12-18-history/followup/') ? followupRevision :
       reading.provenance.startsWith('planning/2026-12-18-history/') ? nationalRevision :
       reading.provenance.startsWith('planning/') ?
       '9c4ad1b2286b85902dbb13842b54ed9512465e68' : '9060375a8b8219665ce91856332a24bfe1d32ac5';
@@ -167,7 +176,7 @@ const degreePathUI = (() => {
   function renderCourse(path, course, readings, gaps, courseById) {
     return `<li><details class="fold degree-course" data-degree-course="${esc(course.course)}">
       <summary><span><span class="small degree-meta">${esc(course.code)} · ${esc(course.term)}</span>${esc(course.title)}<span class="small degree-meta">${esc(course.requirement_slot)} · ${esc(countLabel(readings.length))}</span></span></summary>
-      <div class="degree-course-body"><p class="small">${[course.instructor, course.placement].filter(Boolean).map(esc).join(' · ')}${creditLabel(path, course.credits)}</p>
+      <div class="degree-course-body">${placement(course)}<p class="small">${[course.instructor, course.placement].filter(Boolean).map(esc).join(' · ')}${creditLabel(path, course.credits)}</p>
         ${course.source ? `<p class="sourceLine">${external('Course source', course.source)}</p>` : ''}
         ${readings.length ? readings.map(reading => renderReading([reading], courseById)).join('') : '<p class="empty">Reading list unavailable.</p>'}
         ${renderGaps(gaps)}
@@ -199,6 +208,8 @@ const degreePathUI = (() => {
       <p class="sub">${esc(path.scope)}</p></div>${link('All colleges','degree-path','aside-link')}</div>
     <p class="degree-totals">${totals(path)}</p>
     <p class="sourceLine">${external('Program or collection source', path.catalog, 'textlink')}</p>
+    ${outline(tables.bySchool.get(path.school), true)}
+    <p class="small">Course matches identify a number or an option in the cited rules. Check the term and route. Books belong to the particular section.</p>
     ${renderGaps(gaps.filter(gap => !gap.course))}
     <nav class="degree-views" aria-label="View this History major">${current(base, 'Courses', !index)}${current(base+'/readings', 'Reading index', index)}</nav>
     ${index ? `<section aria-label="Reading index">${renderIndex(readings, courseById)}</section>` : `<ol class="degree-courses">${courses.map(course => renderCourse(path, course,
@@ -298,6 +309,30 @@ const degreePathUI = (() => {
     no_url_candidate:'No matching URL', url_candidates:'Possible URLs'
   };
 
+  const hasRule = r => ['direct','indexed','retained'].includes(r.major);
+  const sourceKind = {direct:'Reviewed source',indexed:'Indexed excerpt',retained:'Earlier review'};
+  function outline(unit, open=false) {
+    const rule = tables.outlines.get(unit?.unitid);
+    if (!rule) return '<p class="small">Major requirements unverified</p>';
+    const plan = rule.scope==='plan';
+    const title = [plan?'Illustrative plan only':rule.program,rule.catalog_year || 'Year unknown',rule.total].filter(Boolean);
+    return `<details class="history-rule"${open?' open':''}>
+      <summary>${title.map(esc).join(' · ')}</summary>
+      <p>${plan?'Suggested sequence only. ':''}${esc(rule.required)}</p>
+      ${rule.choices?'<p>'+esc(rule.choices)+'</p>':''}
+      ${rule.notes?'<p class="small">'+esc(rule.notes)+'</p>':''}
+      <p class="small">${external(sourceKind[rule.evidence],rule.url,'textlink')} · ${esc(rule.locator)}</p>
+    </details>`;
+  }
+
+  function placement(course) {
+    const m=tables.placements.get(course.course);
+    if (!m) return '';
+    const labels={required:'Required course number',choice:'One eligible choice',other_track:'Track-specific requirement',
+      dual:'Major and general education',general:'General education evidence'};
+    return `<p class="small">${external(labels[m.role],m.url,'textlink')} · ${esc(m.basis)}</p>`;
+  }
+
   function renderCampus(row) {
     const paths = tables['degree-paths'];
     const school = paths.find(p=>p.id===row.path)?.school;
@@ -311,7 +346,9 @@ const degreePathUI = (() => {
     return `<li class="campus">
       <p class="overline">${esc(row.state)} · ${esc(row.city)} · IPEDS ${esc(row.unitid)}</p>
       <h2>${esc(row.institution)}</h2>
+      ${outline(row)}
       <p>${evidence}</p>
+      ${row.path?`<p class="small">${esc(row.assigned)} explicitly assigned, required or scheduled · ${esc(row.assigned_in_matched_courses)} in courses linked to a major rule</p>`:''}
       <details><summary class="small">Search details</summary>
         <p>${esc(statusLabels[row.report])} · ${esc(row.domains.split('|').join(', ') || 'Domain unknown')}</p>
         <p>Web · ${esc(web)} · ${esc(row.extracted)} of ${esc(row.pdf_attempts)} PDFs yielded text</p>
@@ -327,31 +364,46 @@ const degreePathUI = (() => {
     const reported = directory.filter(r => r.report !== 'no_row');
     const count = kind => reported.filter(r => category(r) === kind).length;
     const states = [...new Set(directory.map(r => r.state))].sort();
-    const records = directory.map(r => ({...r, words:keyText([r.institution,r.city,r.unitid,r.domains].join(' '))}))
+    const records = directory.map(r => {
+      const rule = tables.outlines.get(r.unitid);
+      const words = keyText([r.institution,r.city,r.unitid,r.domains,rule?.program,rule?.catalog_year,
+        rule?.required,rule?.choices,rule?.notes].join(' '));
+      return {...r,...tables.units.get(r.unitid),words};
+    })
       .sort((a,b) => a.institution.localeCompare(b.institution,'en'));
+    const frameRows = records.filter(r=>r.frame==='positive_us');
     const programs = reported.length.toLocaleString('en-US');
     const extra = directory.filter(r => r.path && r.report === 'no_row');
     const extraLinks = extra.map(r => link(r.institution,routeFor('degree-path',r.path),'textlink'));
     content.innerHTML = `<div class="pagehead"><div>
       <p class="kicker">History majors · December 2026</p>
       <h1>School coverage</h1>
-      <p class="sub">Of ${programs} schools with a History bachelor’s record in 2024 or 2025, ${count('books')} have readings here. Another ${count('leads')} have leads to check. For ${count('open')}, the search found no lead.</p></div>
+      <p class="sub">Among ${frameRows.length.toLocaleString('en-US')} reporting units in the 50 states and DC with History bachelor’s completions, ${frameRows.filter(hasRule).length} have a documented major rule and ${frameRows.filter(r=>+r.assigned).length} have explicit reading assignments or schedules. ${frameRows.filter(r=>hasRule(r) && +r.assigned).length} have both.</p>
+      <p class="small">Of ${programs} schools with a History bachelor’s record in 2024 or 2025, ${count('books')} have readings here. Another ${count('leads')} have earlier reading leads to check. For ${count('open')}, those searches found no reading lead.</p></div>
       ${link('Browse readings','degree-path','aside-link')}</div>
-      <p class="coverage-note">The federal list includes second majors and programs reporting zero awards. ${extraLinks.join(', ')} has earlier readings outside that list. Choose the full directory to look for other schools.</p>
+      <p class="coverage-note">The wider list includes zero awards and territories. Both lists include second majors. A rule can be partial or historical. Reading totals also include optional works and listings. ${extraLinks.join(', ')} has earlier readings outside that list. Choose the full directory to look for other schools.</p>
       <div class="coverage-controls">
-        <label class="study-field">College, city or domain<input id="coverage-name" type="search" placeholder="School or city"></label>
+        <label class="study-field">School, course or rule<input id="coverage-name" type="search" placeholder="Try HI 200 or capstone"></label>
         <label class="study-field">State or territory<select id="coverage-state"><option value="">All</option>${states.map(s => '<option>' + esc(s) + '</option>').join('')}</select></label>
         <label class="study-field">Directory<select id="coverage-frame">
-          <option value="reported">History records</option><option value="all">Full IPEDS directory</option>
+          <option value="reported">All History records</option><option value="positive_us">Positive · states + DC</option><option value="all">Full IPEDS directory</option>
           <option value="first">First-major graduate</option><option value="second_only">Second major only</option>
           <option value="zero">Zero awards</option><option value="no_row">No History row</option>
         </select></label>
         <label class="study-field">Evidence<select id="coverage-filter">
-          <option value="">All results</option><option value="books">Has readings</option>
+          <option value="">All results</option><option value="books">Any reading record</option>
+          <option value="assigned">Assigned or scheduled</option><option value="both">Rule and assignments</option>
+          <option value="matched">Major-linked assignments</option><option value="listing">Only other listings</option>
           <option value="leads">Leads to review</option><option value="open">No lead found</option>
         </select></label>
+        <label class="study-field">Major requirements<select id="coverage-rule">
+          <option value="">Any status</option><option value="known">Rule found</option>
+          <option value="gap">Rule missing</option><option value="plan">Plan only</option>
+          <option value="direct">Reviewed source</option><option value="indexed">Indexed excerpt</option>
+          <option value="retained">Earlier review</option><option value="dated">Dated rule</option>
+        </select></label>
       </div>
-      <p class="small coverage-note">Schools can share a domain. Grouped searches can miss a site entirely. A lead can be a catalog, proposal or unrelated course. Only reviewed readings appear in the collection. ${external('Sources and search methods',nationalGuide,'textlink')}</p>
+      <p class="small coverage-note">A campus can have both kinds of evidence in different years. Major-linked counts require a separate course match. General education alone never qualifies. Schools can share a domain. Grouped searches can miss a site entirely. A lead can be a catalog, proposal or unrelated course. Only reviewed readings appear in the collection. ${external('Sources and search methods',nationalGuide,'textlink')}</p>
       <p id="coverage-count" role="status"></p>
       <ul class="campus-list" id="coverage-rows"></ul>
       <button class="btn" id="coverage-more" type="button">Show more schools</button>`;
@@ -360,14 +412,21 @@ const degreePathUI = (() => {
     function refresh() {
       const terms = keyText(field('name').value).split(' ');
       const state = field('state').value, filter = field('filter').value, frame = field('frame').value || 'reported';
-      const results = records.filter(r => (frame === 'reported' ? r.report !== 'no_row' : frame === 'all' || frame === r.report) &&
-        (!state || r.state === state) && (!filter || category(r) === filter) && terms.every(t => r.words.includes(t)));
+      const rule = field('rule').value;
+      const results = records.filter(r => {
+        if (frame==='reported' ? r.report==='no_row' : !['all',r.frame,r.report].includes(frame)) return false;
+        if (state && r.state!==state) return false;
+        if (rule && ![r.major,hasRule(r)?'known':'gap',hasRule(r)&&r.catalog_year?'dated':''].includes(rule)) return false;
+        if (filter && ![category(r),+r.assigned?'assigned':r.path?'listing':'',
+            +r.assigned && hasRule(r)?'both':'',+r.assigned_in_matched_courses?'matched':''].includes(filter)) return false;
+        return terms.every(t=>r.words.includes(t));
+      });
       field('rows').innerHTML = results.slice(0,limit).map(renderCampus).join('');
       field('count').textContent = results.length ? 'Showing ' + Math.min(limit, results.length) + ' of ' +
         results.length + (results.length === 1 ? ' school' : ' schools') : 'No schools match. Try the full directory or clear a filter.';
       field('more').hidden = results.length <= limit;
     }
-    for (const key of ['name','state','filter','frame']) {
+    for (const key of ['name','state','filter','frame','rule']) {
       field(key).addEventListener(key === 'name' ? 'input' : 'change', () => { limit = 30; refresh(); });
     }
     field('more').addEventListener('click', () => { limit += 30; refresh(); });

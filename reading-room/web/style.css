@@ -1364,7 +1364,10 @@ details[open]>summary:after {
 .book-access a { overflow-wrap: anywhere; }
 .degree-meta,.degree-reading summary,.degree-course summary { overflow-wrap: anywhere; }
 
-.coverage-controls { display: grid; grid-template-columns: 2fr 1fr 1.5fr 1.3fr; gap: .85rem; margin-block: 1.6rem 1rem; }
+.history-rule { margin-block: .7rem; line-height: 1.5; max-width: 75ch; overflow-wrap: anywhere; }
+.history-rule summary { cursor: pointer; font-weight: 600; }
+.history-rule p { margin-block: .45rem; }
+.coverage-controls { display: grid; grid-template-columns: 1.5fr 1fr 1.4fr 1.5fr 1.4fr; gap: .85rem; margin-block: 1.6rem 1rem; }
 .coverage-note { max-width: 78ch; }
 .campus-list { margin: .75rem 0 1.4rem; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 0 1.5rem; }
 .campus { border-top: 1px solid var(--line); padding: 1rem 0; overflow-wrap: anywhere; }
@@ -1373,7 +1376,7 @@ details[open]>summary:after {
 .campus details { font-size: .9rem; }
 .campus summary { cursor: pointer; }
 #coverage-more[hidden] { display: none; }
-@media (max-width: 850px) { .coverage-controls { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 1080px) { .coverage-controls { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 480px) { .coverage-controls { grid-template-columns: 1fr; } }
 
 .history-pairs { display: flex; flex-wrap: wrap; gap: .65rem 1.5rem; padding: 0 0 1.25rem; }

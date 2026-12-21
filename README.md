@@ -1,6 +1,6 @@
 # syllabus
 
-**[Browse History reading lists at 167 schools](https://bl4ckb4ll.github.io/syllabus/)** · [Compare two Boston University sections](https://bl4ckb4ll.github.io/syllabus/#degree-path/compare/bu-200-s19~bu-200-f19) · [Check school coverage](https://bl4ckb4ll.github.io/syllabus/#degree-path/coverage)
+**[Browse the published History reading lists](https://bl4ckb4ll.github.io/syllabus/)** · [Compare two Boston University sections](https://bl4ckb4ll.github.io/syllabus/#degree-path/compare/bu-200-s19~bu-200-f19) · [Check school coverage](https://bl4ckb4ll.github.io/syllabus/#degree-path/coverage)
 
 ## What would I read at a particular college?
 
@@ -19,7 +19,7 @@ The repository is a bookshelf. Canonical books, papers, and other assigned readi
 
 `where would I read this and who would I read it with/` is a provenance and navigation view. Institutions, departments, courses, instructors, and terms point back to those canonical entries with symbolic links instead of duplicated files.
 
-[History majors and their books](planning/2026-12-18-history/followup/README.md) covers 167 schools. Compare sections, browse 11 example degree paths and check the [national search record](reading-room/web/data/history-coverage.tsv).
+[History majors and their books](planning/2026-12-21-history/README.md) documents degree rules at 286 of 1,199 US reporting units with positive completions and explicit assignments or schedules at 167. The wider reading collection covers 188 schools. Compare sections, browse 11 example paths and check the [national index](reading-room/web/data/history-index.tsv).
 
 [Philosophy assignments and major requirements](reading-room/source/philosophy/README.md) connects the reviewed syllabi to reading access and separates course assignments from catalog evidence.
 

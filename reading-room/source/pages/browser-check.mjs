@@ -41,7 +41,7 @@ try {
 
     await page.goto(root);
     await fits('#find-reading');
-    assert.equal(await find('#history-schools .compare-card').count(), 167);
+    assert.equal(await find('#history-schools .compare-card').count(), 188);
     await find('.feature').click();
     await fits('#section-left');
     assert.equal(await find('.match:not(:empty)').count(),4);
@@ -49,10 +49,10 @@ try {
     await page.goBack();
     await fits('#find-reading');
     await find('#phone-only').check();
-    await find('#result-count').filter({hasText:/\b108\b/}).waitFor();
+    await find('#result-count').filter({hasText:/\b114\b/}).waitFor();
     await find('#found-readings button').click();
     await find('#found-readings button').click();
-    assert.equal(await find('#found-readings [href^="sms:"]').count(),108);
+    assert.equal(await find('#found-readings [href^="sms:"]').count(),114);
     await find('#find-reading').fill('Common Sense');
     const paine = find('#found-readings [data-reading-id="fsu-amh-2010-0005-fa26-fsu-l008"]');
     await paine.locator('summary').click();
@@ -74,6 +74,14 @@ try {
     await fits('#coverage-more');
     await find('#coverage-more').click();
     assert.equal(await find('#coverage-rows li.campus').count(), 60);
+    await find('#coverage-frame').selectOption('positive_us');
+    await find('#coverage-rule').selectOption('known');
+    await find('#coverage-filter').selectOption('both');
+    await find('#coverage-name').fill('164988');
+    await find('.history-rule summary').first().click();
+    await fits('.history-rule[open] a');
+    assert.match(await find('.history-rule').first().innerText(), /CAS HI 200/);
+    await find('#coverage-filter').selectOption('');
     await find('#coverage-name').fill('Yale University');
     await fits('#coverage-rows a[href="#degree-path/yale-history-global-2024-2026"]');
     await follow('yale-history-other');

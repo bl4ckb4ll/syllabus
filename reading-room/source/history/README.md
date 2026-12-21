@@ -2,6 +2,8 @@
 
 The [first national search](../../../planning/2026-12-18-history/README.md) added 71 schools. The [follow-up](../../../planning/2026-12-18-history/followup/README.md) checked 613 distinct URLs, added 86 more schools and recorded which places still lack evidence. The initial examples come from the [ten-school collection](../../../planning/2026-11-28-history-majors/README.md). Each [reading](../../web/data/degree-path-readings.tsv) points to the institution’s evidence in `source`, a page or section in `locator` and the repository file and line in `provenance`. A reading is one recorded use in a course. Repeated assignments retain their own dates, portions and editions.
 
+The [December 21 investigation](../../../planning/2026-12-21-history/README.md) added 21 schools, 284 reading records and separate evidence for major requirements. [curriculum.mjs](curriculum.mjs) joins the outlines and reviewed course roles to the directory by UNITID. An assignment at a school can remain outside the major.
+
 ## Find a syllabus
 
 Run the commands from the repository root with Node 22 or newer. The three Simple Syllabus searches use public documents only. The list command retrieves the index. Specifying a section retrieves its materials and calendar entries. Keep the response cache outside the repository.
@@ -25,13 +27,15 @@ Other intake sources include university PDFs, bookshop adoptions, professor site
 node reading-room/source/history/build.mjs
 node reading-room/source/history/build.mjs --write
 node reading-room/source/check-shelf.mjs
-node --test planning/2026-12-18-history/*/*.test.mjs reading-room/source/history/*.test.mjs reading-room/source/check-open-study.mjs
+node --test planning/2026-12-18-history/*/*.test.mjs planning/2026-12-21-history/*/*.test.mjs reading-room/source/history/*.test.mjs reading-room/source/check-open-study.mjs
 node reading-room/source/history/standalone.mjs /tmp/Blackball-history.html
 ```
 
-The first command checks for drift. The second rewrites the five degree tables and the school coverage directory. [national.mjs](national.mjs) imports reviewed sections. [major-examples.mjs](major-examples.mjs) checks the distribution of credits for Monticello and Chattanooga, including each missing course. [coverage.mjs](coverage.mjs) records search results separately. The three edited selections for Grinnell, Florida State and Miami and their copy annotations are retained as inputs. [intake.mjs](intake.mjs) joins other sections to the existing source tables. [mit.mjs](mit.mjs), [yale.mjs](yale.mjs) and [usf.mjs](usf.mjs) handle their school-specific rules. Keep the reviewed source tables append-only where possible. Recheck line anchors and IDs before moving rows. The standalone command writes a new file containing the same HTML, scripts, data, local texts and fonts. Reader accounts and hosted study services stay online.
+The first command checks for drift. The second rewrites the five degree tables, school coverage directory, national index, major outlines and course matches. [national.mjs](national.mjs) imports reviewed sections. [major-examples.mjs](major-examples.mjs) checks the distribution of credits for Monticello and Chattanooga, including each missing course. [coverage.mjs](coverage.mjs) records search results separately. The three edited selections for Grinnell, Florida State and Miami and their copy annotations are retained as inputs. [intake.mjs](intake.mjs) joins other sections to the existing source tables. [mit.mjs](mit.mjs), [yale.mjs](yale.mjs) and [usf.mjs](usf.mjs) handle their school-specific rules. Keep the reviewed source tables append-only where possible. Recheck line anchors and IDs before moving rows. The standalone command writes a new file containing the same HTML, scripts, data, local texts and fonts. Reader accounts and hosted study services stay online.
 
 ## Find an edition
+
+The [December 21 book review](../../../planning/2026-12-21-history/access/README.md) covers the 284 new records, alternate editions and restricted items.
 
 See [the national access review](../../../planning/2026-12-18-history/README.md#access-evidence) and [the follow-up checks](../../../planning/2026-12-18-history/followup/access/README.md) for all three Archive searches, accepted candidates and phone catalog matches.
 
