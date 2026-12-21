@@ -1,6 +1,6 @@
 # Recovering readings from the 138 unresolved leads
 
-On December 21, 2026, a second reading of the [follow-up queue](../../2026-12-18-history/followup/queue.tsv) and a targeted Common Crawl search yielded [119 records](readings.tsv) from [29 course examples](courses.tsv) at [20 additional institutions](campuses.tsv). The 99 assigned or required records include two bookstore requirements listed in Clayton State’s schedule. Eight records are alternatives for three choices. Six are optional or recommended and six are listings without an individual assignment label. Pepperdine’s five Washington, DC listings all fall in the last group. The other 19 institutions have at least one explicitly assigned or required reading.
+On December 21, 2026, a second reading of the [follow-up queue](../../2026-12-18-history/followup/queue.tsv) and a targeted Common Crawl search yielded [119 records](readings.tsv) from [29 course examples](courses.tsv) at [20 additional institutions](campuses.tsv). The 99 assigned or required records include two bookstore requirements listed in Clayton State’s schedule. Eight records are alternatives for three choices. Six are optional or recommended and six are listings without an individual assignment label. Pepperdine’s five Washington, DC listings all fall in the last group. The national assignment count excludes the two Clayton bookstore requirements as well. That leaves 97 assigned or required records at 18 schools from this group.
 
 | Previous result | Units | Now have records | Still open |
 | --- | ---: | ---: | ---: |
