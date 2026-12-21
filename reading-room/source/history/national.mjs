@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {arrangeExample,orderedSections} from './major-examples.mjs';
 import {rows} from './intake.mjs';
 
+export const expansion = 'planning/2026-12-21-history/';
 export const national = 'planning/2026-12-18-history/';
 export const collections = ['wi','midwest','portals','south','northeast','texas','greatlakes','west','eastern'];
 
@@ -12,14 +13,22 @@ export const later = national+'followup/';
 export function addNational(paths, courses, books, gaps, copies) {
   const courseIds = new Set(courses.map(c => c.course));
   const schoolNames = new Set(paths.map(p => p.school));
-  for (const folder of [...collections, ...followup.map(f=>'followup/'+f), 'followup/alaska']) {
-    const input = national + folder + '/';
+  const original = [...collections, ...followup.map(f=>'followup/'+f), 'followup/alaska'];
+  for (const input of [...original.map(folder=>national+folder+'/'), expansion+'recovery/', expansion+'portals/']) {
     const programs = new Map();
     // Additional sections retain the original Fairbanks school and course order.
-    const supplemental = folder==='followup/alaska';
+    const supplemental = input===later+'alaska/';
     if (supplemental) programs.set('uaf',paths.find(p=>p.id==='uaf-history-samples'));
     for (const {slug, school, catalog, scope} of supplemental ? [] : rows(input + 'schools.tsv')) {
-      assert.ok(!programs.has(slug) && !schoolNames.has(school), school);
+      assert.ok(!programs.has(slug), slug);
+      if (input===expansion+'portals/' && schoolNames.has(school)) {
+        // Reuse an identified collection, preserving every existing section ID.
+        const path = paths.find(p=>p.id===slug+'-history-samples');
+        assert.ok(path && path.kind==='collection' && path.school===school, school);
+        programs.set(slug,path);
+        continue;
+      }
+      assert.ok(!schoolNames.has(school), school);
       schoolNames.add(school);
       const path = {id:slug + '-history-samples', school, catalog, scope, kind:'collection',
         title:'Selected History sections', cohort:'Course examples', expected_courses:0, expected_credits:0};
@@ -59,5 +68,5 @@ export function addNational(paths, courses, books, gaps, copies) {
     assert.deepEqual([...remaining], [], 'Section lacks a reading');
     for (const path of programs.values()) assert.ok(path.expected_courses, path.id);
   }
-  copies.push(...rows(national + 'access/copies.tsv'), ...rows(later + 'access/copies.tsv'));
+  copies.push(...rows(national + 'access/copies.tsv'), ...rows(later + 'access/copies.tsv'), ...rows(expansion + 'access/copies.tsv'));
 }

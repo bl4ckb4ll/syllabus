@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {pathToFileURL} from 'node:url';
 import {readFileSync,writeFileSync} from 'node:fs';
 import {root, data, rows, table} from './intake.mjs';
-import {national,followup} from './national.mjs';
+import {national,followup,expansion} from './national.mjs';
 
 const read = name => rows(national + name + '.tsv');
 export const statuses = ['first','second_only','zero','no_row'];
@@ -41,7 +41,8 @@ export function coverage(paths, courses, books) {
   const captures = groupBy(read('cc-national/output/candidates'),'unitid');
   const targets = new Map(read('portals/targets').map(r => [r.slug,r.unitid]));
   const portal = groupBy(read('portals/sections').map(r => ({...r,unitid:targets.get(r.slug)})),'unitid');
-  const campuses = read('campuses').concat(followup.flatMap(folder=>read('followup/'+folder+'/campuses')));
+  const campuses = read('campuses').concat(followup.flatMap(folder=>read('followup/'+folder+'/campuses')),
+    rows(expansion+'recovery/campuses.tsv'), rows(expansion+'portals/campuses.tsv'));
   const queue = groupBy(read('followup/queue'),'unitid');
   const attempts = new Map(read('followup/receipts').map(r=>[r.url,r]));
   const assigned = new Map(campuses.map(r => [r.unitid,r]));
@@ -83,7 +84,7 @@ export function coverage(paths, courses, books) {
 
 export function projectCoverage(paths,courses,books) {
   const values = coverage(paths,courses,books);
-  return {file:new URL(data + 'history-coverage.tsv', root),content:table(Object.keys(values[0]),values)};
+  return {values,file:new URL(data + 'history-coverage.tsv', root),content:table(Object.keys(values[0]),values)};
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const {file, content} = projectCoverage(...['paths','path-courses','path-readings'].map(s => rows(data + 'degree-' + s + '.tsv')));

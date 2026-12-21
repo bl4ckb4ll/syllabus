@@ -71,7 +71,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 103954	Arizona Academy of Beauty	AZ	Tucson	no_row	arizonaacademy.com		0	0	0	0	0	0	outside_edu	0			0	0
 103963	Miller-Motte College-Arizona Automotive Institute	AZ	Glendale	no_row	aai.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 104090	Brookline College-Phoenix	AZ	Phoenix	no_row	brooklinecollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-104151	Arizona State University Campus Immersion	AZ	Tempe	first	asu.edu	b006	1	8	1	0	0	0	url_candidates	7	https://barretthonors.asu.edu/sites/g/files/litvpz586/files/2022-07/Sample-HON370-Syllabus.pdf		0	0
+104151	Arizona State University Campus Immersion	AZ	Tempe	first	asu.edu	b006	1	8	1	0	0	0	url_candidates	7	https://barretthonors.asu.edu/sites/g/files/litvpz586/files/2022-07/Sample-HON370-Syllabus.pdf	asucampus-history-samples	1	4
 104160	Arizona Western College	AZ	Yuma	no_row	azwestern.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 104179	University of Arizona	AZ	Tucson	first	arizona.edu	b005	0	0	0	0	0	0	no_url_candidate	0		uarizona-history-samples	2	6
 104346	Central Arizona College	AZ	Coolidge	no_row	centralaz.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -379,7 +379,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 120087	North-West College-Van Nuys	CA	Van Nuys	no_row	north-westcollege.edu|nw.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 120166	San Francisco Bay University	CA	Fremont	no_row	sfbu.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 120184	Notre Dame de Namur University	CA	Belmont	no_row	ndnu.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-120254	Occidental College	CA	Los Angeles	first	oxy.edu	b091	4	4	1	0	0	0	no_url_candidate	0	https://www.oxy.edu/sites/default/files/assets/UEP/Syllabi/uep_205_hist_205_syllabus_fall_2021_axelrod.pdf		0	0
+120254	Occidental College	CA	Los Angeles	first	oxy.edu	b091	4	4	1	0	0	0	no_url_candidate	0	https://www.oxy.edu/sites/default/files/assets/UEP/Syllabi/uep_205_hist_205_syllabus_fall_2021_axelrod.pdf	oxy-history-samples	1	7
 120290	Ohlone College	CA	Fremont	no_row	ohlone.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 120342	Orange Coast College	CA	Costa Mesa	no_row	orangecoastcollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 120403	Otis College of Art and Design	CA	Los Angeles	no_row	otis.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -395,7 +395,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 120953	Palo Verde College	CA	Blythe	no_row	paloverde.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 120971	Palomar College	CA	San Marcos	no_row	www2.palomar.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 121044	Pasadena City College	CA	Pasadena	no_row	pasadena.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-121150	Pepperdine University	CA	Malibu	first	pepperdine.edu	b092	1	1	1	0	0	0	no_url_candidate	0	https://community.pepperdine.edu/seaver/internationalprograms/content/23-24-academic-documents/textbook-list-fall-2023-dc.pdf		0	0
+121150	Pepperdine University	CA	Malibu	first	pepperdine.edu	b092	1	1	1	0	0	0	no_url_candidate	0	https://community.pepperdine.edu/seaver/internationalprograms/content/23-24-academic-documents/textbook-list-fall-2023-dc.pdf	pepperdine-history-samples	2	5
 121178	Peralta Community College System Office	CA	Oakland	no_row	peralta.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 121257	Pitzer College	CA	Claremont	first	pitzer.edu	b093	0	0	0	0	0	0	no_url_candidate	0			0	0
 121309	Point Loma Nazarene University	CA	San Diego	first	pointloma.edu	b094	8	0	0	3	3	0	no_url_candidate	0	https://assessment.pointloma.edu/wp-content/uploads/2024/10/HIS_1011-1_World-Civilizations_II.pdf	plnu-history-samples	2	3
@@ -499,7 +499,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 126207	Aims Community College	CO	Greeley	no_row	aims.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 126289	Arapahoe Community College	CO	Littleton	no_row	arapahoe.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 126359	Bel-Rea Institute of Animal Technology	CO	Denver	no_row	belrea.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-126562	University of Colorado Denver/Anschutz Medical Campus	CO	Denver	first	ucdenver.edu	b124	1	1	1	1	1	0	no_url_candidate	0	https://clas.ucdenver.edu/nhdc/sites/default/files/attached-files/nhdc_hist_1400_cu_succeed_syllabus-final_copy_2024.pdf		0	0
+126562	University of Colorado Denver/Anschutz Medical Campus	CO	Denver	first	ucdenver.edu	b124	1	1	1	1	1	0	no_url_candidate	0	https://clas.ucdenver.edu/nhdc/sites/default/files/attached-files/nhdc_hist_1400_cu_succeed_syllabus-final_copy_2024.pdf	cudenver-history-samples	1	3
 126580	University of Colorado Colorado Springs	CO	Colorado Springs	first	uccs.edu	b124	0	0	0	0	0	0	no_url_candidate	0			0	0
 126605	Spartan College of Aeronautics and Technology	CO	Broomfield	no_row	spartan.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 126614	University of Colorado Boulder	CO	Boulder	first	colorado.edu	b025	1	0	0	1	1	0	no_url_candidate	0	https://www.colorado.edu/center/teaching-learning/sites/default/files/attached-files/syllabus_hist_4212_-_001_the_age_of_religious_wars-.pdf	boulder-history-samples	1	3
@@ -750,7 +750,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 139205	Brewton-Parker Christian University	GA	Mount Vernon	first	bpc.edu	b013	0	0	0	0	0	0	no_url_candidate	0			0	0
 139250	College of Coastal Georgia	GA	Brunswick	no_row	ccga.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 139278	West Georgia Technical College	GA	Waco	no_row	westgatech.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-139311	Clayton  State University	GA	Morrow	first	clayton.edu	b023	6	6	6	0	0	0	no_url_candidate	0	https://apps.clayton.edu/courses/sections/202608/82538		0	0
+139311	Clayton  State University	GA	Morrow	first	clayton.edu	b023	6	6	6	0	0	0	no_url_candidate	0	https://apps.clayton.edu/courses/sections/202608/82538	clayton-history-samples	1	2
 139348	Columbia Theological Seminary	GA	Decatur	no_row	ctsnet.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 139357	Columbus Technical College	GA	Columbus	no_row	columbustech.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 139366	Columbus State University	GA	Columbus	first	columbusstate.edu	b026	0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -875,7 +875,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 144795	Cosmetology & Spa Academy	IL	Crystal Lake	no_row	cosmetologyandspaacademy.edu		0	0	0	0	0	0	no_domain_rows	0			0	0
 144865	College of DuPage	IL	Glen Ellyn	no_row	cod.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 144883	East-West University	IL	Chicago	no_row	eastwest.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-144892	Eastern Illinois University	IL	Charleston	first	eiu.edu	b037	3	3	3	1	1	0	no_url_candidate	0	https://www.eiu.edu/eiucaa/elibrary/HIS3810.pdf		0	0
+144892	Eastern Illinois University	IL	Charleston	first	eiu.edu	b037	3	3	3	1	1	0	no_url_candidate	0	https://www.eiu.edu/eiucaa/elibrary/HIS3810.pdf	eiu-history-samples	1	1
 144944	Elgin Community College	IL	Elgin	no_row	elgin.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 144962	Elmhurst University	IL	Elmhurst	first	elmhurst.edu	b037	0	0	0	0	0	0	no_url_candidate	0			0	0
 144971	Eureka College	IL	Eureka	no_row	eureka.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -946,7 +946,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 147679	North Park University	IL	Chicago	first	northpark.edu	b085	1	1	0	0	0	0	no_url_candidate	0			0	0
 147697	Northern Baptist Theological Seminary	IL	Lisle	no_row	seminary.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 147703	Northern Illinois University	IL	Dekalb	first	niu.edu	b084	0	0	0	0	0	0	no_url_candidate	0			0	0
-147767	Northwestern University	IL	Evanston	first	northwestern.edu	b086	2	2	2	1	1	0	no_url_candidate	0	https://arthistory.northwestern.edu/documents/syllabus/2020-winter-courses/390-thompson.pdf		0	0
+147767	Northwestern University	IL	Evanston	first	northwestern.edu	b086	2	2	2	1	1	0	no_url_candidate	0	https://arthistory.northwestern.edu/documents/syllabus/2020-winter-courses/390-thompson.pdf	northwestern-history-samples	1	11
 147776	Northeastern Illinois University	IL	Chicago	first	neiu.edu	b082	1	1	1	0	0	0	no_url_candidate	0	https://www.neiu.edu/sites/default/files/documents/2026/03/25/Fall%20%2726%20HIST%20Schedule.pdf		0	0
 147800	Oakton College	IL	Des Plaines	no_row	oakton.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 147819	Oehrlein School of Cosmetology	IL	East Peoria	no_row	oehrleinschool.com		0	0	0	0	0	0	outside_edu	0			0	0
@@ -995,7 +995,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 149781	Wheaton College	IL	Wheaton	first	wheaton.edu	b149	2	2	2	0	0	0	no_url_candidate	0	https://catalog.wheaton.edu/course-descriptions/hist/hist.pdf		0	0
 149842	William Rainey Harper College	IL	Palatine	no_row	harpercollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 150066	Anderson University	IN	Anderson	first	anderson.edu	b003	0	0	0	0	0	0	no_url_candidate	0			0	0
-150136	Ball State University	IN	Muncie	first	bsu.edu	b015	6	6	5	0	0	0	no_url_candidate	0	https://www.bsu.edu/web/bsudatastream?ds=%2Fmg1K3PYLHJWWdAf1aqPeg1Y%2FqP3vZnBJi9D%2FOjcQp5YtxiDpUXMQ1d9nRhHazbqm78qQzp%2BQ1sJ9a1iQPTfuOBYlUoQIwTd9f24zkowj9h%2FX%2FGYxXAmR7%2BQlX0gDt5lqhBjFSmzxXmk3pqtbcBXgI0xoYC1Mp8HqGrL5X4I%2F2M%3D		0	0
+150136	Ball State University	IN	Muncie	first	bsu.edu	b015	6	6	5	0	0	0	no_url_candidate	0	https://www.bsu.edu/web/bsudatastream?ds=%2Fmg1K3PYLHJWWdAf1aqPeg1Y%2FqP3vZnBJi9D%2FOjcQp5YtxiDpUXMQ1d9nRhHazbqm78qQzp%2BQ1sJ9a1iQPTfuOBYlUoQIwTd9f24zkowj9h%2FX%2FGYxXAmR7%2BQlX0gDt5lqhBjFSmzxXmk3pqtbcBXgI0xoYC1Mp8HqGrL5X4I%2F2M%3D	ballstate-history-samples	3	16
 150145	Bethel University	IN	Mishawaka	first	betheluniversity.edu	b011	0	0	0	0	0	0	no_url_candidate	0			0	0
 150163	Butler University	IN	Indianapolis	first	butler.edu	b016	0	0	0	0	0	0	no_url_candidate	0			0	0
 150172	Calumet College of Saint Joseph	IN	Whiting	no_row	ccsj.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -1715,7 +1715,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 176965	University of Central Missouri	MO	Warrensburg	first	ucmo.edu	b125	0	0	0	0	0	0	no_url_candidate	0			0	0
 176983	Grand River Technical School	MO	Chillicothe	no_row	grts.org		0	0	0	0	0	0	outside_edu	0			0	0
 177038	Cleveland University-Kansas City	KS	Overland Park	no_row	cleveland.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-177065	Columbia College	MO	Columbia	first	ccis.edu	b020	6	6	6	3	3	0	no_url_candidate	0	https://static.ccis.edu/syllabi/pdf/nationwide/19FALL1/19FALL1-HIST-122-OK1A.pdf		0	0
+177065	Columbia College	MO	Columbia	first	ccis.edu	b020	6	6	6	3	3	0	no_url_candidate	0	https://static.ccis.edu/syllabi/pdf/nationwide/19FALL1/19FALL1-HIST-122-OK1A.pdf	ccismo-history-samples	1	3
 177083	Conception Seminary College	MO	Conception	no_row	conception.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 177092	Concordia Seminary	MO	Saint Louis	no_row	csl.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 177117	Cottey College	MO	Nevada	first	cottey.edu	b028	0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -2120,7 +2120,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 192749	Manhattanville University	NY	Purchase	first	mville.edu	b080	0	0	0	0	0	0	no_url_candidate	0			0	0
 192785	Maria College of Albany	NY	Albany	no_row	mariacollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 192800	Marion S Whelan School of Nursing of Geneva General Hospital	NY	Geneva	no_row	mswspn.com		0	0	0	0	0	0	outside_edu	0			0	0
-192819	Marist University	NY	Poughkeepsie	first	marist.edu	b069	1	1	1	0	0	0	no_url_candidate	0	https://www.marist.edu/documents/d/guest/thomas-hafer-welcome-letter-220-s26		0	0
+192819	Marist University	NY	Poughkeepsie	first	marist.edu	b069	1	1	1	0	0	0	no_url_candidate	0	https://www.marist.edu/documents/d/guest/thomas-hafer-welcome-letter-220-s26	marist-history-samples	1	3
 192864	Marymount Manhattan College	NY	New York	first	mmm.edu	b075	0	0	0	0	0	0	no_url_candidate	0			0	0
 192961	St. Peter's Hospital College of Nursing	NY	Albany	no_row	sphp.com		0	0	0	0	0	0	outside_edu	0			0	0
 192970	Memorial Hospital School of Radiation Therapy Technology	NY	New York	no_row	mskcc.org		0	0	0	0	0	0	outside_edu	0			0	0
@@ -2480,11 +2480,11 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 203438	Casal Aveda Institute	OH	Niles	no_row	casalaveda.com		0	0	0	0	0	0	outside_edu	0			0	0
 203447	Kent State University at Ashtabula	OH	Ashtabula	no_row	kent.edu	b059	0	0	0	0	0	0	no_url_candidate	0			0	0
 203456	Kent State University at East Liverpool	OH	East Liverpool	no_row	kent.edu	b059	0	0	0	0	0	0	no_url_candidate	0			0	0
-203465	Kent State University at Stark	OH	North Canton	zero	kent.edu	b059	0	0	0	0	0	0	no_url_candidate	0			0	0
+203465	Kent State University at Stark	OH	North Canton	zero	kent.edu	b059	0	0	0	0	0	0	no_url_candidate	0		kent-stark-history-samples	1	4
 203474	Kent State University at Trumbull	OH	Warren	no_row	kent.edu	b059	0	0	0	0	0	0	no_url_candidate	0			0	0
 203483	Kent State University at Tuscarawas	OH	New Philadelphia	no_row	kent.edu	b059	0	0	0	0	0	0	no_url_candidate	0			0	0
 203492	Kent State University at Salem	OH	Salem	no_row	kent.edu	b059	0	0	0	0	0	0	no_url_candidate	0			0	0
-203517	Kent State University at Kent	OH	Kent	first	kent.edu	b059	0	0	0	0	0	80	no_url_candidate	0	https://kent.simplesyllabus.com/api2/doc-html/hfh4mirdl	kent-history-samples	2	8
+203517	Kent State University at Kent	OH	Kent	first	kent.edu	b059	0	0	0	0	0	80	no_url_candidate	0	https://kent.simplesyllabus.com/api2/doc-html/hfh4mirdl	kent-history-samples	4	14
 203526	Kent State University at Geauga	OH	Burton	no_row	kent.edu	b059	0	0	0	0	0	0	no_url_candidate	0			0	0
 203535	Kenyon College	OH	Gambier	first	kenyon.edu	b059	0	0	0	0	0	0	no_url_candidate	0		kenyon-history-samples	1	5
 203544	Kettering College	OH	Kettering	no_row	kc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -2534,7 +2534,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 204723	Ohio State College of Barber Styling	OH	Columbus	no_row	osbc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 204769	The Spa School	OH	Columbus	no_row	salonschools.ohiostate.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 204778	Ohio State School of Cosmetology-Canal Winchester	OH	CANAL WINCHESTER	no_row	salonschools.ohiostate.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-204796	Ohio State University-Main Campus	OH	Columbus	first	osu.edu	b090	7	0	0	3	1	43	no_url_candidate	0	https://history.osu.edu/sites/default/files/2026-07/HIST2003%20Condensed%20Sample%20Syllabus%2020260724.pdf	osu-history-samples	2	5
+204796	Ohio State University-Main Campus	OH	Columbus	first	osu.edu	b090	7	0	0	3	1	43	no_url_candidate	0	https://history.osu.edu/sites/default/files/2026-07/HIST2003%20Condensed%20Sample%20Syllabus%2020260724.pdf	osu-history-samples	3	12
 204802	Ohio University-Eastern Campus	OH	Saint Clairsville	first	ohio.edu	b088	1	1	1	0	0	0	no_url_candidate	0	https://www.ohio.edu/sites/default/files/2020-07/HIST3290_CCE.pdf		0	0
 204820	Ohio University-Chillicothe Campus	OH	Chillicothe	first	ohio.edu	b088	1	1	1	0	0	0	no_url_candidate	0	https://www.ohio.edu/sites/default/files/2020-07/HIST3290_CCE.pdf		0	0
 204839	Ohio University-Southern Campus	OH	Ironton	first	ohio.edu	b088	1	1	1	0	0	0	no_url_candidate	0	https://www.ohio.edu/sites/default/files/2020-07/HIST3290_CCE.pdf		0	0
@@ -2566,7 +2566,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 206011	Terra State Community College	OH	Fremont	no_row	terra.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 206039	Tiffin Academy of Hair Design	OH	Tiffin	no_row	tiffinacademy.com		0	0	0	0	0	0	outside_edu	0			0	0
 206048	Tiffin University	OH	Tiffin	zero	tiffin.edu	b118	0	0	0	0	0	0	no_url_candidate	0			0	0
-206084	University of Toledo	OH	Toledo	first	utoledo.edu	b139	0	0	0	0	0	22	no_url_candidate	0	https://utoledo.simplesyllabus.com/api2/doc-html/88x2hnls6	utoledo-history-samples	3	11
+206084	University of Toledo	OH	Toledo	first	utoledo.edu	b139	0	0	0	0	0	22	no_url_candidate	0	https://utoledo.simplesyllabus.com/api2/doc-html/88x2hnls6	utoledo-history-samples	4	17
 206154	Tri-State Bible College	OH	South Point	no_row	tsbc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 206172	Tri-County Adult Career Center	OH	Nelsonville	no_row	tricountyhightech.com		0	0	0	0	0	0	outside_edu	0			0	0
 206181	Tri-Rivers Career Center	OH	Marion	no_row	tririvers.com		0	0	0	0	0	0	outside_edu	0			0	0
@@ -2576,7 +2576,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 206437	Walsh University	OH	North Canton	no_row	walsh.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 206446	Washington State College of Ohio	OH	Marietta	no_row	wsco.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 206491	Wilberforce University	OH	Wilberforce	no_row	wilberforce.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-206507	Wilmington College	OH	Wilmington	first	wilmington.edu	b150	1	1	1	0	0	0	no_url_candidate	0	https://syllabi.wilmington.edu/node/3178		0	0
+206507	Wilmington College	OH	Wilmington	first	wilmington.edu	b150	1	1	1	0	0	0	no_url_candidate	0	https://syllabi.wilmington.edu/node/3178	wilmington-history-samples	1	5
 206516	Winebrenner Theological Seminary	OH	Findlay	no_row	winebrenner.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 206525	Wittenberg University	OH	Springfield	first	wittenberg.edu	b151	0	0	0	0	0	0	no_url_candidate	0			0	0
 206589	The College of Wooster	OH	Wooster	first	wooster.edu	b152	0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -2764,7 +2764,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 213358	La Roche University	PA	Pittsburgh	first	laroche.edu	b062	0	0	0	0	0	0	no_url_candidate	0			0	0
 213367	La Salle University	PA	Philadelphia	first	lasalle.edu	b062	2	2	2	0	0	0	no_url_candidate	0	https://catalog.lasalle.edu/undergraduate/arts-sciences/humanity-and-society/history-ba/history-ba.pdf		0	0
 213376	Lackawanna College	PA	Scranton	no_row	lackawanna.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-213385	Lafayette College	PA	Easton	first	lafayette.edu	b061	2	2	2	0	0	0	no_url_candidate	0	https://sites.lafayette.edu/sequinc/files/2020/02/Syllabus%E2%80%94HIST-206_Politics-and-Practice-of-History.pdf		0	0
+213385	Lafayette College	PA	Easton	first	lafayette.edu	b061	2	2	2	0	0	0	no_url_candidate	0	https://sites.lafayette.edu/sequinc/files/2020/02/Syllabus%E2%80%94HIST-206_Politics-and-Practice-of-History.pdf	lafayette-history-samples	1	3
 213400	Lancaster Bible College	PA	Lancaster	no_row	lbc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 213446	Lancaster Theological Seminary	PA	Lancaster	no_row	lancasterseminary.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 213455	Lancaster School of Cosmetology & Therapeutic Bodywork	PA	Lancaster	no_row	lancasterschoolofcosmetology.com		0	0	0	0	0	0	outside_edu	0			0	0
@@ -2786,7 +2786,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 213914	Vet Tech Institute	PA	Pittsburgh	no_row	vti.edu|vettechinstitute.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 213932	Roxborough Memorial Hospital School of Nursing	PA	Philadelphia	no_row	roxboroughmemorial.com		0	0	0	0	0	0	outside_edu	0			0	0
 213987	Mercyhurst University	PA	Erie	first	mercyhurst.edu	b072	0	0	0	0	0	0	no_url_candidate	0			0	0
-213996	Messiah University	PA	Mechanicsburg	first	messiah.edu	b072	10	10	4	3	0	0	no_url_candidate	0	https://www.messiah.edu/honors-program/_files/hist_142_syllabus___lagrand.pdf		0	0
+213996	Messiah University	PA	Mechanicsburg	first	messiah.edu	b072	10	10	4	3	0	0	no_url_candidate	0	https://www.messiah.edu/honors-program/_files/hist_142_syllabus___lagrand.pdf	messiah-history-samples	4	30
 214023	ASPIRA City College	PA	Philadelphia	no_row	aspiracitycollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 214041	Millersville University of Pennsylvania	PA	Millersville	first	millersville.edu	b074	0	0	0	0	0	0	no_url_candidate	0			0	0
 214069	Misericordia University	PA	Dallas	second_only	misericordia.edu	b074	0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -2877,7 +2877,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 216287	Swarthmore College	PA	Swarthmore	first	swarthmore.edu	b115	2	2	0	0	0	0	no_url_candidate	0	https://www.swarthmore.edu/sites/default/files/assets/documents/history/Armus_HIST004_2021.pdf		0	0
 216296	Thaddeus Stevens College of Technology	PA	Lancaster	no_row	stevenscollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 216311	Talmudical Yeshiva of Philadelphia	PA	Philadelphia	no_row	meterware.com		0	0	0	0	0	0	outside_edu	0			0	0
-216339	Temple University	PA	Philadelphia	first	temple.edu	b118	2	2	2	0	0	0	no_url_candidate	0	https://bulletin.temple.edu/undergraduate/courses/hist/hist.pdf		0	0
+216339	Temple University	PA	Philadelphia	first	temple.edu	b118	2	2	2	0	0	0	no_url_candidate	0	https://bulletin.temple.edu/undergraduate/courses/hist/hist.pdf	temple-history-samples	1	2
 216348	Theological Seminary of the Reformed Episcopal Church	PA	Oreland	no_row	reseminary.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 216357	Thiel College	PA	Greenville	first	thiel.edu	b118	0	0	0	0	0	0	no_url_candidate	0			0	0
 216366	Thomas Jefferson University	PA	Philadelphia	no_row	jefferson.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -2896,7 +2896,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 216746	Welder Training and Testing Institute	PA	Allentown	no_row	wtti.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 216764	West Chester University of Pennsylvania	PA	West Chester	first	wcupa.edu	b146	1	1	1	0	0	0	no_url_candidate	0	https://www.wcupa.edu/deputy-provost/capc/genEd/documents/HUM%20Sample%20Syllabus.pdf		0	0
 216773	Western Pennsylvania Hospital School of Nursing	PA	Pittsburgh	no_row	ahn.org		0	0	0	0	0	0	outside_edu	0			0	0
-216807	Westminster College	PA	New Wilmington	first	westminster.edu	b148	7	7	7	0	0	0	no_url_candidate	0	https://www4.westminster.edu/resources/dean/view_course_syllabus.cfm?id=1884		0	0
+216807	Westminster College	PA	New Wilmington	first	westminster.edu	b148	7	7	7	0	0	0	no_url_candidate	0	https://www4.westminster.edu/resources/dean/view_course_syllabus.cfm?id=1884	westminsterpa-history-samples	2	6
 216816	Westminster Theological Seminary	PA	Glenside	no_row	wts.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 216825	Westmoreland County Community College	PA	Youngwood	no_row	westmoreland.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 216852	Widener University	PA	Chester	first	widener.edu	b149	0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -3151,9 +3151,9 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 225399	Houston Christian University	TX	Houston	first	hc.edu	b051	0	0	0	0	0	0	no_url_candidate	0			0	0
 225414	University of Houston-Clear Lake	TX	Houston	first	uhcl.edu	b127	0	0	0	0	0	15	no_url_candidate	0	https://uhcl.simplesyllabus.com/api2/doc-html/2c6llxqyb	uhcl-history-samples	3	6
 225423	Houston City College	TX	Houston	no_row	hccs.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-225432	University of Houston-Downtown	TX	Houston	first	uhd.edu	b127	0	0	0	0	0	51	no_url_candidate	0	https://uhd.simplesyllabus.com/api2/doc-html/k7y4qthd1	uhd-history-samples	2	3
+225432	University of Houston-Downtown	TX	Houston	first	uhd.edu	b127	0	0	0	0	0	51	no_url_candidate	0	https://uhd.simplesyllabus.com/api2/doc-html/k7y4qthd1	uhd-history-samples	4	15
 225502	Texas A&M University-Victoria	TX	Victoria	first	uhv.edu|tamuv.edu	b127|b117	0	0	0	0	0	0	no_url_candidate	0			0	0
-225511	University of Houston	TX	Houston	first	uh.edu	b126	1	0	0	0	0	49	no_url_candidate	0	https://uh.simplesyllabus.com/api2/doc-html/9u3m7hkhx	uh-history-samples	2	7
+225511	University of Houston	TX	Houston	first	uh.edu	b126	1	0	0	0	0	49	no_url_candidate	0	https://uh.simplesyllabus.com/api2/doc-html/9u3m7hkhx	uh-history-samples	9	27
 225520	Howard College	TX	Big Spring	no_row	howardcollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 225548	Howard Payne University	TX	Brownwood	first	hputx.edu	b054	0	0	0	0	0	0	no_url_candidate	0			0	0
 225575	Huston-Tillotson University	TX	Austin	first	htu.edu	b054	3	3	0	0	0	0	no_url_candidate	0	https://my.htu.edu/ICS/Academics/HFA/HIST1302__UG10/FA_2010_UNDG-HIST1302__UG10_-1/Syllabus.jnz?portlet=Course_Syllabus		0	0
@@ -3234,10 +3234,10 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 228653	The University of Texas Medical Branch at Galveston	TX	Galveston	no_row	utmb.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 228699	Texarkana College	TX	Texarkana	no_row	texarkanacollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 228705	Texas A&M University-Kingsville	TX	Kingsville	first	tamuk.edu	b117	0	0	0	0	0	0	no_url_candidate	0			0	0
-228723	Texas A&M University-College Station	TX	College Station	first	tamu.edu	b116	0	0	0	0	0	65	no_url_candidate	0	https://tamu.simplesyllabus.com/api2/doc-html/floyusv9v	tamu-history-samples	2	6
+228723	Texas A&M University-College Station	TX	College Station	first	tamu.edu	b116	0	0	0	0	0	65	no_url_candidate	0	https://tamu.simplesyllabus.com/api2/doc-html/floyusv9v	tamu-history-samples	12	49
 228732	Texas A & M University-System Office	TX	College Station	no_row	tamus.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 228769	The University of Texas at Arlington	TX	Arlington	first	uta.edu	b138	0	0	0	0	0	0	no_url_candidate	0			0	0
-228778	The University of Texas at Austin	TX	Austin	first	utexas.edu	b138	0	0	0	0	0	9	no_url_candidate	0	https://utexas.simplesyllabus.com/api2/doc-html/e1wr3u3i9	utexas-history-samples	1	1
+228778	The University of Texas at Austin	TX	Austin	first	utexas.edu	b138	0	0	0	0	0	9	no_url_candidate	0	https://utexas.simplesyllabus.com/api2/doc-html/e1wr3u3i9	utexas-history-samples	3	14
 228787	The University of Texas at Dallas	TX	Richardson	first	utdallas.edu	b138	5	5	4	0	0	0	no_url_candidate	0	https://dox.utdallas.edu/syl106642	utdallas-history-samples	1	3
 228796	The University of Texas at El Paso	TX	El Paso	first	utep.edu	b138	6	0	0	3	3	0	no_url_candidate	0	https://digitalmeasures.utep.edu/ai/bjcartwright/schteach/HIST%201301%20-%20Cartwright%20-%20Syllabus%20-%20Fall%202024-1.pdf	utep-history-samples	1	1
 228802	The University of Texas at Tyler	TX	Tyler	first	uttyler.edu	b139	9	0	0	3	1	0	no_url_candidate	0	https://www.uttyler.edu/archive/syllabi/college-of-arts-and-sciences/history/fall-2025/fall25-hist1301-d001-d040-d070-matel.pdf	uttyler-history-samples	1	1
@@ -3245,12 +3245,12 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 228875	Texas Christian University	TX	Fort Worth	first	tcu.edu	b118	0	0	0	0	0	0	no_url_candidate	0			0	0
 228884	Texas College	TX	Tyler	no_row	texascollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 228909	University of North Texas Health Science Center	TX	Fort Worth	no_row	unthsc.edu|unthealth.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-228981	Texas Lutheran University	TX	Seguin	first	tlu.edu	b119	3	3	3	0	0	0	no_url_candidate	0	https://my.tlu.edu/ICS/icsfs/HIST131-01-02GracePostHarveySyllabF17.pdf?target=d80b814e-f2c4-4e88-92df-64dedb8a80b7		0	0
+228981	Texas Lutheran University	TX	Seguin	first	tlu.edu	b119	3	3	3	0	0	0	no_url_candidate	0	https://my.tlu.edu/ICS/icsfs/HIST131-01-02GracePostHarveySyllabF17.pdf?target=d80b814e-f2c4-4e88-92df-64dedb8a80b7	tlu-history-samples	1	2
 229018	The University of Texas Permian Basin	TX	Odessa	first	utpb.edu	b139	0	0	0	0	0	0	no_url_candidate	0			0	0
 229027	The University of Texas at San Antonio	TX	San Antonio	first	utsa.edu	b139	0	0	0	0	0	0	no_url_candidate	0			0	0
-229063	Texas Southern University	TX	Houston	first	tsu.edu	b120	0	0	0	0	0	42	no_url_candidate	0	https://tsu.simplesyllabus.com/api2/doc-html/omployg3h	tsu-history-samples	1	1
+229063	Texas Southern University	TX	Houston	first	tsu.edu	b120	0	0	0	0	0	42	no_url_candidate	0	https://tsu.simplesyllabus.com/api2/doc-html/omployg3h	tsu-history-samples	2	2
 229090	The University of Texas System Office	TX	Austin	no_row	utsystem.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-229115	Texas Tech University	TX	Lubbock	first	ttu.edu	b121	9	9	9	0	0	0	no_url_candidate	0	https://appserv.itts.ttu.edu/PACI/Pages/Courses/CourseSyllabus.aspx?636E756D=32333030&63707265666978=48495354&6964=523030353131393634&73656374=313632&7465726D=537072696E6720545455&79656172=32303136		0	0
+229115	Texas Tech University	TX	Lubbock	first	ttu.edu	b121	9	9	9	0	0	0	no_url_candidate	0	https://appserv.itts.ttu.edu/PACI/Pages/Courses/CourseSyllabus.aspx?636E756D=32333030&63707265666978=48495354&6964=523030353131393634&73656374=313632&7465726D=537072696E6720545455&79656172=32303136	ttu-history-samples	1	4
 229160	Texas Wesleyan University	TX	Fort Worth	first	txwes.edu	b122	1	1	0	1	0	0	no_url_candidate	0			0	0
 229179	Texas Woman's University	TX	Denton	first	twu.edu	b121	0	0	0	0	0	0	no_url_candidate	0			0	0
 229267	Trinity University	TX	San Antonio	first	new.trinity.edu	b082	0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -3264,7 +3264,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 229522	Victoria Beauty & Barber College	TX	Victoria	no_row	victoriabeautyandbarbercollege.com		0	0	0	0	0	0	outside_edu	0			0	0
 229540	Victoria College	TX	Victoria	no_row	victoriacollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 229656	Vogue College of Cosmetology-McAllen	TX	McAllen	no_row	vogue.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-229780	Wayland Baptist University	TX	Plainview	first	wbu.edu	b146	6	6	3	3	2	0	no_url_candidate	0	https://www.wbu.edu/campuses/hawaii/syllabi/documents/fallsessions2025/Prof.Corley%20HIST1302%20FALL225.pdf		0	0
+229780	Wayland Baptist University	TX	Plainview	first	wbu.edu	b146	6	6	3	3	2	0	no_url_candidate	0	https://www.wbu.edu/campuses/hawaii/syllabi/documents/fallsessions2025/Prof.Corley%20HIST1302%20FALL225.pdf	wayland-history-samples	3	3
 229799	Weatherford College	TX	Weatherford	no_row	wc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 229814	West Texas A & M University	TX	Canyon	first	wtamu.edu	b154	1	1	0	1	0	0	no_url_candidate	0	https://www.wtamu.edu/webres/File/Academics/Global%20Engagement/Syllabi/WTAMU-%20HIST%201302%20America%20History%20Since%201877-2019.pdf		0	0
 229832	Western Texas College	TX	Snyder	no_row	wtc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -3290,7 +3290,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 230737	Utah Valley University	UT	Orem	first	uvu.edu	b140	4	4	0	3	0	0	no_url_candidate	0	https://www.uvu.edu/syllabi-repository/docs/hist-1500-002-202520.pdf		0	0
 230746	Salt Lake Community College	UT	Salt Lake City	no_row	slcc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 230764	University of Utah	UT	Salt Lake City	first	utah.edu	b138	0	0	0	0	0	0	no_url_candidate	0		utah-history-samples	2	4
-230782	Weber State University	UT	Ogden	first	weber.edu	b147	1	1	1	0	0	0	no_url_candidate	0	https://apps.weber.edu/wsuimages/ie/social%20results%20images/History/Biennial%20Reports/History%20Biennial%20Assessment%20Report%20Fall%202025%20%281%29.pdf		0	0
+230782	Weber State University	UT	Ogden	first	weber.edu	b147	1	1	1	0	0	0	no_url_candidate	0	https://apps.weber.edu/wsuimages/ie/social%20results%20images/History/Biennial%20Reports/History%20Biennial%20Assessment%20Report%20Fall%202025%20%281%29.pdf	weber-history-samples	1	3
 230807	Westminster University	UT	Salt Lake City	first	westminstercollege.edu|westminsteru.edu	b148	0	0	0	0	0	0	no_url_candidate	0			0	0
 230816	Bennington College	VT	Bennington	first	bennington.edu	b010	0	0	0	0	0	0	no_url_candidate	0			0	0
 230852	Champlain College	VT	Burlington	no_row	champlain.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -3633,7 +3633,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 243638	College of Micronesia-FSM	FM	Pohnpei	no_row	comfsm.fm		0	0	0	0	0	0	outside_edu	0			0	0
 243647	Palau Community College	PW	Koror	no_row	palau.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 243665	University of the Virgin Islands	VI	Charlotte Amalie	no_row	uvi.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-243744	Stanford University	CA	Stanford	first	stanford.edu	b111	2	2	1	0	0	0	no_url_candidate	0	https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=W22-EDUC-165-01		0	0
+243744	Stanford University	CA	Stanford	first	stanford.edu	b111	2	2	1	0	0	0	no_url_candidate	0	https://syllabus.stanford.edu/syllabus/downloadSyllabus?courseId=W22-EDUC-165-01	stanford-history-samples	1	6
 243780	Purdue University-Main Campus	IN	West Lafayette	first	purdue.edu	b096	10	0	0	3	3	0	url_candidates	128	https://cla.purdue.edu/academic/history/documents/syllabus-fall-documents/fall-2023/fall-2023-hist-151-syllabus-jones.pdf	purdue-history-samples	3	6
 243799	Blue Hills Regional Technical School	MA	Canton	no_row	bluehills.org		0	0	0	0	0	0	outside_edu	0			0	0
 243823	Parker University	TX	Dallas	no_row	parker.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -4524,7 +4524,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 447591	The College of Health Care Professions-Southwest Houston	TX	Houston	no_row	chcp.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 447607	UEI College-Chula Vista	CA	Chula Vista	no_row	uei.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 447616	UEI College-West Covina	CA	West Covina	no_row	uei.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-447689	Georgia Gwinnett College	GA	Lawrenceville	first	ggc.edu	b047	0	0	0	0	0	126	no_url_candidate	0	https://ggc.simplesyllabus.com/api2/doc-html/o7aog4ikc	ggc-history-samples	3	6
+447689	Georgia Gwinnett College	GA	Lawrenceville	first	ggc.edu	b047	0	0	0	0	0	126	no_url_candidate	0	https://ggc.simplesyllabus.com/api2/doc-html/o7aog4ikc	ggc-history-samples	4	7
 447698	Phoenix Institute of Herbal Medicine & Acupuncture	AZ	Phoenix	no_row	pihma.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 447704	Tucson College of Beauty	AZ	Tucson	no_row	tucsoncollegeofbeauty.com		0	0	0	0	0	0	outside_edu	0			0	0
 447713	California Career College	CA	Canoga Park	no_row	californiacareercollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -5427,7 +5427,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 486798	Tulsa Welding School-Houston	TX	Houston	no_row	tws.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 486813	Pima Medical Institute-El Paso	TX	El Paso	no_row	pmi.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 486822	Pima Medical Institute-Phoenix	AZ	Phoenix	no_row	pmi.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-486840	Kennesaw State University	GA	Kennesaw	first	kennesaw.edu	b059	11	0	0	3	0	186	no_url_candidate	0	https://kennesaw.simplesyllabus.com/api2/doc-html/am6x7jhrk	kennesaw-history-samples	2	3
+486840	Kennesaw State University	GA	Kennesaw	first	kennesaw.edu	b059	11	0	0	3	0	186	no_url_candidate	0	https://kennesaw.simplesyllabus.com/api2/doc-html/am6x7jhrk	kennesaw-history-samples	9	55
 486859	Entourage Institute of Beauty and Esthetics	NE	Lincoln	no_row	entouragebeautyne.com		0	0	0	0	0	0	outside_edu	0			0	0
 486877	Eastern Suffolk BOCES	NY	Riverhead	no_row	adulteducation.esboces.org		0	0	0	0	0	0	outside_edu	0			0	0
 486886	Eastern Suffolk BOCES	NY	Oakdale	no_row	adulteducation.esboces.org		0	0	0	0	0	0	outside_edu	0			0	0

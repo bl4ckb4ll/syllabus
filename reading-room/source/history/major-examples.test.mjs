@@ -39,7 +39,7 @@ test('regional coverage counts institutions once and excludes empty slots from s
   const ids = new Set(books.map(b=>b.course));
   assert.equal(ids.size,157);
   const active = table('history-coverage').filter(r=>r.path);
-  assert.equal(active.length,167);
+  assert.equal(active.length,188);
   const states = new Set(active.map(r=>r.state));
   assert.equal(states.size,53);
   for (const region of ['GU','PR','DC']) assert.ok(states.has(region));
