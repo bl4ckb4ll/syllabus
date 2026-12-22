@@ -13,7 +13,8 @@ const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 // Review the code in the diff. Require a second, explicit review of changed data
 // and font bytes, even when an upstream process generates them under old names.
 const names = ['degree-paths','degree-path-courses','degree-path-readings','degree-path-gaps',
-  'degree-path-copies','degree-path-links','degree-path-archive','history-coverage','phone-links','phone-works'];
+  'degree-path-copies','degree-path-links','degree-path-archive','history-coverage','history-index','history-majors','history-matches',
+  'phone-links','phone-works'];
 const fonts = ['instrument', 'dmsans'];
 function bytes(name) {
   const path = join(root, name);
@@ -60,7 +61,7 @@ export function build() {
     schools:new Set(column('degree-paths','school')).size,
     courses:new Set(column('degree-path-readings','course')).size,
     records:column('degree-path-readings','id').length.toLocaleString('en-US'),
-    guide:'https://github.com/bl4ckb4ll/syllabus/blob/19b1045c8e0aa8df5f1428590a86d317c10a16c0/planning/2026-12-18-history/followup/README.md'
+    guide:'https://github.com/bl4ckb4ll/syllabus/blob/394207e5c374f66c2e1d1b45956d79511fbf6cc6/planning/2026-12-21-history/README.md'
   };
   return local('index.html').replace(/\{\{(\w+)\}\}/g,(_,key)=>{
     assert.ok(Object.hasOwn(fields,key),key);

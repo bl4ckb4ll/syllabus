@@ -8,6 +8,7 @@ import {root, data, rows, additions, table} from './intake.mjs';
 import {addUSF} from './usf.mjs';
 import {addNational} from './national.mjs';
 import {projectCoverage} from './coverage.mjs';
+import {curriculum} from './curriculum.mjs';
 import {addMIT} from './mit.mjs';
 import {addYale} from './yale.mjs';
 import {readingISBNs} from './discover-archive.mjs';
@@ -37,10 +38,11 @@ export function rebuild() {
       b.portion = '';
     }
   }
+  const directory = projectCoverage(paths,courses,books);
   return tables.map((key, index) => ({
     file: new URL(data + key + '.tsv', root),
     content: table(Object.keys(sources[index][0]), result[index])
-  })).concat(projectCoverage(paths,courses,books));
+  })).concat(directory, curriculum(directory.values,paths,courses,books));
 }
 
 export function checkProjection() {

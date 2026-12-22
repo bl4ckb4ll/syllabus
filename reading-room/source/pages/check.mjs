@@ -18,7 +18,8 @@ const read = name => readFileSync(new URL('../../web/data/'+name+'.tsv',import.m
 const data = html.match(/id="catalog">([^<]+)<\/script>/)[1];
 const tables = JSON.parse(data);
 const publicTables = ['degree-paths','degree-path-courses','degree-path-readings','degree-path-gaps',
-  'degree-path-copies','degree-path-links','degree-path-archive','history-coverage','phone-links','phone-works'];
+  'degree-path-copies','degree-path-links','degree-path-archive','history-coverage','history-index','history-majors','history-matches',
+  'phone-links','phone-works'];
 assert.deepEqual(Object.keys(tables).sort(), publicTables.sort());
 for (const name of publicTables) assert.ok(tables[name]===read(name),name);
 const licenses = JSON.parse(html.match(/id="font-licenses">([^<]+)<\/script>/)[1]);
@@ -64,10 +65,10 @@ for (const r of readings) {
   assert.equal(new URL(r.source).protocol,'https:');
   urls.add(r.source);
 }
-assert.equal(readings.length,2945);
-assert.equal(new Set(paths.map(p=>p.school)).size,167);
-assert.equal(phone,108);
-assert.equal(new Set([...copies,...scans.keys()]).size,752);
+assert.equal(readings.length,3229);
+assert.equal(new Set(paths.map(p=>p.school)).size,188);
+assert.equal(phone,114);
+assert.equal(new Set([...copies,...scans.keys()]).size,884);
 const files = new Set();
 for (const path of paths) {
   const records = readings.filter(r=>r.path===path.id);
