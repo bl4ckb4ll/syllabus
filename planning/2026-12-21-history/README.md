@@ -1,5 +1,7 @@
 # What do History majors have to take and read?
 
+**Update.** The [review of the remaining 894 sections](batch/README.md) supersedes the initial figures below. It adds 2,651 readings at 33 reporting units, including ten additional campuses.
+
 Open **School coverage** in the [Reading Room](../../reading-room/README.md). Select **Positive · states + DC** for the national comparison. **Rule and assignments** finds reporting units with both kinds of evidence. **Major-linked assignments** additionally requires a reviewed connection between a particular course and a major. A section can be older than the catalog.
 
 ## National counts on December 21, 2026

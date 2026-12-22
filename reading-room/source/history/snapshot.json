@@ -1,50 +1,50 @@
 {
   "national": {
     "units": 1199,
-    "schools": 182,
-    "explicit": 168,
+    "schools": 186,
+    "explicit": 172,
     "both": 112,
     "matched": 40,
     "counts": [
-      1139,
-      4016,
-      2957,
-      482
+      1438,
+      5590,
+      4226,
+      1172
     ]
   },
   "directory": {
-    "units": 1253,
-    "schools": 188,
-    "explicit": 173,
-    "both": 114,
-    "matched": 42,
+    "units": 1259,
+    "schools": 198,
+    "explicit": 183,
+    "both": 115,
+    "matched": 43,
     "counts": [
-      1159,
-      4095,
-      2996,
-      493
+      1503,
+      5880,
+      4345,
+      1206
     ]
   },
   "frame": {
     "units": 1252,
-    "schools": 187,
-    "explicit": 172,
-    "both": 113,
-    "matched": 41,
+    "schools": 191,
+    "explicit": 177,
+    "both": 114,
+    "matched": 42,
     "counts": [
-      1148,
-      4073,
-      2980,
-      484
+      1461,
+      5708,
+      4272,
+      1197
     ]
   },
   "leads": 118,
-  "unreached": 947,
-  "slots": 1185,
-  "placements": 272,
-  "paths": 198,
-  "archive": 1057,
-  "phone": 130,
+  "unreached": 943,
+  "slots": 1529,
+  "placements": 484,
+  "paths": 208,
+  "archive": 1598,
+  "phone": 165,
   "priority": {
     "units": 138,
     "schools": 20,
@@ -59,7 +59,7 @@
     ]
   },
   "stark": [
-    4,
-    0
+    65,
+    23
   ]
 }

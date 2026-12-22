@@ -96,6 +96,13 @@ try {
     await fits('#section-left');
     assert.match(await find('#books-left').innerText(), /Preface and chapters 1–7/);
     assert.match(await find('#books-right').innerText(), /Selected sections of chapters 1–6/);
+    await follow('compare/tamucc-mbgnd2oro~tamucc-wiqg74cn2');
+    for (const [side,key,pages] of [['left','tamucc-mbgnd2oro-r2273','407–417'],['right','tamucc-wiqg74cn2-r2299','75–85']]) {
+      const book=find('#books-'+side+' [data-reading-id="'+key+'"]');
+      await book.locator('summary').click();
+      assert.ok((await book.innerText()).includes(pages));
+      assert.ok((await book.locator('a[href*="/syllabus/blob/"]').first().getAttribute('href')).endsWith('/batch/readings.tsv#L'+key.split('-r').pop()));
+    }
     await follow('compare/bu-200-s19~bu-200-f19');
     await find('[data-reading-id="bu-200-s19-r53"] summary').click();
     await fits('a[href="https://archive.org/details/returnofmartingu00davi_0"]');

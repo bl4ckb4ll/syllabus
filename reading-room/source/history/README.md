@@ -4,6 +4,8 @@ The [first national search](../../../planning/2026-12-18-history/README.md) adde
 
 The [December 21 investigation](../../../planning/2026-12-21-history/README.md) added 21 schools, 284 reading records and separate evidence for major requirements. [curriculum.mjs](curriculum.mjs) joins the outlines and reviewed course roles to the directory by UNITID. An assignment at a school can remain outside the major.
 
+The [full portal review](../../../planning/2026-12-21-history/batch/README.md) records an outcome for every one of the remaining 894 sections. Compare changes to [snapshot.json](snapshot.json) against the ledger before admitting new totals. Its counts arrays hold sections with readings, all readings, explicit assignments and explicit assignments in courses with a major role.
+
 ## Find a syllabus
 
 Run the commands from the repository root with Node 22 or newer. The three Simple Syllabus searches use public documents only. The list command retrieves the index. Specifying a section retrieves its materials and calendar entries. Keep the response cache outside the repository.
@@ -27,7 +29,7 @@ Other intake sources include university PDFs, bookshop adoptions, professor site
 node reading-room/source/history/build.mjs
 node reading-room/source/history/build.mjs --write
 node reading-room/source/check-shelf.mjs
-node --test planning/2026-12-18-history/*/*.test.mjs planning/2026-12-21-history/*/*.test.mjs reading-room/source/history/*.test.mjs reading-room/source/check-open-study.mjs
+node --test planning/2026-12-18-history/*/*.test.mjs planning/2026-12-21-history/*/*.test.mjs planning/2026-12-21-history/batch/editions/*.test.mjs reading-room/source/history/*.test.mjs reading-room/source/check-open-study.mjs
 node reading-room/source/history/standalone.mjs /tmp/Blackball-history.html
 ```
 

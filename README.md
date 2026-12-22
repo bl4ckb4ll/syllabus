@@ -19,7 +19,7 @@ The repository is a bookshelf. Canonical books, papers, and other assigned readi
 
 `where would I read this and who would I read it with/` is a provenance and navigation view. Institutions, departments, courses, instructors, and terms point back to those canonical entries with symbolic links instead of duplicated files.
 
-[History majors and their books](planning/2026-12-21-history/README.md) documents degree rules at 286 of 1,199 US reporting units with positive completions and explicit assignments or schedules at 168. The wider reading collection covers 188 schools. Compare sections, browse 11 example paths and check the [national index](reading-room/web/data/history-index.tsv).
+[History majors and their books](planning/2026-12-21-history/batch/README.md) documents degree rules at 286 of 1,199 US reporting units with positive completions and explicit assignments or schedules at 172. The wider reading collection covers 198 schools. Compare sections, browse 11 example paths and check the [national index](reading-room/web/data/history-index.tsv).
 
 [Philosophy assignments and major requirements](reading-room/source/philosophy/README.md) connects the reviewed syllabi to reading access and separates course assignments from catalog evidence.
 
