@@ -16,6 +16,7 @@ demo, send the HTML file. A local file address works only on its own machine.
 | View | Fragment to append to the Pages URL |
 | --- | --- |
 | Boston University, HI 200 | `#degree-path/compare/bu-200-s19~bu-200-f19` |
+| Corpus Christi, HIST 1302 | `#degree-path/compare/tamucc-mbgnd2oro~tamucc-wiqg74cn2` |
 | Chattanooga, methods and capstone | `#degree-path/compare/utc-2100~utc-4020` |
 | Arkansas at Monticello, reading index | `#degree-path/uam-history-2023/readings` |
 | Coverage and unresolved schools | `#degree-path/coverage` |
@@ -24,9 +25,9 @@ A reading record is one entry in a course list. Counts include repeat uses,
 optional readings, bookstore listings and proposed readings in a cancelled
 class. A school with one section does not have a reconstructed degree by
 virtue of that section. The 11 sample paths have their own caveats.
-The [national comparison](../../../planning/2026-12-21-history/README.md) separates catalog rules, explicit assignments and placements in a major.
-Reading coverage counts 187 schools in the 2024–25 IPEDS History frame and one with
-earlier evidence outside it. Ten schools have two collections. Their links
+The [national comparison](../../../planning/2026-12-21-history/batch/README.md) separates catalog rules, explicit assignments and placements in a major.
+Reading coverage counts 191 schools in the 2024–25 IPEDS History frame and seven
+with course evidence outside it. Ten schools have two collections. Their links
 show each collection's own count.
 
 ## What goes online
@@ -67,7 +68,7 @@ each command from the repository root. Use a fresh output directory for each bui
 1. `node reading-room/source/history/check.mjs` checks the projections and original evidence, ISBNs, affiliate account and nested destinations, and phone matches.
 2. `node --test reading-room/source/pages/build.test.mjs` tests unexpected private files, dirty output, changed inputs and symbolic links.
 3. `node reading-room/source/pages/build.mjs preview` produces the HTML and prints its SHA-256.
-4. `node reading-room/source/pages/check.mjs preview` checks the actual document, compares a second build byte for byte and renders the course and reading views for all 198 paths.
+4. `node reading-room/source/pages/check.mjs preview` checks the actual document, compares a second build byte for byte and renders the course and reading views for all 208 paths.
 5. For browser acceptance use `node reading-room/source/pages/browser-check.mjs preview/index.html` with Playwright available to Node and its Chromium installed, or set `CHROMIUM_PATH` to a verified Chromium executable. This local check starts a temporary loopback server with only `/syllabus/` available. It also opens the file directly. It blocks unsolicited requests, checks layouts at 320, 360 and 1280 CSS pixels, exercises the selectors and clipboard in a fresh browser context and inspects link targets without sending messages.
 
 ## Publishing a reviewed update

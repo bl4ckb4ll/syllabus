@@ -4,7 +4,7 @@ const degreePathUI = (() => {
   const nationalRevision = '9db495dd4a1c1be84424f5d6ac94bbdfdcff53b9';
   const followupRevision = 'ca730aab1a2b69f45885de9cd69fae51d0b5cd99';
   const expansionRevision = '8012788da2a790609dd46984de0e55f9520cf00b';
-  const nationalGuide = 'https://github.com/bl4ckb4ll/syllabus/blob/394207e5c374f66c2e1d1b45956d79511fbf6cc6/planning/2026-12-21-history/README.md';
+  const nationalGuide = 'https://github.com/bl4ckb4ll/syllabus/blob/d5dcca61b7000ed20f2717aa8ffe086c362fc473/planning/2026-12-21-history/batch/README.md';
   let tables;
   let lastRoute = 'degree-path';
 
@@ -19,6 +19,19 @@ const degreePathUI = (() => {
     const schools = new Map(result['degree-paths'].map(p=>[p.id,p.school]));
     result.bySchool = new Map(result['history-index'].filter(r=>r.path).map(r=>[schools.get(r.path),r]));
     result.placements = new Map(result['history-matches'].map(m=>[m.course,m]));
+    // Index once. Avoid walking the full catalog for every path or book on a phone.
+    function group(name, key) {
+      const byId = new Map();
+      for (const row of result[name]) {
+        if (!byId.has(row[key])) byId.set(row[key],[]);
+        byId.get(row[key]).push(row);
+      }
+      return id => byId.get(id) || [];
+    }
+    result.byPath = group('degree-path-readings','path');
+    result.coursesFor = group('degree-path-courses','path');
+    result.readingsFor = group('degree-path-readings','course');
+    result.copiesFor = group('degree-path-copies','reading');
     bookAccess.register(result);
     return result;
   }
@@ -34,7 +47,7 @@ const degreePathUI = (() => {
   }
 
   function totals(path) {
-    const readings = tables['degree-path-readings'].filter(r => r.path === path.id);
+    const readings = tables.byPath(path.id);
     const label = path.kind === 'collection' ? (+path.expected_courses === 1 ? 'section' : 'sections') : 'slots';
     const credit = path.id === 'usf-history-2026-fuse' ? ' · 30 major + 6 admission credits' :
       creditLabel(path, path.expected_credits);
@@ -84,9 +97,9 @@ const degreePathUI = (() => {
     const schools = content.querySelector('#history-schools');
     const count = content.querySelector('#result-count');
     const groups = paths.map(path => {
-      const courses = tables['degree-path-courses'].filter(c => c.path === path.id);
+      const courses = tables.coursesFor(path.id);
       const byCourse = new Map(courses.map(c => [c.course, c]));
-      const index = tables['degree-path-readings'].filter(r => r.path === path.id).map(r => {
+      const index = tables.byPath(path.id).map(r => {
         const c = byCourse.get(r.course);
         const words = keyText([path.school, r.author, r.title, r.isbn, c.code, c.title, c.instructor].join(' '));
         return {r, words};
@@ -137,8 +150,8 @@ const degreePathUI = (() => {
 
   function renderEvent(reading, course, showCourse, heading) {
     const book = reading.work_id && getBook(reading.work_id);
-    const copies = tables['degree-path-copies'].filter(row => row.reading === reading.id);
-    const revision = reading.provenance.startsWith('planning/2026-12-21-history/batch/') ? 'dc5111812dc13a9001650283cdbcf94286b1eead' :
+    const copies = tables.copiesFor(reading.id);
+    const revision = reading.provenance.startsWith('planning/2026-12-21-history/batch/') ? 'd5dcca61b7000ed20f2717aa8ffe086c362fc473' :
       reading.provenance.startsWith('planning/2026-12-21-history/') ? expansionRevision :
       reading.provenance.startsWith('planning/2026-12-18-history/followup/') ? followupRevision :
       reading.provenance.startsWith('planning/2026-12-18-history/') ? nationalRevision :
@@ -197,10 +210,10 @@ const degreePathUI = (() => {
   }
 
   function renderPath(path, view) {
-    const courses = tables['degree-path-courses'].filter(row => row.path === path.id)
+    const courses = tables.coursesFor(path.id).slice()
       .sort((a, b) => Number(a.order) - Number(b.order));
     const courseById = new Map(courses.map(course => [course.course, course]));
-    const readings = tables['degree-path-readings'].filter(row => row.path === path.id);
+    const readings = tables.byPath(path.id);
     const gaps = tables['degree-path-gaps'].filter(row => row.path === path.id);
     const base = routeFor('degree-path', path.id);
     const index = view === 'readings';
@@ -214,7 +227,7 @@ const degreePathUI = (() => {
     ${renderGaps(gaps.filter(gap => !gap.course))}
     <nav class="degree-views" aria-label="View this History major">${current(base, 'Courses', !index)}${current(base+'/readings', 'Reading index', index)}</nav>
     ${index ? `<section aria-label="Reading index">${renderIndex(readings, courseById)}</section>` : `<ol class="degree-courses">${courses.map(course => renderCourse(path, course,
-    readings.filter(reading => reading.course === course.course), gaps.filter(gap => gap.course === course.course), courseById)).join('')}</ol>`}`;
+    tables.readingsFor(course.course), gaps.filter(gap => gap.course === course.course), courseById)).join('')}</ol>`}`;
   }
 
   function compareSections(pair) {
@@ -242,6 +255,7 @@ const degreePathUI = (() => {
       <div class="history-pairs">
         ${button('utc-2100','utc-4020','Methods and capstone')}
         ${button('bu-200-s19','bu-200-f19','Two instructors at Boston University')}
+        ${button('tamucc-mbgnd2oro','tamucc-wiqg74cn2','Corpus Christi · Same essay, different pages')}
         ${button('uprm-3241-d-2017','uprm-3242-d-2017','Puerto Rico I and II')}
         ${button('uam-3513','unm-491-fa16','Historiography at two schools')}
       </div>
@@ -253,10 +267,10 @@ const degreePathUI = (() => {
     document.title='Compare History courses · Blackball';
     function draw(i) {
       const c=picked[i], path=paths.get(c.path);
-      const list=tables['degree-path-readings'].filter(r=>r.course===c.course);
+      const list=tables.readingsFor(c.course);
       const status=new Map();
       for(const r of list)status.set(r.status,(status.get(r.status)||0)+1);
-      const other = tables['degree-path-readings'].filter(r=>r.course===picked[1-i].course);
+      const other = tables.readingsFor(picked[1-i].course);
       const shared = new Set(other.map(r=>keyText(r.title)));
       // The two HI 200 lists give Browning's book with and without its subtitle.
       const ordinaryMen = new Set(['bu-200-s19-r56', 'bu-200-f19-r65']);

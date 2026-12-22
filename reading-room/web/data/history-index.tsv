@@ -154,17 +154,17 @@ unitid	institution	state	report	frame	major	catalog_year	path	sections	readings	
 132602	Bethune-Cookman University	FL	first	positive_us	missing			0	0	0	0
 132903	University of Central Florida	FL	first	positive_us	direct		ucf-history-samples	43	63	59	0
 133492	Eckerd College	FL	first	positive_us	missing			0	0	0	0
-133650	Florida Agricultural and Mechanical University	FL	first	positive_us	direct		famu-history-samples	31	39	0	0
-133669	Florida Atlantic University	FL	first	positive_us	direct		fau-history-samples	19	35	35	31
+133650	Florida Agricultural and Mechanical University	FL	first	positive_us	direct		famu-history-samples	33	57	0	0
+133669	Florida Atlantic University	FL	first	positive_us	direct		fau-history-samples	20	87	87	83
 133711	Flagler College	FL	first	positive_us	missing			0	0	0	0
 133809	Florida College	FL	first	positive_us	missing			0	0	0	0
-133951	Florida International University	FL	first	positive_us	missing		fiu-history-samples	60	75	64	0
+133951	Florida International University	FL	first	positive_us	missing		fiu-history-samples	62	105	80	0
 134079	Florida Southern College	FL	first	positive_us	missing			0	0	0	0
 134097	Florida State University	FL	first	positive_us	retained	2026–27	fsu-history-2026-example	51	185	162	20
 134130	University of Florida	FL	first	positive_us	direct		ufl-history-samples	3	6	6	0
 134945	Jacksonville University	FL	first	positive_us	missing			0	0	0	0
 135726	University of Miami	FL	first	positive_us	missing			0	0	0	0
-136172	University of North Florida	FL	first	positive_us	direct	2026–27	unf-history-samples	11	25	7	0
+136172	University of North Florida	FL	first	positive_us	direct	2026–27	unf-history-samples	14	28	10	0
 136215	Nova Southeastern University	FL	first	positive_us	missing			0	0	0	0
 136330	Palm Beach Atlantic University	FL	first	positive_us	missing			0	0	0	0
 136455	PENSACOLA CHRISTIAN COLLEGE	FL	first	positive_us	missing			0	0	0	0
@@ -805,8 +805,14 @@ unitid	institution	state	report	frame	major	catalog_year	path	sections	readings	
 203085	Heidelberg University	OH	first	positive_us	missing			0	0	0	0
 203128	Hiram College	OH	first	positive_us	missing			0	0	0	0
 203368	John Carroll University	OH	first	positive_us	missing			0	0	0	0
-203465	Kent State University at Stark	OH	zero	zero	direct	2026–27	kent-stark-history-samples	1	4	0	0
-203517	Kent State University at Kent	OH	first	positive_us	direct	2026–27	kent-history-samples	4	14	9	9
+203447	Kent State University at Ashtabula	OH	no_row	outside	missing		kent-ashtabula-history-samples	4	20	6	0
+203456	Kent State University at East Liverpool	OH	no_row	outside	missing		kent-east-liverpool-history-samples	2	8	7	0
+203465	Kent State University at Stark	OH	zero	zero	direct	2026–27	kent-stark-history-samples	15	65	23	23
+203474	Kent State University at Trumbull	OH	no_row	outside	missing		kent-trumbull-history-samples	2	10	6	0
+203483	Kent State University at Tuscarawas	OH	no_row	outside	missing		kent-tuscarawas-history-samples	10	36	3	0
+203492	Kent State University at Salem	OH	no_row	outside	missing		kent-salem-history-samples	3	21	0	0
+203517	Kent State University at Kent	OH	first	positive_us	direct	2026–27	kent-history-samples	26	112	50	50
+203526	Kent State University at Geauga	OH	no_row	outside	missing		kent-geauga-history-samples	10	55	35	0
 203535	Kenyon College	OH	first	positive_us	direct	2026–27	kenyon-history-samples	1	5	5	0
 203580	Lake Erie College	OH	first	positive_us	missing			0	0	0	0
 203757	Lourdes University	OH	first	positive_us	missing			0	0	0	0
@@ -820,11 +826,11 @@ unitid	institution	state	report	frame	major	catalog_year	path	sections	readings	
 204501	Oberlin College	OH	first	positive_us	missing		oberlin-history-samples	4	58	58	0
 204617	Ohio Dominican University	OH	first	positive_us	missing			0	0	0	0
 204635	Ohio Northern University	OH	first	positive_us	missing			0	0	0	0
-204671	Ohio State University-Lima Campus	OH	first	positive_us	missing			0	0	0	0
-204680	Ohio State University-Mansfield Campus	OH	first	positive_us	missing			0	0	0	0
-204699	Ohio State University-Marion Campus	OH	first	positive_us	missing			0	0	0	0
-204705	Ohio State University-Newark Campus	OH	first	positive_us	missing			0	0	0	0
-204796	Ohio State University-Main Campus	OH	first	positive_us	missing		osu-history-samples	3	12	5	0
+204671	Ohio State University-Lima Campus	OH	first	positive_us	missing		osu-lima-history-samples	4	8	8	0
+204680	Ohio State University-Mansfield Campus	OH	first	positive_us	missing		osu-mansfield-history-samples	1	13	13	0
+204699	Ohio State University-Marion Campus	OH	first	positive_us	missing		osu-marion-history-samples	2	8	1	0
+204705	Ohio State University-Newark Campus	OH	first	positive_us	missing		osu-newark-history-samples	1	15	15	0
+204796	Ohio State University-Main Campus	OH	first	positive_us	missing		osu-history-samples	33	183	93	0
 204802	Ohio University-Eastern Campus	OH	first	positive_us	direct			0	0	0	0
 204820	Ohio University-Chillicothe Campus	OH	first	positive_us	direct			0	0	0	0
 204839	Ohio University-Southern Campus	OH	first	positive_us	direct			0	0	0	0
@@ -1041,7 +1047,7 @@ unitid	institution	state	report	frame	major	catalog_year	path	sections	readings	
 222983	Austin College	TX	first	positive_us	missing			0	0	0	0
 223232	Baylor University	TX	first	positive_us	missing			0	0	0	0
 224004	Concordia University Texas	TX	first	positive_us	missing			0	0	0	0
-224147	Texas A & M University-Corpus Christi	TX	first	positive_us	direct	2026–27	tamucc-history-samples	33	54	45	4
+224147	Texas A & M University-Corpus Christi	TX	first	positive_us	direct	2026–27	tamucc-history-samples	41	229	218	78
 224226	Dallas Baptist University	TX	first	positive_us	missing			0	0	0	0
 224323	University of Dallas	TX	first	positive_us	missing			0	0	0	0
 224527	East Texas Baptist University	TX	first	positive_us	missing			0	0	0	0
@@ -1050,9 +1056,9 @@ unitid	institution	state	report	frame	major	catalog_year	path	sections	readings	
 225247	Hardin-Simmons University	TX	first	positive_us	missing			0	0	0	0
 225399	Houston Christian University	TX	first	positive_us	missing			0	0	0	0
 225414	University of Houston-Clear Lake	TX	first	positive_us	direct	2017-18	uhcl-history-samples	14	28	28	3
-225432	University of Houston-Downtown	TX	first	positive_us	missing		uhd-history-samples	40	79	64	0
+225432	University of Houston-Downtown	TX	first	positive_us	missing		uhd-history-samples	43	125	106	0
 225502	Texas A&M University-Victoria	TX	first	positive_us	missing			0	0	0	0
-225511	University of Houston	TX	first	positive_us	direct	from fall 2023	uh-history-samples	13	32	32	0
+225511	University of Houston	TX	first	positive_us	direct	from fall 2023	uh-history-samples	47	148	137	0
 225548	Howard Payne University	TX	first	positive_us	missing			0	0	0	0
 225575	Huston-Tillotson University	TX	first	positive_us	direct	2022-2023		0	0	0	0
 225627	University of the Incarnate Word	TX	first	positive_us	missing			0	0	0	0
@@ -1084,7 +1090,7 @@ unitid	institution	state	report	frame	major	catalog_year	path	sections	readings	
 228501	Sul Ross State University	TX	first	positive_us	missing		sulross-history-samples	2	3	1	0
 228529	Tarleton State University	TX	first	positive_us	missing			0	0	0	0
 228705	Texas A&M University-Kingsville	TX	first	positive_us	missing			0	0	0	0
-228723	Texas A&M University-College Station	TX	first	positive_us	direct	2026–27	tamu-history-samples	55	209	177	34
+228723	Texas A&M University-College Station	TX	first	positive_us	direct	2026–27	tamu-history-samples	61	350	315	34
 228769	The University of Texas at Arlington	TX	first	positive_us	missing			0	0	0	0
 228778	The University of Texas at Austin	TX	first	positive_us	direct	2026–27	utexas-history-samples	7	43	43	13
 228787	The University of Texas at Dallas	TX	first	positive_us	direct	2026	utdallas-history-samples	1	3	3	0
@@ -1094,7 +1100,7 @@ unitid	institution	state	report	frame	major	catalog_year	path	sections	readings	
 228981	Texas Lutheran University	TX	first	positive_us	direct	2026-2027	tlu-history-samples	1	2	2	2
 229018	The University of Texas Permian Basin	TX	first	positive_us	missing			0	0	0	0
 229027	The University of Texas at San Antonio	TX	first	positive_us	missing			0	0	0	0
-229063	Texas Southern University	TX	first	positive_us	direct	2026–27	tsu-history-samples	32	47	39	4
+229063	Texas Southern University	TX	first	positive_us	direct	2026–27	tsu-history-samples	34	70	57	4
 229115	Texas Tech University	TX	first	positive_us	direct	2025-2026	ttu-history-samples	1	4	4	0
 229160	Texas Wesleyan University	TX	first	positive_us	missing			0	0	0	0
 229179	Texas Woman's University	TX	first	positive_us	missing			0	0	0	0
@@ -1224,12 +1230,12 @@ unitid	institution	state	report	frame	major	catalog_year	path	sections	readings	
 366711	California State University-San Marcos	CA	first	positive_us	missing			0	0	0	0
 377564	University of Washington-Tacoma Campus	WA	first	positive_us	missing			0	0	0	0
 428259	Ottawa University-Milwaukee	WI	zero	zero	missing			0	0	0	0
-433660	Florida Gulf Coast University	FL	first	positive_us	missing		fgcu-history-samples	17	24	1	0
+433660	Florida Gulf Coast University	FL	first	positive_us	missing		fgcu-history-samples	18	25	2	0
 441900	Nevada State University	NV	first	positive_us	missing			0	0	0	0
 441937	California State University-Channel Islands	CA	first	positive_us	direct	2014-2015		0	0	0	0
 445188	University of California-Merced	CA	first	positive_us	missing			0	0	0	0
 446048	Ave Maria University	FL	first	positive_us	missing			0	0	0	0
-447689	Georgia Gwinnett College	GA	first	positive_us	direct	2015-2016	ggc-history-samples	108	169	140	69
+447689	Georgia Gwinnett College	GA	first	positive_us	direct	2015-2016	ggc-history-samples	116	201	168	69
 449339	American Public University System	WV	first	positive_us	direct	2026–27	apus-history-samples	2	3	3	0
 451927	Patrick Henry College	VA	first	positive_us	missing			0	0	0	0
 454582	Ottawa University-Online	KS	first	positive_us	missing			0	0	0	0
@@ -1245,7 +1251,7 @@ unitid	institution	state	report	frame	major	catalog_year	path	sections	readings	
 483124	Arizona State University Digital Immersion	AZ	first	positive_us	direct	2026-27		0	0	0	0
 484613	University of Phoenix-Arizona	AZ	zero	zero	missing			0	0	0	0
 484905	University of North Texas at Dallas	TX	first	positive_us	missing		untdallas-history-samples	1	2	2	0
-486840	Kennesaw State University	GA	first	positive_us	direct	2024-25	kennesaw-history-samples	9	55	35	35
+486840	Kennesaw State University	GA	first	positive_us	direct	2024-25	kennesaw-history-samples	178	679	562	558
 486901	Milligan University	TN	first	positive_us	missing			0	0	0	0
 490805	Purdue University Northwest	IN	first	positive_us	missing			0	0	0	0
 492801	Drury University-College of Continuing Professional Studies	MO	first	positive_us	missing			0	0	0	0

@@ -61,7 +61,7 @@ export function build() {
     schools:new Set(column('degree-paths','school')).size,
     courses:new Set(column('degree-path-readings','course')).size,
     records:column('degree-path-readings','id').length.toLocaleString('en-US'),
-    guide:'https://github.com/bl4ckb4ll/syllabus/blob/394207e5c374f66c2e1d1b45956d79511fbf6cc6/planning/2026-12-21-history/README.md'
+    guide:'https://github.com/bl4ckb4ll/syllabus/blob/d5dcca61b7000ed20f2717aa8ffe086c362fc473/planning/2026-12-21-history/batch/README.md'
   };
   return local('index.html').replace(/\{\{(\w+)\}\}/g,(_,key)=>{
     assert.ok(Object.hasOwn(fields,key),key);
