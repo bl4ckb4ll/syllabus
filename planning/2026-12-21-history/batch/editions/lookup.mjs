@@ -54,18 +54,35 @@ export function project(books,cache) {
   const linked=rows(data+'degree-path-copies.tsv'), byISBN=rows(data+'degree-path-archive.tsv');
   const phones=rows(data+'phone-links.tsv');
   const copies=[],phone=[];
+  const sources=ledger('sources');
   for(const row of ledger('review')) {
     const k=key(row), group=decisions.get(k)??[];
-    assert(row.title && row.basis && ['publisher','phone','isbn','earlier','title','fallback'].includes(row.method));
+    assert(row.title && row.basis && ['publisher','phone','isbn','earlier','title','fallback','syllabus'].includes(row.method));
     if(row.method==='publisher') {
       assert(Object.hasOwn(publishers,row.identifier));
+      assert.equal(row.evidence,publishers[row.identifier][1]);
     } else if(row.method==='phone') {
       const old=previous.get(row.evidence) || rows(data+'works.tsv').find(r=>r.id===row.evidence);
       assert(old && phones.some(r=>(r.id===old.id||(old.work_id&&r.id===old.work_id))&&r.reader===row.identifier),row.evidence);
     } else {
       assert.match(row.identifier,/^[a-zA-Z0-9][\w.-]+$/);
       assert(['Access restricted','Access unverified'].includes(row.access));
-      if(row.method==='earlier') {
+      if(row.method==='syllabus') {
+        const source=sources.find(s=>s.identifier===row.identifier && s.course===row.evidence);
+        assert(source && source.locator && row.catalog_title && row.creator);
+        assert.equal(source.url,'https://archive.org/metadata/'+row.identifier);
+        assert.match(source.hash,/^[0-9a-f]{64}$/);
+        if(cache) {
+          const bytes=readFileSync(resolve(cache,source.hash+'.json'));
+          assert.equal(sha(bytes),source.hash);
+          const doc=JSON.parse(bytes).metadata;
+          assert.equal(doc.identifier,row.identifier);
+          assert.equal(clean(doc.title),row.catalog_title);
+          assert.equal(clean(doc.creator),row.creator);
+          assert.equal(clean(doc.date),row.year);
+          assert.equal(String(doc['access-restricted-item'])==='true'?'Access restricted':'Access unverified',row.access);
+        }
+      } else if(row.method==='earlier') {
         assert(previous.has(row.evidence),row.evidence);
         const item=byISBN.find(r=>r.reading===row.evidence&&r.identifier===row.identifier);
         const link=linked.find(r=>r.reading===row.evidence&&r.url==='https://archive.org/details/'+row.identifier);
@@ -94,6 +111,11 @@ export function project(books,cache) {
   for(const book of books) {
     for(const review of decisions.get(key(book))??[]) {
       const id=book.id;
+      if(review.method==='syllabus') {
+        if(review.evidence!==book.course)continue;
+        const source=sources.find(s=>s.identifier===review.identifier && s.course===book.course);
+        assert.equal(source.source,book.source);
+      }
       if(review.method==='phone') {
         // Editions can start after the assigned extract or omit companions.
         if(review.portion===book.portion)phone.push({id,reader:review.identifier});
