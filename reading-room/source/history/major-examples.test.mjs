@@ -1,3 +1,4 @@
+import counts from './snapshot.json' with {type:'json'};
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {rows,data} from './intake.mjs';
@@ -39,7 +40,7 @@ test('regional coverage counts institutions once and excludes empty slots from s
   const ids = new Set(books.map(b=>b.course));
   assert.equal(ids.size,157);
   const active = table('history-coverage').filter(r=>r.path);
-  assert.equal(active.length,188);
+  assert.equal(active.length,counts.directory.schools);
   const states = new Set(active.map(r=>r.state));
   assert.equal(states.size,53);
   for (const region of ['GU','PR','DC']) assert.ok(states.has(region));

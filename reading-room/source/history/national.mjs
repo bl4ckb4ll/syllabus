@@ -14,14 +14,14 @@ export function addNational(paths, courses, books, gaps, copies) {
   const courseIds = new Set(courses.map(c => c.course));
   const schoolNames = new Set(paths.map(p => p.school));
   const original = [...collections, ...followup.map(f=>'followup/'+f), 'followup/alaska'];
-  for (const input of [...original.map(folder=>national+folder+'/'), expansion+'recovery/', expansion+'portals/']) {
+  for (const input of [...original.map(folder=>national+folder+'/'), expansion+'recovery/', expansion+'portals/', expansion+'batch/']) {
     const programs = new Map();
     // Additional sections retain the original Fairbanks school and course order.
     const supplemental = input===later+'alaska/';
     if (supplemental) programs.set('uaf',paths.find(p=>p.id==='uaf-history-samples'));
     for (const {slug, school, catalog, scope} of supplemental ? [] : rows(input + 'schools.tsv')) {
       assert.ok(!programs.has(slug), slug);
-      if (input===expansion+'portals/' && schoolNames.has(school)) {
+      if ([expansion+'portals/', expansion+'batch/'].includes(input) && schoolNames.has(school)) {
         // Reuse an identified collection, preserving every existing section ID.
         const path = paths.find(p=>p.id===slug+'-history-samples');
         assert.ok(path && path.kind==='collection' && path.school===school, school);
@@ -68,5 +68,6 @@ export function addNational(paths, courses, books, gaps, copies) {
     assert.deepEqual([...remaining], [], 'Section lacks a reading');
     for (const path of programs.values()) assert.ok(path.expected_courses, path.id);
   }
-  copies.push(...rows(national + 'access/copies.tsv'), ...rows(later + 'access/copies.tsv'), ...rows(expansion + 'access/copies.tsv'));
+  copies.push(...rows(national + 'access/copies.tsv'), ...rows(later + 'access/copies.tsv'), ...rows(expansion + 'access/copies.tsv'),
+    ...rows(expansion + 'batch/editions/copies.tsv'));
 }

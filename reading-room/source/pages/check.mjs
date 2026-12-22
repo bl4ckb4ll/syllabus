@@ -1,3 +1,4 @@
+import counts from '../history/snapshot.json' with {type:'json'};
 // CI uses no network, browser package or service. Test the bytes about to be uploaded.
 import assert from 'node:assert/strict';
 import {lstatSync, readdirSync, readFileSync, realpathSync} from 'node:fs';
@@ -65,10 +66,10 @@ for (const r of readings) {
   assert.equal(new URL(r.source).protocol,'https:');
   urls.add(r.source);
 }
-assert.equal(readings.length,3229);
-assert.equal(new Set(paths.map(p=>p.school)).size,188);
-assert.equal(phone,114);
-assert.equal(new Set([...copies,...scans.keys()]).size,884);
+assert.equal(readings.length,counts.directory.counts[1]);
+assert.equal(new Set(paths.map(p=>p.school)).size,counts.directory.schools);
+assert.equal(phone,counts.phone);
+assert.equal(new Set([...copies,...scans.keys()]).size,counts.archive);
 const files = new Set();
 for (const path of paths) {
   const records = readings.filter(r=>r.path===path.id);

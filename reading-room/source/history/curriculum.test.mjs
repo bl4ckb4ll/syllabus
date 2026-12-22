@@ -1,3 +1,4 @@
+import counts from './snapshot.json' with {type:'json'};
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {rows, data} from './intake.mjs';
@@ -16,7 +17,7 @@ const books = table('degree-path-readings');
 const courses = new Map(table('degree-path-courses').map(r=>[r.course,r]));
 
 test('US positive completions, full frame and earlier nonreporter stay separate',()=>{
-  assert.equal(index.length,1253);
+  assert.equal(index.length,counts.directory.units);
   assert.equal(new Set(index.map(r=>r.unitid)).size,index.length);
   const us=index.filter(r=>r.frame==='positive_us');
   assert.deepEqual(us,directory.filter(nationalFrame).map(r=>find(r.unitid)));
@@ -31,14 +32,14 @@ test('US positive completions, full frame and earlier nonreporter stay separate'
   assert.deepEqual(['direct','indexed','retained','plan','missing'].map(k=>us.filter(r=>r.major===k).length),
     [252,25,9,6,907]);
   assert.deepEqual(us.filter(rule).length,286);
-  assert.equal(us.filter(r=>r.path).length,182);
-  assert.equal(us.filter(r=>+r.assigned).length,167);
-  assert.equal(us.filter(r=>rule(r)&&+r.assigned).length,112);
-  assert.equal(us.filter(r=>+r.assigned_in_matched_courses).length,34);
+  assert.equal(us.filter(r=>r.path).length,counts.national.schools);
+  assert.equal(us.filter(r=>+r.assigned).length,counts.national.explicit);
+  assert.equal(us.filter(r=>rule(r)&&+r.assigned).length,counts.national.both);
+  assert.equal(us.filter(r=>+r.assigned_in_matched_courses).length,counts.national.matched);
   assert.deepEqual(['sections','readings','assigned','assigned_in_matched_courses'].map(k=>total(us,k)),
-    [662,3150,2283,302]);
+    counts.national.counts);
   assert.deepEqual(['sections','readings','assigned','assigned_in_matched_courses'].map(k=>total(index,k)),
-    [682,3229,2322,313]);
+    counts.directory.counts);
   assert.equal(total(index,'sections'),new Set(books.map(b=>b.course)).size);
 });
 
@@ -49,14 +50,14 @@ test('the original 138 include plans, unresolved catalogs and host-only leads',(
   assert.equal(pending.filter(r=>r.major==='plan').length,6);
   assert.deepEqual(new Set(pending.filter(r=>r.major==='missing').map(r=>r.unitid)),
     new Set(file('holds').map(r=>r.unitid)));
-  assert.equal(pending.filter(r=>r.path).length,20);
-  assert.equal(pending.filter(r=>+r.assigned).length,18);
-  assert.equal(total(pending,'assigned'),97);
+  assert.equal(pending.filter(r=>r.path).length,counts.priority.schools);
+  assert.equal(pending.filter(r=>+r.assigned).length,counts.priority.explicit);
+  assert.equal(total(pending,'assigned'),counts.priority.counts[2]);
   assert.equal(find('104151').readings,'4');
   assert.equal(find('483124').readings,'0');
   assert.equal(majors.get('104151').url,majors.get('483124').url);
-  assert.equal(find('203465').readings,'4');
-  assert.equal(find('203465').assigned,'0');
+  assert.equal(Number(find('203465').readings),counts.stark[0]);
+  assert.equal(Number(find('203465').assigned),counts.stark[1]);
   assert.equal(find('203517').frame,'positive_us');
 });
 
@@ -78,7 +79,7 @@ test('revisit all citations, retain failures and distinguish prior evidence',()=
 test('choice, conditional track, prescription and general education have different evidence',()=>{
   const links=table('history-matches');
   const byId = id=>links.find(m=>m.course===id);
-  assert.equal(links.length,100);
+  assert.equal(links.length,counts.placements);
   assert.equal(byId('tlu-131-f17').role,'dual');
   assert.equal(byId('cudenver-1400-24').role,'general');
   assert.equal(find('126562').assigned_in_matched_courses,'0');
@@ -92,7 +93,7 @@ test('choice, conditional track, prescription and general education have differe
   assert.throws(()=>checkMatch(stark,stark.unitid,{...outline,scope:'plan'},section));
   assert.throws(()=>checkMatch(stark,stark.unitid,outline,{...section,code:'HIST 32050 001'}));
   assert.throws(()=>checkMatch({...stark,source:'section'},stark.unitid,outline,section));
-  assert.equal(total(links.filter(m=>m.role!=='general'),'assigned'),313);
+  assert.equal(total(links.filter(m=>m.role!=='general'),'assigned'),counts.directory.counts[3]);
   for(const link of links) assert.equal(+link.readings,books.filter(b=>b.course===link.course).length);
 });
 

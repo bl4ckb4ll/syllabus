@@ -1,0 +1,65 @@
+{
+  "national": {
+    "units": 1199,
+    "schools": 182,
+    "explicit": 168,
+    "both": 112,
+    "matched": 40,
+    "counts": [
+      1139,
+      4016,
+      2957,
+      482
+    ]
+  },
+  "directory": {
+    "units": 1253,
+    "schools": 188,
+    "explicit": 173,
+    "both": 114,
+    "matched": 42,
+    "counts": [
+      1159,
+      4095,
+      2996,
+      493
+    ]
+  },
+  "frame": {
+    "units": 1252,
+    "schools": 187,
+    "explicit": 172,
+    "both": 113,
+    "matched": 41,
+    "counts": [
+      1148,
+      4073,
+      2980,
+      484
+    ]
+  },
+  "leads": 118,
+  "unreached": 947,
+  "slots": 1185,
+  "placements": 272,
+  "paths": 198,
+  "archive": 1057,
+  "phone": 130,
+  "priority": {
+    "units": 138,
+    "schools": 20,
+    "explicit": 18,
+    "both": 17,
+    "matched": 5,
+    "counts": [
+      29,
+      119,
+      97,
+      19
+    ]
+  },
+  "stark": [
+    4,
+    0
+  ]
+}

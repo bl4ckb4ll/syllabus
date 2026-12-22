@@ -50,7 +50,7 @@ export function curriculum(directory, paths, courses, books) {
   const input = name=>rows(expansion+'requirements/'+name+'.tsv');
   const units=unique(directory,'unitid');
   const majors=unique(input('majors'),'unitid');
-  const matches=unique(input('matches'),'course');
+  const matches=unique([...input('matches'), ...rows(expansion+'batch/matches.tsv')],'course');
   const sections=unique(courses,'course');
   const portions=unique(input('portions'),'id');
   const readings=unique(books,'id');

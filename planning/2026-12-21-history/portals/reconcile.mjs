@@ -31,7 +31,7 @@ export function reconcile() {
   const books=rows(here+'readings.tsv');
   const shelf=rows('reading-room/web/data/degree-path-courses.tsv');
   const entries=rows('reading-room/web/data/degree-path-readings.tsv');
-  const oldBooks=entries.filter(b=>!b.provenance.startsWith(here));
+  const oldBooks=entries.filter(b=>!b.provenance.startsWith(here) && !b.provenance.startsWith('planning/2026-12-21-history/batch/'));
   const linked=new Set(oldBooks.map(b=>b.course));
   const prior=shelf.filter(c=>linked.has(c.course));
   const byId=unique(prior);

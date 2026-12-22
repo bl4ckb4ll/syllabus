@@ -14,7 +14,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
-      - run: node --test reading-room/source/history/*.test.mjs planning/2026-12-18-history/*/*.test.mjs planning/2026-12-21-history/*/*.test.mjs
+      - run: node --test reading-room/source/history/*.test.mjs planning/2026-12-18-history/*/*.test.mjs planning/2026-12-21-history/*/*.test.mjs planning/2026-12-21-history/batch/editions/*.test.mjs
       - run: node --test reading-room/source/philosophy/*.test.mjs
       - run: node reading-room/source/check-shelf.mjs
       - run: node --test reading-room/source/check-open-study.mjs
