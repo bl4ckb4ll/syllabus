@@ -1,3 +1,4 @@
+import counts from '../history/snapshot.json' with {type:'json'};
 // Optional browser acceptance for the actual Pages artifact. Never follow a third-party link.
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -41,7 +42,7 @@ try {
 
     await page.goto(root);
     await fits('#find-reading');
-    assert.equal(await find('#history-schools .compare-card').count(), 188);
+    assert.equal(await find('#history-schools .compare-card').count(), counts.directory.schools);
     await find('.feature').click();
     await fits('#section-left');
     assert.equal(await find('.match:not(:empty)').count(),4);
@@ -49,10 +50,9 @@ try {
     await page.goBack();
     await fits('#find-reading');
     await find('#phone-only').check();
-    await find('#result-count').filter({hasText:/\b114\b/}).waitFor();
-    await find('#found-readings button').click();
-    await find('#found-readings button').click();
-    assert.equal(await find('#found-readings [href^="sms:"]').count(),114);
+    await find('#result-count').filter({hasText:new RegExp('\\b'+counts.phone+'\\b')}).waitFor();
+    while (await find('#found-readings button').count()) await find('#found-readings button').click();
+    assert.equal(await find('#found-readings [href^="sms:"]').count(),counts.phone);
     await find('#find-reading').fill('Common Sense');
     const paine = find('#found-readings [data-reading-id="fsu-amh-2010-0005-fa26-fsu-l008"]');
     await paine.locator('summary').click();

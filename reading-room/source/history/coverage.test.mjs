@@ -1,3 +1,4 @@
+import counts from './snapshot.json' with {type:'json'};
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {reportingUnits} from './coverage.mjs';
@@ -26,11 +27,11 @@ test('directory, domain leads and reviewed reading counts remain distinct',()=>{
   assert.equal(programs.filter(r=>!['GU','PR'].includes(r.state)).length,1245);
   assert.equal(programs.filter(r=>r.batches).length,1252);
   assert.deepEqual(['first','second_only','zero'].map(s=>programs.filter(r=>r.report===s).length),[1200,6,46]);
-  assert.equal(programs.filter(r=>r.path).length,187);
-  assert.equal(programs.filter(r=>!r.path && +r.web + +r.portal + +r.cc_urls).length,118);
-  assert.equal(list.filter(r=>r.path).length,188);
-  assert.equal(list.reduce((n,r)=>n+Number(r.readings),0),3229);
-  assert.equal(list.reduce((n,r)=>n+Number(r.courses),0),708);
+  assert.equal(programs.filter(r=>r.path).length,counts.frame.schools);
+  assert.equal(programs.filter(r=>!r.path && +r.web + +r.portal + +r.cc_urls).length,counts.leads);
+  assert.equal(list.filter(r=>r.path).length,counts.directory.schools);
+  assert.equal(list.reduce((n,r)=>n+Number(r.readings),0),counts.directory.counts[1]);
+  assert.equal(list.reduce((n,r)=>n+Number(r.courses),0),counts.slots);
   assert.equal(list.find(r=>r.unitid==='166683').report,'second_only');
   const missing = list.find(r=>r.unitid==='176044');
   assert.ok(missing.report==='no_row' && +missing.readings>0);

@@ -138,7 +138,8 @@ const degreePathUI = (() => {
   function renderEvent(reading, course, showCourse, heading) {
     const book = reading.work_id && getBook(reading.work_id);
     const copies = tables['degree-path-copies'].filter(row => row.reading === reading.id);
-    const revision = reading.provenance.startsWith('planning/2026-12-21-history/') ? expansionRevision :
+    const revision = reading.provenance.startsWith('planning/2026-12-21-history/batch/') ? 'dc5111812dc13a9001650283cdbcf94286b1eead' :
+      reading.provenance.startsWith('planning/2026-12-21-history/') ? expansionRevision :
       reading.provenance.startsWith('planning/2026-12-18-history/followup/') ? followupRevision :
       reading.provenance.startsWith('planning/2026-12-18-history/') ? nationalRevision :
       reading.provenance.startsWith('planning/') ?
@@ -381,7 +382,7 @@ const degreePathUI = (() => {
       <p class="sub">Among ${frameRows.length.toLocaleString('en-US')} reporting units in the 50 states and DC with History bachelor’s completions, ${frameRows.filter(hasRule).length} have a documented major rule and ${frameRows.filter(r=>+r.assigned).length} have explicit reading assignments or schedules. ${frameRows.filter(r=>hasRule(r) && +r.assigned).length} have both.</p>
       <p class="small">Of ${programs} schools with a History bachelor’s record in 2024 or 2025, ${count('books')} have readings here. Another ${count('leads')} have earlier reading leads to check. For ${count('open')}, those searches found no reading lead.</p></div>
       ${link('Browse readings','degree-path','aside-link')}</div>
-      <p class="coverage-note">The wider list includes zero awards and territories. Both lists include second majors. A rule can be partial or historical. Reading totals also include optional works and listings. ${extraLinks.join(', ')} has earlier readings outside that list. Choose the full directory to look for other schools.</p>
+      <p class="coverage-note">The wider list includes zero awards and territories. Both lists include second majors. A rule can be partial or historical. Reading totals also include optional works and listings. Schools with reading evidence outside that list include ${extraLinks.join(', ')}. Choose the full directory to look for other schools.</p>
       <div class="coverage-controls">
         <label class="study-field">School, course or rule<input id="coverage-name" type="search" placeholder="Try HI 200 or capstone"></label>
         <label class="study-field">State or territory<select id="coverage-state"><option value="">All</option>${states.map(s => '<option>' + esc(s) + '</option>').join('')}</select></label>

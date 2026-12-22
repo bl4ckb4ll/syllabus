@@ -616,7 +616,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 132842	Albizu University-Miami	FL	Miami	no_row	albizu.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 132851	College of Central Florida	FL	Ocala	no_row	cf.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 132879	Johnson University Florida	FL	Kissimmee	no_row			0	0	0	0	0	0	outside_edu	0			0	0
-132903	University of Central Florida	FL	Orlando	first	ucf.edu	b124	0	0	0	0	0	48	no_url_candidate	0	https://ucf.simplesyllabus.com/api2/doc-html/wjwk78rf6	ucf-history-samples	2	4
+132903	University of Central Florida	FL	Orlando	first	ucf.edu	b124	0	0	0	0	0	48	no_url_candidate	0	https://ucf.simplesyllabus.com/api2/doc-html/wjwk78rf6	ucf-history-samples	43	63
 132976	Charlotte Technical College	FL	Port Charlotte	no_row	charlottetechcollege.net|ctc.yourcharlotteschools.net		0	0	0	0	0	0	outside_edu	0			0	0
 133021	Chipola College	FL	Marianna	no_row	chipola.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 133155	Lorenzo Walker Technical College	FL	Naples	no_row	lwtc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -626,8 +626,8 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 133508	Florida SouthWestern State College	FL	Fort Myers	no_row	fsw.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 133526	Edward Waters University	FL	Jacksonville	no_row	ew.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 133553	Embry-Riddle Aeronautical University-Daytona Beach	FL	Daytona Beach	no_row	daytonabeach.erau.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-133650	Florida Agricultural and Mechanical University	FL	Tallahassee	first	famu.edu	b040	1	0	0	0	0	34	no_url_candidate	0	https://famu.simplesyllabus.com/api2/doc-html/03i8pukfv	famu-history-samples	2	2
-133669	Florida Atlantic University	FL	Boca Raton	first	fau.edu	b041	0	0	0	0	0	20	no_url_candidate	0	https://fau.simplesyllabus.com/api2/doc-html/lhldy2jyd	fau-history-samples	2	4
+133650	Florida Agricultural and Mechanical University	FL	Tallahassee	first	famu.edu	b040	1	0	0	0	0	34	no_url_candidate	0	https://famu.simplesyllabus.com/api2/doc-html/03i8pukfv	famu-history-samples	31	39
+133669	Florida Atlantic University	FL	Boca Raton	first	fau.edu	b041	0	0	0	0	0	20	no_url_candidate	0	https://fau.simplesyllabus.com/api2/doc-html/lhldy2jyd	fau-history-samples	19	35
 133702	Florida State College at Jacksonville	FL	Jacksonville	no_row	fscj.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 133711	Flagler College	FL	Saint Augustine	first	flagler.edu	b042	0	0	0	0	0	0	no_url_candidate	0			0	0
 133809	Florida College	FL	Temple Terrace	first	floridacollege.edu	b042	0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -636,7 +636,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 133863	Concorde Career Institute-Tampa	FL	Tampa	no_row	concorde.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 133872	AdventHealth University	FL	Orlando	no_row	ahu.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 133881	Florida Institute of Technology	FL	Melbourne	no_row	fit.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-133951	Florida International University	FL	Miami	first	fiu.edu	b042	0	0	0	0	0	63	no_url_candidate	0	https://fiu.simplesyllabus.com/api2/doc-html/b4e7zf8c2	fiu-history-samples	1	4
+133951	Florida International University	FL	Miami	first	fiu.edu	b042	0	0	0	0	0	63	no_url_candidate	0	https://fiu.simplesyllabus.com/api2/doc-html/b4e7zf8c2	fiu-history-samples	60	75
 133960	The College of the Florida Keys	FL	Key West	no_row	cfk.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 133979	Florida Memorial University	FL	Miami Gardens	no_row	fmuniv.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 133997	Florida Career College-Miami	FL	Miami	no_row	floridacareercollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -678,7 +678,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 135735	Orange Technical College-South Campus	FL	Orlando	no_row	orangetechcollege.net		0	0	0	0	0	0	outside_edu	0			0	0
 136109	Paul Mitchell the School-Jacksonville	FL	Jacksonville	no_row	paulmitchell.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 136145	North Florida College	FL	Madison	no_row	nfc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-136172	University of North Florida	FL	Jacksonville	first	unf.edu	b132	0	0	0	0	0	15	no_url_candidate	0	https://unf.simplesyllabus.com/api2/doc-html/i9stbhmch	unf-history-samples	2	9
+136172	University of North Florida	FL	Jacksonville	first	unf.edu	b132	0	0	0	0	0	15	no_url_candidate	0	https://unf.simplesyllabus.com/api2/doc-html/i9stbhmch	unf-history-samples	11	25
 136215	Nova Southeastern University	FL	Fort Lauderdale	first	nova.edu	b086	0	0	0	0	0	0	no_url_candidate	0			0	0
 136233	Northwest Florida State College	FL	Niceville	no_row	nwfsc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 136303	Orange Technical College	FL	Orlando	no_row	orangetechcollege.net		0	0	0	0	0	0	outside_edu	0			0	0
@@ -724,7 +724,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 138284	Florida Panhandle Technical College	FL	Chipley	no_row	fptc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 138293	Webber International University	FL	Babson Park	no_row	webber.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 138309	Rasmussen University-Florida	FL	Ocala	no_row	rasmussen.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-138354	University of West Florida	FL	Pensacola	first	uwf.edu	b140	0	0	0	0	0	16	no_url_candidate	0	https://uwf.simplesyllabus.com/api2/doc-html/7jvvxbs27	uwf-history-samples	2	4
+138354	University of West Florida	FL	Pensacola	first	uwf.edu	b140	0	0	0	0	0	16	no_url_candidate	0	https://uwf.simplesyllabus.com/api2/doc-html/7jvvxbs27	uwf-history-samples	16	42
 138372	Orange Technical College-West Campus	FL	Ocoee	no_row	orangetechcollege.net		0	0	0	0	0	0	outside_edu	0			0	0
 138479	William T McFatter Technical College	FL	Davie	no_row	mcfattertechnicalcollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 138488	Orange Technical College-East Campus	FL	Orlando	no_row	orangetechcollege.net		0	0	0	0	0	0	outside_edu	0			0	0
@@ -2298,7 +2298,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 198507	Elizabeth City State University	NC	Elizabeth City	first	ecsu.edu	b036	0	0	0	0	0	0	no_url_candidate	0			0	0
 198516	Elon University	NC	Elon	first	elon.edu	b037	0	0	0	0	0	0	no_url_candidate	0			0	0
 198534	Fayetteville Technical Community College	NC	Fayetteville	no_row	faytechcc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-198543	Fayetteville State University	NC	Fayetteville	first	uncfsu.edu	b131	0	0	0	0	0	6	no_url_candidate	0	https://uncfsu.simplesyllabus.com/api2/doc-html/3kvgvvhsr	uncfsu-history-samples	3	3
+198543	Fayetteville State University	NC	Fayetteville	first	uncfsu.edu	b131	0	0	0	0	0	6	no_url_candidate	0	https://uncfsu.simplesyllabus.com/api2/doc-html/3kvgvvhsr	uncfsu-history-samples	6	6
 198552	Forsyth Technical Community College	NC	Winston-Salem	no_row	forsythtech.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 198561	Gardner-Webb University	NC	Boiling Springs	first	gardner-webb.edu	b045	0	0	0	0	0	0	no_url_candidate	0			0	0
 198570	Gaston College	NC	Dallas	no_row	gaston.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -2566,7 +2566,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 206011	Terra State Community College	OH	Fremont	no_row	terra.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 206039	Tiffin Academy of Hair Design	OH	Tiffin	no_row	tiffinacademy.com		0	0	0	0	0	0	outside_edu	0			0	0
 206048	Tiffin University	OH	Tiffin	zero	tiffin.edu	b118	0	0	0	0	0	0	no_url_candidate	0			0	0
-206084	University of Toledo	OH	Toledo	first	utoledo.edu	b139	0	0	0	0	0	22	no_url_candidate	0	https://utoledo.simplesyllabus.com/api2/doc-html/88x2hnls6	utoledo-history-samples	4	17
+206084	University of Toledo	OH	Toledo	first	utoledo.edu	b139	0	0	0	0	0	22	no_url_candidate	0	https://utoledo.simplesyllabus.com/api2/doc-html/88x2hnls6	utoledo-history-samples	19	43
 206154	Tri-State Bible College	OH	South Point	no_row	tsbc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 206172	Tri-County Adult Career Center	OH	Nelsonville	no_row	tricountyhightech.com		0	0	0	0	0	0	outside_edu	0			0	0
 206181	Tri-Rivers Career Center	OH	Marion	no_row	tririvers.com		0	0	0	0	0	0	outside_edu	0			0	0
@@ -2580,7 +2580,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 206516	Winebrenner Theological Seminary	OH	Findlay	no_row	winebrenner.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 206525	Wittenberg University	OH	Springfield	first	wittenberg.edu	b151	0	0	0	0	0	0	no_url_candidate	0			0	0
 206589	The College of Wooster	OH	Wooster	first	wooster.edu	b152	0	0	0	0	0	0	no_url_candidate	0			0	0
-206604	Wright State University-Main Campus	OH	Dayton	first	wright.edu	b153	0	0	0	0	0	14	no_url_candidate	0	https://wright.simplesyllabus.com/api2/doc-html/8mjyql1xr	wright-history-samples	3	4
+206604	Wright State University-Main Campus	OH	Dayton	first	wright.edu	b153	0	0	0	0	0	14	no_url_candidate	0	https://wright.simplesyllabus.com/api2/doc-html/8mjyql1xr	wright-history-samples	13	32
 206613	Wright State University-Lake Campus	OH	Celina	no_row	lake.wright.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 206622	Xavier University	OH	Cincinnati	first	xavier.edu	b155	1	1	0	0	0	0	no_url_candidate	0	https://www.exhibit.xavier.edu/history_syllabi/		0	0
 206695	Youngstown State University	OH	Youngstown	first	ysu.edu	b156	8	8	8	0	0	0	no_url_candidate	0	https://catalog.ysu.edu/syllabi/2026-fall/hist-1500-02-41053/	ysu-history-samples	3	9
@@ -3122,7 +3122,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 224004	Concordia University Texas	TX	Austin	first	concordia.edu	b026	0	0	0	0	0	0	no_url_candidate	0			0	0
 224013	BK Cosmo College of Cosmetology	TX	Kerrville	no_row	bkcosmo.com		0	0	0	0	0	0	outside_edu	0			0	0
 224110	North Central Texas College	TX	Gainesville	no_row	nctc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-224147	Texas A & M University-Corpus Christi	TX	Corpus Christi	first	tamucc.edu	b117	0	0	0	0	0	49	no_url_candidate	0	https://tamucc.simplesyllabus.com/api2/doc-html/45yvt9mpf	tamucc-history-samples	2	8
+224147	Texas A & M University-Corpus Christi	TX	Corpus Christi	first	tamucc.edu	b117	0	0	0	0	0	49	no_url_candidate	0	https://tamucc.simplesyllabus.com/api2/doc-html/45yvt9mpf	tamucc-history-samples	33	54
 224156	Paul Mitchell the School-Dallas	TX	Carrollton	no_row	paulmitchell.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 224226	Dallas Baptist University	TX	Dallas	first	dbu.edu	b032	0	0	0	0	0	0	no_url_candidate	0			0	0
 224244	Dallas Christian College	TX	Dallas	no_row	dallas.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -3149,11 +3149,11 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 225308	Trinity Valley Community College	TX	Athens	no_row	tvcc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 225371	Hill College	TX	Hillsboro	no_row	hillcollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 225399	Houston Christian University	TX	Houston	first	hc.edu	b051	0	0	0	0	0	0	no_url_candidate	0			0	0
-225414	University of Houston-Clear Lake	TX	Houston	first	uhcl.edu	b127	0	0	0	0	0	15	no_url_candidate	0	https://uhcl.simplesyllabus.com/api2/doc-html/2c6llxqyb	uhcl-history-samples	3	6
+225414	University of Houston-Clear Lake	TX	Houston	first	uhcl.edu	b127	0	0	0	0	0	15	no_url_candidate	0	https://uhcl.simplesyllabus.com/api2/doc-html/2c6llxqyb	uhcl-history-samples	14	28
 225423	Houston City College	TX	Houston	no_row	hccs.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-225432	University of Houston-Downtown	TX	Houston	first	uhd.edu	b127	0	0	0	0	0	51	no_url_candidate	0	https://uhd.simplesyllabus.com/api2/doc-html/k7y4qthd1	uhd-history-samples	4	15
+225432	University of Houston-Downtown	TX	Houston	first	uhd.edu	b127	0	0	0	0	0	51	no_url_candidate	0	https://uhd.simplesyllabus.com/api2/doc-html/k7y4qthd1	uhd-history-samples	40	79
 225502	Texas A&M University-Victoria	TX	Victoria	first	uhv.edu|tamuv.edu	b127|b117	0	0	0	0	0	0	no_url_candidate	0			0	0
-225511	University of Houston	TX	Houston	first	uh.edu	b126	1	0	0	0	0	49	no_url_candidate	0	https://uh.simplesyllabus.com/api2/doc-html/9u3m7hkhx	uh-history-samples	9	27
+225511	University of Houston	TX	Houston	first	uh.edu	b126	1	0	0	0	0	49	no_url_candidate	0	https://uh.simplesyllabus.com/api2/doc-html/9u3m7hkhx	uh-history-samples	13	32
 225520	Howard College	TX	Big Spring	no_row	howardcollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 225548	Howard Payne University	TX	Brownwood	first	hputx.edu	b054	0	0	0	0	0	0	no_url_candidate	0			0	0
 225575	Huston-Tillotson University	TX	Austin	first	htu.edu	b054	3	3	0	0	0	0	no_url_candidate	0	https://my.htu.edu/ICS/Academics/HFA/HIST1302__UG10/FA_2010_UNDG-HIST1302__UG10_-1/Syllabus.jnz?portlet=Course_Syllabus		0	0
@@ -3185,7 +3185,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 227058	Tint School of Makeup & Cosmetology	TX	Irving	no_row	tintcosmetologyschools.com		0	0	0	0	0	0	outside_edu	0			0	0
 227146	Navarro College	TX	Corsicana	no_row	navarrocollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 227182	Lone Star College System	TX	The Woodlands	no_row	lonestar.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-227216	University of North Texas	TX	Denton	first	unt.edu	b133	0	0	0	0	0	3	url_candidates	1	https://unt.simplesyllabus.com/api2/doc-html/u0pho9glb	unt-history-samples	1	3
+227216	University of North Texas	TX	Denton	first	unt.edu	b133	0	0	0	0	0	3	url_candidates	1	https://unt.simplesyllabus.com/api2/doc-html/u0pho9glb	unt-history-samples	3	6
 227225	Northeast Texas Community College	TX	Mount Pleasant	no_row	ntcc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 227289	Oblate School of Theology	TX	San Antonio	no_row	ost.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 227298	Ocean Corporation	TX	Houston	no_row	oceancorp.com		0	0	0	0	0	0	outside_edu	0			0	0
@@ -3234,10 +3234,10 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 228653	The University of Texas Medical Branch at Galveston	TX	Galveston	no_row	utmb.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 228699	Texarkana College	TX	Texarkana	no_row	texarkanacollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 228705	Texas A&M University-Kingsville	TX	Kingsville	first	tamuk.edu	b117	0	0	0	0	0	0	no_url_candidate	0			0	0
-228723	Texas A&M University-College Station	TX	College Station	first	tamu.edu	b116	0	0	0	0	0	65	no_url_candidate	0	https://tamu.simplesyllabus.com/api2/doc-html/floyusv9v	tamu-history-samples	12	49
+228723	Texas A&M University-College Station	TX	College Station	first	tamu.edu	b116	0	0	0	0	0	65	no_url_candidate	0	https://tamu.simplesyllabus.com/api2/doc-html/floyusv9v	tamu-history-samples	55	209
 228732	Texas A & M University-System Office	TX	College Station	no_row	tamus.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 228769	The University of Texas at Arlington	TX	Arlington	first	uta.edu	b138	0	0	0	0	0	0	no_url_candidate	0			0	0
-228778	The University of Texas at Austin	TX	Austin	first	utexas.edu	b138	0	0	0	0	0	9	no_url_candidate	0	https://utexas.simplesyllabus.com/api2/doc-html/e1wr3u3i9	utexas-history-samples	3	14
+228778	The University of Texas at Austin	TX	Austin	first	utexas.edu	b138	0	0	0	0	0	9	no_url_candidate	0	https://utexas.simplesyllabus.com/api2/doc-html/e1wr3u3i9	utexas-history-samples	7	43
 228787	The University of Texas at Dallas	TX	Richardson	first	utdallas.edu	b138	5	5	4	0	0	0	no_url_candidate	0	https://dox.utdallas.edu/syl106642	utdallas-history-samples	1	3
 228796	The University of Texas at El Paso	TX	El Paso	first	utep.edu	b138	6	0	0	3	3	0	no_url_candidate	0	https://digitalmeasures.utep.edu/ai/bjcartwright/schteach/HIST%201301%20-%20Cartwright%20-%20Syllabus%20-%20Fall%202024-1.pdf	utep-history-samples	1	1
 228802	The University of Texas at Tyler	TX	Tyler	first	uttyler.edu	b139	9	0	0	3	1	0	no_url_candidate	0	https://www.uttyler.edu/archive/syllabi/college-of-arts-and-sciences/history/fall-2025/fall25-hist1301-d001-d040-d070-matel.pdf	uttyler-history-samples	1	1
@@ -3248,7 +3248,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 228981	Texas Lutheran University	TX	Seguin	first	tlu.edu	b119	3	3	3	0	0	0	no_url_candidate	0	https://my.tlu.edu/ICS/icsfs/HIST131-01-02GracePostHarveySyllabF17.pdf?target=d80b814e-f2c4-4e88-92df-64dedb8a80b7	tlu-history-samples	1	2
 229018	The University of Texas Permian Basin	TX	Odessa	first	utpb.edu	b139	0	0	0	0	0	0	no_url_candidate	0			0	0
 229027	The University of Texas at San Antonio	TX	San Antonio	first	utsa.edu	b139	0	0	0	0	0	0	no_url_candidate	0			0	0
-229063	Texas Southern University	TX	Houston	first	tsu.edu	b120	0	0	0	0	0	42	no_url_candidate	0	https://tsu.simplesyllabus.com/api2/doc-html/omployg3h	tsu-history-samples	2	2
+229063	Texas Southern University	TX	Houston	first	tsu.edu	b120	0	0	0	0	0	42	no_url_candidate	0	https://tsu.simplesyllabus.com/api2/doc-html/omployg3h	tsu-history-samples	32	47
 229090	The University of Texas System Office	TX	Austin	no_row	utsystem.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 229115	Texas Tech University	TX	Lubbock	first	ttu.edu	b121	9	9	9	0	0	0	no_url_candidate	0	https://appserv.itts.ttu.edu/PACI/Pages/Courses/CourseSyllabus.aspx?636E756D=32333030&63707265666978=48495354&6964=523030353131393634&73656374=313632&7465726D=537072696E6720545455&79656172=32303136	ttu-history-samples	1	4
 229160	Texas Wesleyan University	TX	Fort Worth	first	txwes.edu	b122	1	1	0	1	0	0	no_url_candidate	0			0	0
@@ -4213,7 +4213,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 433387	Western Governors University	UT	Salt Lake City	no_row	wgu.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 433420	California Aeronautical University	CA	Bakersfield	no_row	calaero.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 433536	Herzing University-New Orleans	LA	Metairie	no_row	herzing.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-433660	Florida Gulf Coast University	FL	Fort Myers	first	fgcu.edu	b041	1	0	0	0	0	19	no_url_candidate	0	https://fgcu.simplesyllabus.com/api2/doc-html/6dn6lsqps	fgcu-history-samples	2	3
+433660	Florida Gulf Coast University	FL	Fort Myers	first	fgcu.edu	b041	1	0	0	0	0	19	no_url_candidate	0	https://fgcu.simplesyllabus.com/api2/doc-html/6dn6lsqps	fgcu-history-samples	17	24
 434016	Little Priest Tribal College	NE	Winnebago	no_row	littlepriest.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 434061	South Louisiana Community College	LA	Lafayette	no_row	solacc.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 434140	Pima Medical Institute-Chula Vista	CA	Chula Vista	no_row	pmi.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
@@ -4524,7 +4524,7 @@ unitid	institution	state	city	report	domains	batches	web	checked	readable	pdf_at
 447591	The College of Health Care Professions-Southwest Houston	TX	Houston	no_row	chcp.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 447607	UEI College-Chula Vista	CA	Chula Vista	no_row	uei.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 447616	UEI College-West Covina	CA	West Covina	no_row	uei.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
-447689	Georgia Gwinnett College	GA	Lawrenceville	first	ggc.edu	b047	0	0	0	0	0	126	no_url_candidate	0	https://ggc.simplesyllabus.com/api2/doc-html/o7aog4ikc	ggc-history-samples	4	7
+447689	Georgia Gwinnett College	GA	Lawrenceville	first	ggc.edu	b047	0	0	0	0	0	126	no_url_candidate	0	https://ggc.simplesyllabus.com/api2/doc-html/o7aog4ikc	ggc-history-samples	108	169
 447698	Phoenix Institute of Herbal Medicine & Acupuncture	AZ	Phoenix	no_row	pihma.edu		0	0	0	0	0	0	no_url_candidate	0			0	0
 447704	Tucson College of Beauty	AZ	Tucson	no_row	tucsoncollegeofbeauty.com		0	0	0	0	0	0	outside_edu	0			0	0
 447713	California Career College	CA	Canoga Park	no_row	californiacareercollege.edu		0	0	0	0	0	0	no_url_candidate	0			0	0

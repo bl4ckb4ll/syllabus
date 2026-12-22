@@ -42,7 +42,7 @@ export function coverage(paths, courses, books) {
   const targets = new Map(read('portals/targets').map(r => [r.slug,r.unitid]));
   const portal = groupBy(read('portals/sections').map(r => ({...r,unitid:targets.get(r.slug)})),'unitid');
   const campuses = read('campuses').concat(followup.flatMap(folder=>read('followup/'+folder+'/campuses')),
-    rows(expansion+'recovery/campuses.tsv'), rows(expansion+'portals/campuses.tsv'));
+    rows(expansion+'recovery/campuses.tsv'), rows(expansion+'portals/campuses.tsv'), rows(expansion+'batch/campuses.tsv'));
   const queue = groupBy(read('followup/queue'),'unitid');
   const attempts = new Map(read('followup/receipts').map(r=>[r.url,r]));
   const assigned = new Map(campuses.map(r => [r.unitid,r]));
