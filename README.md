@@ -2,6 +2,10 @@
 
 **[Browse the published History reading lists](https://bl4ckb4ll.github.io/syllabus/)** · [Compare two Boston University sections](https://bl4ckb4ll.github.io/syllabus/#degree-path/compare/bu-200-s19~bu-200-f19) · [Check school coverage](https://bl4ckb4ll.github.io/syllabus/#degree-path/coverage)
 
+[Compare liberal arts reading lists](reading-room/README.md#liberal-arts-syllabi) across 40 schools. See how much of the *Iliad* Reed assigned in 2017 and 2025, or compare two Texas sections of *Frankenstein* page by page. The [course and program lists](reading-room/web/data/arts-courses.tsv) connect [8,229 reading records](reading-room/web/data/arts-readings.tsv) to source documents. The [course guides](reading-room/web/data/syllabi.tsv) also compare student work and program requirements.
+
+[Regional studies](reading-room/README.md#regional-studies) covers 96 of those lists. Compare the pages of Sindbad assigned at UT Austin in 2020 and 2023, or check which Polish language courses counted toward Florida’s certificate in two different catalogs.
+
 ## What would I read at a particular college?
 
 | College | What you can read from the documented courses |

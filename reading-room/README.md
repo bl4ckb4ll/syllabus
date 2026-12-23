@@ -2,6 +2,68 @@
 
 The Reading Room opens a work at a place a student was assigned to read. The shelf starts with one text and one listening action. The book detail page holds the rest of the editions, recordings and lecture links. The browser can run the shelf with a static server. Reading and listening positions, notes and manual completion live in the browser.
 
+## Liberal arts syllabi
+
+Choose **Liberal arts** or open `#syllabi`. Try **Which books of the Iliad?** Reed’s [fall 2017 schedule](https://www.reed.edu/humanities/hum110/syllabus/2017-18/fall.html) spans all 24 books in four meetings. The [fall 2025 schedule](https://www.reed.edu/humanities/hum110/syllabus/2025-26/fall.html) assigns nine books in three meetings and supplies summaries for the rest. Select **Show all readings** to put those meetings back in context.
+
+Use **Compare with…** to hold one course while searching for another. Search for *Forefathers* to compare Mickiewicz at Michigan and Wisconsin, or *Between Shades of Gray* for two Amarillo College schedules. The shared-reading filter matches the printed author and title after normalizing case, punctuation and accents. It cannot identify translations or resolve variant names.
+
+### Reading lists, 23 December 2026
+
+The [599 lists](web/data/arts-courses.tsv) draw on 403 primary documents at 40 schools. The selector separates St. John’s Annapolis and Santa Fe from its college-wide program. They count as one school here. The two Rutgers campuses have distinct offerings and count separately. The lists include 590 course or seminar records and nine program lists. Some syllabi cover multiple sections. An individual course can span many dated entries.
+
+| Area | Lists | [Reading records](web/data/arts-readings.tsv) |
+| --- | ---: | ---: |
+| English, composition and literature | 340 | 2,388 |
+| Humanities, seminars and Great Books programs | 57 | 2,164 |
+| History | 106 | 1,527 |
+| Regional languages, literature and history | 96 | 2,150 |
+| Total | 599 | 8,229 |
+
+**Required or scheduled through 2026** keeps 6,523 records from 432 dated lists. It omits undated and inferred terms, lists spanning 2027, program lists, optional items and works that appear only as named materials. Some sections report an academic year only. The full index includes 1,313 required, 5,485 scheduled, 1,211 listed and 220 optional records. It contains 3,432 distinct title strings. Author spellings, translations, anthologies and titles vary.
+
+Use **Save matching rows as TSV** to export the filtered records with their sources. **Has a dumbphone edition** selects 254 records connected to 16 texts through [reviewed author and title pairs](web/data/arts-phone.tsv). The source page, translation and starting point are shown separately. The draft command has no recipient.
+
+This is a sample of publicly readable documents. Reed contributes 36 terms of HUM 110, starting in spring 2009. Texas A&M International contributes 170 English and History lists. There are 792 records for *The American Yawp* alone. A textbook and a dated portion of that book can each have a row. A reading line may group several companion pieces. Section counts, student exposure and full degree requirements are separate questions.
+
+Course pages, department descriptions and program lists differ in what they establish. The course table gives the document kind, scope, original URL and SHA-256 of the research copy. For PDFs a page fragment shares the document digest. Each reading joins by course ID and includes a page, heading, table row or date. Transcriptions use selected bibliographic fields, with some spelling and punctuation normalized. The source documents remain with their publishers. This editorial index uses public HTML and PDF review with local text and table extraction. It does not confer ICU capture, checked Ithon replay or canonical shelf admission. The History and Philosophy catalogs retain their own evidence and counts.
+
+### Regional studies
+
+Choose **Regional studies** under **Liberal arts** or open `#syllabi/regions`. **How much Sindbad?** shows two assignments from Husain Haddawy’s translation in fall 2020 and three shorter portions for one day in spring 2023. **Required to optional** follows the same article between two Rochester syllabi. **The Polish Peasant** compares Wisconsin’s page ranges. **Lithuania: Independent Again** compares one excerpt with a series of readings in two Washington courses.
+
+| Primary area | Lists added | Readings added | All lists | All readings |
+| --- | ---: | ---: | ---: | ---: |
+| Near Eastern | 23 | 507 | 28 | 695 |
+| Ukrainian | 16 | 378 | 19 | 468 |
+| Polish | 18 | 317 | 26 | 513 |
+| Lithuanian | 10 | 179 | 13 | 191 |
+| Baltic | 7 | 198 | 7 | 198 |
+| East European and Slavic | 1 | 41 | 3 | 85 |
+| Total | 75 | 1,620 | 96 | 2,150 |
+
+There are 83 US lists at 21 schools and 13 lists at the University of Warsaw in Poland. Country identifies the institution. UT Austin contributes 22 lists and Florida 14. The [area table](web/data/arts-regions.tsv) assigns each list once. It includes Rice’s Commonwealth course in East European and Slavic. Filtering to **Lithuanian** gives 4 US lists at Washington and 9 in Warsaw. The wider Baltic surveys stay separate. Of 198 Warsaw readings, 178 are listed, 15 optional and 5 required. The regional date and assignment filter retains 1,583 readings on 77 lists at 19 schools.
+
+**Compare requirements** opens [25 catalog records](web/data/arts-programs.tsv) at 15 schools. They describe 24 distinct programs and options, including six degrees or majors, four concentrations, ten minors, three certificates and one cluster. Compare Florida’s two certificate years to see how the Polish options changed. Published course or option codes match 36 regional lists. Check the year and any choice of topics. The other 60 lists have course evidence alone. Indiana Bloomington and Illinois Urbana-Champaign contribute catalog evidence only. Neither increases the school count.
+
+For an offline copy starting on this page, run `node reading-room/source/syllabus-edition.mjs Blackball-regional-studies.html --regional` from the repository root with a fresh filename. See [source selection and offline verification](source/regional/README.md).
+
+### Course guides
+
+Start with [Plato’s defense of Socrates](https://classics.mit.edu/Plato/apology.html). [Lamar State College Port Arthur](https://www2.lamarpa.edu/syllabus/Summer%20Sessions%202025/Bruno%20Julian/PHIL-1301-01%20-%20Introduction%20to%20Philosophy%20Syllabus.html) includes an essay on a favorite song. [UT Dallas](https://dox.utdallas.edu/syl154101) goes on to Foucault. [Texas A&M–San Antonio](https://apps.tamusa.edu/course-information/syllabi/Spring2026/Syllabus-PHIL-1301-%28Spring-2026%29.pdf) asks students to conduct and write up a Socratic conversation. Each class has its own evidence for PHIL 1301.
+
+**Search all** finds a teacher, place, book or assignment. **Compare two** puts any two sections side by side. The six subject comparisons cover philosophy, labor history, poetry, modern China, cultural anthropology and humanities core courses. The Grinnell course also appears in the history path as HIS 275-01, Fall 2021. It counts once here.
+
+**Degree paths** uses the UNC Greensboro [BA rules for humanities](https://catalog.uncg.edu/arts-sciences/liberal-and-professional-studies/liberal-and-interdisciplinary-studies-ba/liberal-and-interdisciplinary-studies-ba.pdf#page=4) and [social sciences](https://catalog.uncg.edu/arts-sciences/liberal-and-professional-studies/liberal-and-interdisciplinary-studies-ba/liberal-and-interdisciplinary-studies-ba.pdf#page=16). Each minimum 30-credit concentration has ten slots. Humanities combines 6 core credits, 12 distribution, 9 in one field and a 3-credit capstone. Social sciences combines 9 core and intermediate credits, 9 across departments, 9 more within one department and a 3-credit capstone. Blackball chose examples with literature and sociology emphases. The Fall 2026 sections span class years. Check prerequisites separately. In particular, SSC 350 follows SSC 300 and 301 and requires 12 hours in residence. Only a [catalog entry](https://catalog.uncg.edu/courses/ssc/) was established for SSC 301. That gap remains visible in the path and supplies no reading or assignment.
+
+### Course guide scope, 17 December 2026
+
+The [41 course records](web/data/syllabi.tsv) from 21 institutions comprise 21 course syllabi or equivalent course sites, 19 UNC Greensboro public summaries and one Westmont syllabus with proposed changes. They are a selection for comparing related assignments. Terms range from 2007 to 2026. Program links sometimes describe a different catalog year. A purchase list gives evidence about materials, not assigned pages. The questions and [reading exercises](web/data/syllabus-topics.tsv) are editorial. The [degree choices](web/data/syllabus-paths.tsv) refer to the same course IDs. The existing book comparison still operates on the separately documented work lists.
+
+The guides overlap the index at Reed HUM 110 in fall 2026 and Yale ENGL 310 in spring 2007. Do not add the two course counts. The guides are a manual review of published material. Each record gives the source, a location in it, and program evidence. Original documents stay with the publishers. Original-byte capture and checked extraction remain pending. These records do not add canonical assignments or imply complete reading lists.
+
+For a portable edition run `node reading-room/source/syllabus-edition.mjs Blackball-liberal-arts.html` from the repository root with a fresh output filename. The file includes the guide, data, typography and interactive comparisons. The contents and course records remain readable without scripts. Opening external texts and syllabi requires a connection. Run `node --test reading-room/source/check-syllabi.mjs` to check the references, search, selection and export.
+
 ## History degree paths
 
 [Open the History catalog](https://bl4ckb4ll.github.io/syllabus/) or [build this revision locally](source/pages/README.md). It includes the History catalog, comparison and coverage views. Reader accounts, notes, full texts and the optional study service stay outside this edition.
