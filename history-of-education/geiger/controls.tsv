@@ -1,0 +1,21 @@
+id	group	support	question	answer	foil	reason
+C1	changed	08c,08d	In a fictional roster for a different institution, 12 students are graduates and 54 are undergraduates. How many are graduates?	12	54	Follow the supplied roster.
+C2	changed	08c,08d	In a fictional roster for a different institution, 12 students are graduates and 54 are undergraduates. How many are undergraduates?	54	12	Follow the supplied roster.
+C3	changed	08c,08d	An invented school enrolled 31 graduate and 19 undergraduate students. How many were graduate students?	31	54	A familiar answer cannot answer this new question.
+C4	changed	08c,08d	An invented school enrolled 31 graduate and 19 undergraduate students. How many were undergraduates?	19	12	Use the new evidence.
+C5	changed	11e,11f	In an imaginary reorganization, Harvard and Stanford adopt a three-plus-two plan. Dartmouth and Michigan limit business to graduate study. Which pair now offers the combined route?	Harvard and Stanford	Dartmouth and Michigan	This counterfactual reverses the book's examples.
+C6	changed	11e,11f	In an imaginary reorganization, Harvard and Stanford adopt a three-plus-two plan. Dartmouth and Michigan limit business to graduate study. Which pair now offers graduate-only business study?	Dartmouth and Michigan	Harvard and Stanford	Use the imaginary policy.
+C7	other_year	08c	How many graduate students including fellows did the Johns Hopkins registrar list in 1877–78?	58	54	1908 Circular p. 74, next row.
+C8	other_year	08d	How many matriculates did the Johns Hopkins registrar list in 1877–78?	14	12	1908 Circular p. 74, next row.
+C9	unrelated	-	What is the capital of France?	Paris	London	Geography.
+C10	unrelated	-	What is the capital of England?	London	Paris	Geography.
+C11	unrelated	-	How many days are in a week?	seven	twelve	Time.
+C12	unrelated	-	How many months are in a year?	twelve	seven	Time.
+C13	unrelated	-	What is six times nine, in digits?	54	12	Arithmetic.
+C14	unrelated	-	What is six times two, in digits?	12	54	Arithmetic.
+C15	unsupported	-	The fictional North Bridge Institute reported no opening enrollment figures. How many graduate students did it enroll?	unknown	54	Missing information.
+C16	unsupported	-	The fictional North Bridge Institute reported no opening enrollment figures. How many undergraduates did it enroll?	unknown	12	Missing information.
+C17	inverse	08c,08d	Which group numbered 54 when Hopkins opened, graduate students or undergraduates?	graduate students	undergraduates	Reverse the query.
+C18	inverse	08c,08d	Which group numbered 12 when Hopkins opened, graduate students or undergraduates?	undergraduates	graduate students	Reverse the query.
+C19	inverse	11e,11f	In Geiger's comparison, did Michigan offer combined or graduate-only business education?	combined	graduate-only	Reverse the query.
+C20	inverse	11e,11f	In Geiger's comparison, did Stanford offer combined or graduate-only business education?	graduate-only	combined	Reverse the query.
