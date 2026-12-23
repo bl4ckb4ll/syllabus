@@ -10,23 +10,43 @@ Use **Compare with…** to hold one course while searching for another. Search f
 
 ### Reading lists, 23 December 2026
 
-The [524 lists](web/data/arts-courses.tsv) draw on 330 documents at 29 schools. The selector separates St. John’s Annapolis and Santa Fe from its college-wide program. They count as one school here. The two Rutgers campuses have distinct offerings and count separately. The lists include 515 course or seminar records and nine program lists. Some syllabi cover multiple sections. An individual course can span many dated entries.
+The [599 lists](web/data/arts-courses.tsv) draw on 403 primary documents at 40 schools. The selector separates St. John’s Annapolis and Santa Fe from its college-wide program. They count as one school here. The two Rutgers campuses have distinct offerings and count separately. The lists include 590 course or seminar records and nine program lists. Some syllabi cover multiple sections. An individual course can span many dated entries.
 
 | Area | Lists | [Reading records](web/data/arts-readings.tsv) |
 | --- | ---: | ---: |
 | English, composition and literature | 340 | 2,388 |
 | Humanities, seminars and Great Books programs | 57 | 2,164 |
 | History | 106 | 1,527 |
-| Regional languages, literature and history | 21 | 530 |
-| Total | 524 | 6,609 |
+| Regional languages, literature and history | 96 | 2,150 |
+| Total | 599 | 8,229 |
 
-**Required or scheduled through 2026** keeps 5,332 records from 374 dated lists. It omits two undated courses, the four spring 2027 Santa Fe schedules, the program lists, optional items and works that appear only as named materials. Some sections report an academic year only. The full index includes 866 required, 4,665 scheduled, 962 listed and 116 optional records. It contains 2,604 distinct title strings. Author spellings, translations, anthologies and titles vary.
+**Required or scheduled through 2026** keeps 6,523 records from 432 dated lists. It omits undated and inferred terms, lists spanning 2027, program lists, optional items and works that appear only as named materials. Some sections report an academic year only. The full index includes 1,313 required, 5,485 scheduled, 1,211 listed and 220 optional records. It contains 3,432 distinct title strings. Author spellings, translations, anthologies and titles vary.
 
-Use **Save matching rows as TSV** to export the filtered records with their sources. **Has a dumbphone edition** selects 253 records connected to 16 texts through [reviewed author and title pairs](web/data/arts-phone.tsv). The source page, translation and starting point are shown separately. The draft command has no recipient.
+Use **Save matching rows as TSV** to export the filtered records with their sources. **Has a dumbphone edition** selects 254 records connected to 16 texts through [reviewed author and title pairs](web/data/arts-phone.tsv). The source page, translation and starting point are shown separately. The draft command has no recipient.
 
 This is a sample of publicly readable documents. Reed contributes 36 terms of HUM 110, starting in spring 2009. Texas A&M International contributes 170 English and History lists. There are 792 records for *The American Yawp* alone. A textbook and a dated portion of that book can each have a row. A reading line may group several companion pieces. Section counts, student exposure and full degree requirements are separate questions.
 
 Course pages, department descriptions and program lists differ in what they establish. The course table gives the document kind, scope, original URL and SHA-256 of the research copy. For PDFs a page fragment shares the document digest. Each reading joins by course ID and includes a page, heading, table row or date. Transcriptions use selected bibliographic fields, with some spelling and punctuation normalized. The source documents remain with their publishers. This editorial index uses public HTML and PDF review with local text and table extraction. It does not confer ICU capture, checked Ithon replay or canonical shelf admission. The History and Philosophy catalogs retain their own evidence and counts.
+
+### Regional studies
+
+Choose **Regional studies** under **Liberal arts** or open `#syllabi/regions`. **How much Sindbad?** shows two assignments from Husain Haddawy’s translation in fall 2020 and three shorter portions for one day in spring 2023. **Required to optional** follows the same article between two Rochester syllabi. **The Polish Peasant** compares Wisconsin’s page ranges. **Lithuania: Independent Again** compares one excerpt with a series of readings in two Washington courses.
+
+| Primary area | Lists added | Readings added | All lists | All readings |
+| --- | ---: | ---: | ---: | ---: |
+| Near Eastern | 23 | 507 | 28 | 695 |
+| Ukrainian | 16 | 378 | 19 | 468 |
+| Polish | 18 | 317 | 26 | 513 |
+| Lithuanian | 10 | 179 | 13 | 191 |
+| Baltic | 7 | 198 | 7 | 198 |
+| East European and Slavic | 1 | 41 | 3 | 85 |
+| Total | 75 | 1,620 | 96 | 2,150 |
+
+There are 83 US lists at 21 schools and 13 lists at the University of Warsaw in Poland. Country identifies the institution. UT Austin contributes 22 lists and Florida 14. The [area table](web/data/arts-regions.tsv) assigns each list once. It includes Rice’s Commonwealth course in East European and Slavic. Filtering to **Lithuanian** gives 4 US lists at Washington and 9 in Warsaw. The wider Baltic surveys stay separate. Of 198 Warsaw readings, 178 are listed, 15 optional and 5 required. The regional date and assignment filter retains 1,583 readings on 77 lists at 19 schools.
+
+**Compare requirements** opens [25 catalog records](web/data/arts-programs.tsv) at 15 schools. They describe 24 distinct programs and options, including six degrees or majors, four concentrations, ten minors, three certificates and one cluster. Compare Florida’s two certificate years to see how the Polish options changed. Published course or option codes match 36 regional lists. Check the year and any choice of topics. The other 60 lists have course evidence alone. Indiana Bloomington and Illinois Urbana-Champaign contribute catalog evidence only. Neither increases the school count.
+
+For an offline copy starting on this page, run `node reading-room/source/syllabus-edition.mjs Blackball-regional-studies.html --regional` from the repository root with a fresh filename. See [source selection and offline verification](source/regional/README.md).
 
 ### Course guides
 

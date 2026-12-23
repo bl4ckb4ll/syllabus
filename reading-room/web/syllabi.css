@@ -134,3 +134,15 @@
  .sg-intro {font-size:1rem}
 }
 @media print { .la-tools, .la-actions,.la-form,.la-examples {display:none} }
+
+.la-programs {margin-top:18px; border-block:1px solid var(--border); padding:6px 0}
+.la-programs .sg-grid {margin-bottom:18px}
+.la-programs section,.la-program {min-width:0}
+.la-program h3 {font:400 1.8rem/1.1 var(--serif);margin:6px 0}
+.la-program p {margin:9px 0;max-width:74ch}
+.la-program li {margin:7px 0 7px 18px}
+.la-form.la-regions {grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:-12px}
+@media (max-width:700px) {
+  .la-form.la-regions label {grid-column:auto}
+  .la-programs select {font-size:1rem}
+}

@@ -1,6 +1,11 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
-import {edition,loadGuide,verifyGuide} from './syllabus-edition.mjs';
+import {edition,loadCaptures,loadGuide,verifyGuide,verifyRegions} from './syllabus-edition.mjs';
+import {verifyCache} from './regional/verify-cache.mjs';
+import {mkdtempSync,writeFileSync,rmSync} from 'node:fs';
+import {join} from 'node:path';
+import {tmpdir} from 'node:os';
+import {createHash} from 'node:crypto';
 import guide from '../web/syllabi.js';
 import {Script} from 'node:vm';
 
@@ -105,4 +110,90 @@ test('Reject missing locators, orphan or repeated rows, source conflicts and pro
   assert.throws(()=>verifyGuide(badRow({course:'sjc-list-senior',status:'required'})),/Program list/);
   assert.throws(()=>verifyGuide({...data,'arts-courses':lists.map(c=>c.id==='sf-freshman-26'?{...c,sha256:'0'.repeat(64)}:c)}),/Conflicting digests/);
   assert.throws(()=>verifyGuide({...data,'arts-courses':lists.map(c=>c.id==='sf-freshman-26'?{...c,source:'javascript:alert(1)'}:c)}),/HTTPS/);
+});
+
+test('Regional coverage counts list evidence separately from catalog-only schools and broader surveys',()=>{
+  const {entries,programs}=guide.collection(loadGuide());
+  const regional=entries.filter(c=>c.region);
+  const counts=(lists,filter={})=>{
+    const hits=guide.filterLists(lists,filter);
+    return [hits.length,hits.flatMap(h=>h.items).length,new Set(hits.map(h=>h.c.institution)).size];
+  };
+  assert.deepEqual(counts(regional.filter(c=>c.region.batch==='earlier')),[21,530,9]);
+  assert.deepEqual(counts(regional.filter(c=>c.region.batch==='expansion')),[75,1620,17]);
+  assert.deepEqual(counts(regional),[96,2150,22]);
+  assert.deepEqual(counts(regional,{country:'US'}),[83,1952,21]);
+  assert.deepEqual(counts(regional,{area:'Lithuanian'}),[13,191,2]);
+  assert.deepEqual(counts(regional,{area:'Baltic'}),[7,198,2]);
+  assert.deepEqual(counts(regional,{assigned:true}),[77,1583,19]);
+  assert.equal(programs.length,25);
+  assert.equal(new Set(programs.map(p=>[p.institution,p.program,p.credential].join('\t'))).size,24);
+  assert.equal(regional.filter(c=>c.programs.length).length,36);
+  assert.equal(regional.some(c=>c.institution==='Indiana University Bloomington'),false);
+  assert.equal(programs.find(p=>p.institution==='Indiana University Bloomington').ids.length,0);
+});
+
+test('Translations, dates, changes in status and sample assignments remain distinguishable',()=>{
+  const {index}=guide.collection(loadGuide());
+  const items=(course,query)=>guide.filterLists([index.get(course)],{query})[0].items;
+  const sindbad=items('reg-utaustin-nights-f20','Sindbad');
+  assert.deepEqual(sindbad.map(r=>r.locator),['PDF p. 4 · 10/20','PDF p. 5 · 10/22']);
+  const [later]=items('reg-utaustin-nights-s23','Sindbad');
+  assert.equal(later.author,'Husain Haddawy (trans.)');
+  assert.equal(later.portion,'Norton, pp. 303-316, 323-332, 343-49 · Sindbad');
+  assert.deepEqual(['f22','f25'].map(t=>items('reg-rochester-psc108-'+t,'Leaning on Legionnaires')[0].status),['required','optional']);
+  const [poem]=items('reg-warsaw-ba2hl-1','Metai');
+  assert.equal(poem.title,'Pory roku – Metai');
+  assert.match(poem.portion,/Ławrynowicz/);
+  assert.equal(poem.status,'listed');
+  const samples=items('reg-columbia-ukrn2101-f20','Sample plan');
+  assert.ok(samples.length && samples.every(r=>r.status==='listed'));
+  assert.equal(guide.filterLists([index.get('reg-uf-plt3930-s16'),index.get('reg-warsaw-ba1mbl')],{assigned:true}).length,0);
+});
+
+test('A catalog can change elective options and cannot silently confer program status across schools',()=>{
+  const data=loadGuide(), {index}=guide.collection(data);
+  assert.equal(index.get('reg-fsu-his4930-s11').programs.length,0);
+  assert.deepEqual(index.get('reg-uf-pol1130-f14').programs.map(p=>p.year).sort(),['2014–15','2026–27']);
+  assert.deepEqual(index.get('reg-uf-pol2200-f14').programs.map(p=>p.year),['2014–15']);
+  const captures=loadCaptures();
+  data['arts-programs'][0].courses='reg-fsu-his4930-s11';
+  assert.throws(()=>verifyRegions(data,captures),/Catalog and list do not match/);
+});
+
+test('Reject incomplete regional provenance and duplicate list classifications',()=>{
+  const data=loadGuide(), captures=loadCaptures(), regions=data['arts-regions'];
+  const companion=regions.find(r=>r.course==='reg-umass-forlangc111uk-f26');
+  assert.ok(companion.companion && companion.caption.includes('Assignment List'));
+  const {entries}=guide.collection(data);
+  const assignments=entries.flatMap(c=>c.items.filter(r=>r.evidence_url!==c.source));
+  assert.equal(assignments.length,60);
+  for (const c of entries.filter(c=>c.id.startsWith('reg-umass-forlangc'))) {
+    for (const item of c.items) {
+      const onPDF=item.locator.includes('Assignment ') && item.locator.includes('PDF');
+      assert.equal(item.evidence_url,onPDF?c.region.companion:c.source);
+      assert.equal(item.evidence_sha256,onPDF?c.region.companion_sha256:c.sha256);
+    }
+  }
+  assert.ok(assignments.some(r=>r.course==='reg-uw-scand454-a08' && r.status==='optional'));
+  assert.throws(()=>verifyRegions(data,captures.filter(c=>c.url!==companion.companion)),/Missing or changed capture/);
+  assert.throws(()=>verifyRegions(data,[{...captures[0],id:'0'.repeat(20)},...captures.slice(1)]),/Wrong URL key/);
+  assert.throws(()=>verifyRegions({...data,'arts-regions':[...regions,regions[0]]},captures),/duplicate regional list/);
+  companion.companion_sha256='0'.repeat(64);
+  assert.throws(()=>verifyRegions(data,captures),/Missing or changed capture/);
+});
+
+test('Offline cache verification detects missing, truncated and same-length substituted bodies',()=>{
+  const directory=mkdtempSync(join(tmpdir(),'regional-'));
+  const id='a'.repeat(20), target=join(directory,id);
+  const captures=[{id,bytes:'3',sha256:createHash('sha256').update('abc').digest('hex')}];
+  try {
+    assert.throws(()=>verifyCache(directory,captures),/ENOENT/);
+    writeFileSync(target,'abc');
+    assert.deepEqual(verifyCache(directory,captures),{documents:1,bytes:3});
+    writeFileSync(target,'ab');
+    assert.throws(()=>verifyCache(directory,captures),/Length changed/);
+    writeFileSync(target,'abd');
+    assert.throws(()=>verifyCache(directory,captures),/Digest changed/);
+  } finally { rmSync(directory,{recursive:true,force:true}); }
 });

@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 import {readFileSync, writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
@@ -6,8 +7,8 @@ import guide from '../web/syllabi.js';
 
 const read = name => readFileSync(new URL('../web/' + name, import.meta.url));
 const text = name => read(name).toString('utf8');
-function table(name) {
-  const [header,...lines] = text('data/' + name + '.tsv').replace(/[\r\n]+$/,'').split(/\r?\n/);
+function table(name,source=text('data/' + name + '.tsv')) {
+  const [header,...lines] = source.replace(/[\r\n]+$/,'').split(/\r?\n/);
   const keys = header.split('\t');
   return lines.map((line,i) => {
     const values = line.split('\t');
@@ -18,6 +19,65 @@ function table(name) {
 export function loadGuide() {
   return Object.fromEntries(['syllabi','syllabus-topics','syllabus-paths',...guide.listNames].map(name=>[name,table(name)]));
 }
+export function loadCaptures() {
+  return table('regional captures',readFileSync(new URL('./regional/captures.tsv',import.meta.url),'utf8'));
+}
+
+// The regional subset includes both earlier lists and the new capture ledger.
+// Only direct course references authorize links between a catalog and a list.
+export function verifyRegions(data, captures) {
+  const courses=new Map(data['arts-courses'].map(c=>[c.id,c]));
+  const sources=new Map(), regions=new Map(), used=new Set(), snapshots=new Set();
+  for (const row of captures) {
+    assert.equal(new URL(row.url).protocol,'https:','Capture must use HTTPS');
+    assert.equal(row.id,createHash('sha256').update(row.url).digest('hex').slice(0,20),'Wrong URL key');
+    assert(!sources.has(row.url),'Repeated capture');
+    assert.match(row.sha256,/^[0-9a-f]{64}$/);
+    assert.match(row.text_sha256,/^[0-9a-f]{64}$/);
+    assert.match(row.format,/^(PDF|HTML)$/);
+    assert.match(row.date,/^\d{4}-\d{2}-\d{2}$/);
+    assert(Number.isInteger(+row.bytes) && +row.bytes>0 && +row.bytes<=10000000,'Capture size');
+    sources.set(row.url,row.sha256);
+  }
+  function verifySource(url,sha) {
+    const base=url.split('#')[0];
+    assert(sources.has(base) && sources.get(base)===sha,'Missing or changed capture '+base);
+    used.add(base);
+  }
+  for (const r of data['arts-regions']) {
+    const c=courses.get(r.course);
+    assert(c && !regions.has(c.id),'Unknown or duplicate regional list '+r.course);
+    assert(['Near Eastern','Polish','Lithuanian','Ukrainian','Baltic','East European and Slavic'].includes(r.area),'Unknown area');
+    assert(['US','PL'].includes(r.country),'Unknown country');
+    assert(['earlier','expansion'].includes(r.batch),'Unknown batch');
+    if (r.batch==='expansion') verifySource(c.source,c.sha256);
+    if (r.companion || r.caption || r.companion_sha256 || r.companion_locator) {
+      assert(r.caption && r.companion!==c.source,'Missing companion description or redundant source');
+      verifySource(r.companion,r.companion_sha256);
+      if (r.companion_locator) assert(data['arts-readings'].some(row=>row.course===c.id &&
+        row.locator.startsWith(r.companion_locator+' ')),'Unmatched companion locator');
+    }
+    regions.set(c.id,r);
+  }
+  for (const p of data['arts-programs']) {
+    for (const key of ['institution','area','credential','program','requirements','locator']) assert(p[key].trim(),'Missing '+key);
+    assert(['US','PL'].includes(p.country),'Unknown catalog country');
+    const identity=[p.institution,p.credential,p.program,p.year].join('\t');
+    assert(!snapshots.has(identity),'Repeated catalog year');
+    snapshots.add(identity);
+    verifySource(p.source,p.sha256);
+    const links=p.courses?p.courses.split(','):[];
+    assert.equal(new Set(links).size,links.length,'Duplicate catalog link');
+    for (const id of links) {
+      const r=regions.get(id), c=courses.get(id);
+      assert(r && c.institution===p.institution && r.country===p.country &&
+        p.area.split(' / ').includes(r.area),'Catalog and list do not match '+id);
+      assert(c.source!==p.source,'Catalog used as syllabus');
+    }
+  }
+  assert.equal(used.size,sources.size,'Unreferenced capture');
+}
+
 export function verifyLists(data) {
   const lists=data['arts-courses'], readings=data['arts-readings'];
   const courses=new Set(), documents=new Map(), unique=new Set(), labels=new Set();
@@ -57,6 +117,7 @@ export function verifyLists(data) {
     assert(readers.has(p.reader) && seenBooks.has(book) && !links.has(book),'Check reader link '+book);
     links.add(book);
   }
+  verifyRegions(data,loadCaptures());
   const {index}=guide.collection(data);
   for (const [,,,left,right,query] of guide.examples) {
     assert(left!==right && index.has(left) && index.has(right),'Missing example');
@@ -115,7 +176,7 @@ export function verifyGuide(data) {
 
 // The file opens locally, with no application server. Without scripting, the
 // entire guide and its source links remain in the document in reading order.
-export function edition(data) {
+export function edition(data,regional=false) {
   const articles = verifyGuide(data);
   const assets = ['instrument','dmsans'];
   const licenses = assets.map(name=>text('assets/'+name+'-license.txt')).join('\n');
@@ -145,7 +206,7 @@ let routeToken=0;
 function render(){
   if (location.hash === '#content' && routeToken) return;
   const [,page,left,right]=location.hash.slice(1).split('/');
-  syllabusGuide.show(page,left,right,++routeToken,edition);
+  syllabusGuide.show(page||${regional?"'regions'":"'lists'"},left,right,++routeToken,edition);
   window.scrollTo(0,0);
   if (routeToken>1) content.focus({preventScroll:true});
 }
@@ -157,5 +218,5 @@ render();
 if (process.argv[1] && resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
   const target=process.argv[2];
   if (!target?.endsWith('.html')) throw Error('Supply an output .html filename');
-  writeFileSync(target,edition(loadGuide()),{flag:'wx'});
+  writeFileSync(target,edition(loadGuide(),process.argv[3]==='--regional'),{flag:'wx'});
 }
