@@ -1,6 +1,8 @@
 # syllabus
 
-[Liberal arts syllabi](reading-room/README.md#liberal-arts-syllabi) compares what instructors ask students to do with a book. Follow Plato’s *Apology* through three Texas classrooms, look at the Homestead strike in two labor history courses, or compare two concentrations in the same BA. [Course records and primary sources](reading-room/web/data/syllabi.tsv)
+**[Browse the published History reading lists](https://bl4ckb4ll.github.io/syllabus/)** · [Compare two Boston University sections](https://bl4ckb4ll.github.io/syllabus/#degree-path/compare/bu-200-s19~bu-200-f19) · [Check school coverage](https://bl4ckb4ll.github.io/syllabus/#degree-path/coverage)
+
+[Compare liberal arts reading lists](reading-room/README.md#liberal-arts-syllabi) across 29 schools. See how much of the *Iliad* Reed assigned in 2017 and 2025, or compare two Texas sections of *Frankenstein* page by page. The [course and program lists](reading-room/web/data/arts-courses.tsv) connect [6,609 reading records](reading-room/web/data/arts-readings.tsv) to source documents. The [course guides](reading-room/web/data/syllabi.tsv) also compare student work and program requirements.
 
 ## What would I read at a particular college?
 
@@ -19,7 +21,9 @@ The repository is a bookshelf. Canonical books, papers, and other assigned readi
 
 `where would I read this and who would I read it with/` is a provenance and navigation view. Institutions, departments, courses, instructors, and terms point back to those canonical entries with symbolic links instead of duplicated files.
 
-[History majors and their books](planning/2026-11-28-history-majors/README.md) pairs public syllabi with degree requirements at ten institutions. Start with the course-by-course reading lists for Grinnell, Florida State, and Miami University.
+[History majors and their books](planning/2026-12-21-history/batch/README.md) documents degree rules at 286 of 1,199 US reporting units with positive completions and explicit assignments or schedules at 172. The wider reading collection covers 198 schools. Compare sections, browse 11 example paths and check the [national index](reading-room/web/data/history-index.tsv).
+
+[Philosophy assignments and major requirements](reading-room/source/philosophy/README.md) connects the reviewed syllabi to reading access and separates course assignments from catalog evidence.
 
 ## First corpus: philosophy at Florida State University
 

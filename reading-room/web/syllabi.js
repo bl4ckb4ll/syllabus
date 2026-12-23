@@ -4,7 +4,7 @@
 const syllabusGuide = (() => {
   const html = value => String(value).replace(/[&<>"']/g, c =>
     ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
-  const source = (url, label) => !/^https:\/\//.test(url) ? html(label) : `<a target="_blank" rel="noopener noreferrer" href="${html(url)}">${html(label)} ↗</a>`;
+  const source = (url, label) => !/^https:\/\//.test(url) ? html(label) : `<a target="_blank" rel="noopener noreferrer" href="${html(url)}">${html(label)} ↗︎</a>`;
   const jump = (route, label) => `<a href="#syllabi/${html(route)}">${html(label)}</a>`;
   const fields = [['example','In this section'], ['readings','Reading & materials'], ['work','Student work'],
     ['role','Place in the program'], ['question','A question from Blackball']];
@@ -93,21 +93,243 @@ const syllabusGuide = (() => {
 
   const unavailable = () => `<p>Choose two different courses. ${jump('all','Browse all syllabi')}</p>`;
   function mast(rows) {
-    return `<div class="sg-head"><h1>Liberal arts syllabi</h1><p>${rows.length} course records · ${new Set(rows.map(r=>r.institution)).size} institutions</p></div>`;
+    return `<div class="sg-head"><h1>Liberal arts syllabi</h1><p>${rows.length} course guides · ${new Set(rows.map(r=>r.institution)).size} institutions</p></div>`;
   }
 
   function scope(rows) {
     const count = kind => rows.filter(r => r.kind === kind).length;
-    return `<aside class="sg-scope"><b>About the selection</b>
+    return `<aside class="sg-scope"><b>About the course guides</b>
       <p>Blackball reviewed ${count('syllabus')} course syllabi, ${count('summary')} public syllabus summaries and ${count('proposal')} annotated proposal. Each example belongs to its listed term. Program rules can change. The links give the source for each claim.</p>
-      <p>The reading lists are selections. “Try it” and the questions are Blackball’s own. A syllabus describes planned work. It cannot tell us what students finished or what a degree did for their income.</p></aside>`;
+      <p>These course guides contain selections. “Try it” and the questions are Blackball’s own. A syllabus describes planned work. It cannot tell us what students finished or what a degree did for their income.</p></aside>`;
   }
 
   function portableGuide(data) {
     const topics = data['syllabus-topics'];
     return `<div class="sg" id="contents">${mast(data.syllabi)}
-      <nav class="sg-menu" aria-label="Contents">${topics.map(t=>jump(t.id,t.subject)).join('')}</nav>
-      ${topics.map(t=>topicPage(t,data,true)).join('')}${scope(data.syllabi)}</div>`;
+      <nav class="sg-menu" aria-label="Contents">${jump("lists","Reading lists")}${topics.map(t=>jump(t.id,t.subject)).join('')}</nav>
+      ${topics.map(t=>topicPage(t,data,true)).join('')}${scope(data.syllabi)}${printableLists(data)}</div>`;
+  }
+
+  const listNames=['arts-courses','arts-readings','arts-phone','phone-works'];
+  const examples=[
+    ['Reed College','Which books of the Iliad?','Fall 2017 and fall 2025','reed-fall-2017','reed-fall-2025','Iliad'],
+    ['Texas A&M International','Frankenstein by the page','Two sections of ENGL 2323','eng-tx-2026-spring-27472','eng-tx-2026-fall-18913','Frankenstein'],
+    ['UT Austin','Ukraine through two syllabi','Forms of Dissent in 2016 and 2018','reg-utaustin-cl305-s16','reg-utaustin-cl305-s18',''],
+    ['St. John’s College','When does Plato enter?','Annapolis and Santa Fe, fall 2026','sjc-freshman-26','sf-freshman-26','Plato']
+  ];
+  const folded=value=>value.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const lookupKey=r=>r.author+'\t'+r.title;
+  const bothKey=r=>r.author && folded(r.author)+'\t'+folded(r.title);
+  const byList = new WeakMap();
+  function collection(data) {
+    if (byList.has(data)) return byList.get(data);
+    const phoneBooks=new Map(data['phone-works'].map(b=>[b.id,b]));
+    const phone=new Map(data['arts-phone'].map(p=>[lookupKey(p),phoneBooks.get(p.reader)]));
+    const entries=data['arts-courses'].map(c=>({...c,items:[],
+      search:folded([c.institution,c.subject,c.code,c.title,c.term,c.instructor,c.kind].join(' '))}));
+    const index=new Map(entries.map(c=>[c.id,c]));
+    for (const row of data['arts-readings']) {
+      index.get(row.course).items.push({...row,phone:phone.get(lookupKey(row)),
+        search:folded([row.author,row.title,row.portion,row.locator].join(' '))});
+    }
+    const built={entries,index,phone};
+    byList.set(data,built);
+    return built;
+  }
+
+  function filterLists(entries,{query='',school='',subject='',status='',mobile=false,assigned=false}={}) {
+    const terms=folded(query).split(' ').filter(Boolean);
+    const found=[];
+    for (const c of entries) {
+      if (school && c.institution!==school || subject && c.subject!==subject) continue;
+      if (assigned && (!c.term || c.term==='Spring 2027' || c.kind==='program list')) continue;
+      const need=terms.filter(word=>!c.search.includes(word));
+      const items=c.items.filter(r=>(!mobile || r.phone) && (!status || r.status===status)
+        && (!assigned || r.status==='required' || r.status==='scheduled')
+        && need.every(word=>r.search.includes(word)));
+      if (items.length) found.push({c,items});
+    }
+    return found;
+  }
+
+  const countLabel=(n,s)=>n.toLocaleString('en-US')+' '+s+(n===1?'':'s');
+  const artsRoute=(id,other)=>'lists/'+id+(other?'/'+other:'');
+  const entryLabel=c=>[c.institution,c.code,c.title,c.term,c.instructor].filter(Boolean).join(' · ');
+  const listPair=(one,two)=>jump(artsRoute(one,two),'Compare these lists');
+  const badge=status=>'<span class="la-badge la-'+status+'">'+html(status)+'</span>';
+  const listFilters={query:'',school:'',subject:'',status:'',mobile:false,assigned:false};
+  let pinned='',limit=18;
+  function listIndex(entries) {
+    const selectField=(key,title,values)=>`<label>${title}<select id="la-${key}"><option value="">All ${title.toLowerCase()}</option>
+      ${values.map(v=>`<option value="${html(v)}">${html(v)}</option>`).join('')}</select></label>`;
+    const options=k=>[...new Set(entries.map(c=>c[k]))].sort();
+    return `<section class="la-index">
+      <h2>What would I read?</h2>
+      <p class="sg-intro">Search a book or an instructor, then compare the pages assigned. Each date or portion counts separately.</p>
+      <div class="la-form"><label>Book, author, instructor or course
+        <input id="la-query" type="search" placeholder="Try Frankenstein, Zhadan or HUM 110"></label>
+        ${selectField('school','Schools',options('institution'))}
+        ${selectField('subject','Subjects',options('subject'))}
+        ${selectField('status','Labels',['required','scheduled','listed','optional'])}
+      </div>
+      <div class="la-tools"><label><input type="checkbox" id="la-assigned"> Required or scheduled through 2026</label>
+        <label><input type="checkbox" id="la-mobile"> Has a dumbphone edition</label>
+        <button id="la-reset" class="linkbutton">Clear filters</button>
+        <details><summary>How to read the labels</summary>
+        <p>Required means the source specifies a required text. Scheduled means a reading is assigned for a meeting or described as planned. Listed means the school names the work without establishing a requirement. Optional includes recommendations and electives.</p>
+        <p>A required textbook can also appear as dated excerpts. Lists are partial. Counts describe the records here and say nothing about enrollment or completion. The date filter leaves out undated courses, general program lists and the spring 2027 schedule. The course guides have a separate search.</p></details></div>
+      <div id="la-pinned"></div>
+      <div id="la-examples" class="la-examples">${examples.map(([school,heading,sub,a,b])=>
+        `<a href="#syllabi/${artsRoute(a,b)}"><span class="sg-code">${html(school)}</span><strong>${html(heading)}</strong><span>${html(sub)}</span></a>`).join('')}</div>
+      <div class="la-tally"><p id="la-count" role="status"></p><button class="linkbutton" id="la-export">Save matching rows as TSV</button></div>
+      <div id="la-results"></div>
+      <button id="la-more" class="btn" hidden>Show more lists</button>
+    </section>`;
+  }
+
+  function saveMatches(found) {
+    const keys=['id','institution','subject','code','title','term','instructor','kind','scope'];
+    const table=[[...keys,'status','author','reading','portion','locator','source','sha256','reader']];
+    for (const {c,items} of found) for (const r of items) {
+      table.push([...keys.map(k=>c[k]),r.status,r.author,r.title,r.portion,r.locator,c.source,c.sha256,r.phone?.id||'']);
+    }
+    const tsv=table.map(line=>line.map(v=>/^[=+@-]/.test(v)?"'"+v:v).join('\t')).join('\n')+'\n';
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(new Blob([tsv],{type:'text/tab-separated-values;charset=utf-8'}));
+    a.download='Blackball-readings.tsv';
+    a.click();
+    setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+  }
+
+  function bindIndex({entries,index}) {
+    const control=key=>document.getElementById('la-'+key);
+    let found;
+    function results() {
+      const first=index.get(pinned);
+      control('pinned').innerHTML=first?`<div class="la-notice">Compare with <b>${html(entryLabel(first))}</b> <button class="linkbutton" data-pin="">Remove</button></div>`:'';
+      control('examples').hidden=!!first || Object.values(listFilters).some(Boolean);
+      control('count').textContent=countLabel(found.reduce((n,h)=>n+h.items.length,0),'reading record')+' in '+countLabel(found.length,'list');
+      control('export').disabled=!found.length;
+      control('results').innerHTML=found.length ? found.slice(0,limit).map(({c,items})=>{
+        const sample=items[0], title=sample.title+(sample.portion?' · '+sample.portion:'');
+        return `<article class="la-hit"><div>
+          <span class="sg-code">${html(c.institution)} · ${html(c.term||(c.kind==="program list"?"Program list":"Term not stated"))}</span>
+          <h3>${jump(artsRoute(c.id),[c.code,c.title].filter(Boolean).join(' · '))}</h3>
+          <p class="sg-by">${html([c.subject,c.instructor,c.kind].filter(Boolean).join(' · '))}</p>
+          <p>${badge(sample.status)} ${html(sample.author?sample.author+' · ':'')}${html(title)}</p></div>
+          <div class="la-actions">${jump(artsRoute(c.id),items.length===c.items.length?countLabel(items.length,'record'):items.length+' of '+c.items.length+' match')}
+          ${first && first.id!==c.id ? listPair(first.id,c.id)
+            : `<button class="linkbutton" data-pin="${first?'':c.id}">${first?'Remove selection':'Compare with…'}</button>`}</div></article>`;
+      }).join(''):'<p class="sg-note">No matching records. Try a shorter title or clear a filter.</p>';
+      control('more').hidden=limit>=found.length;
+    }
+    function update(){
+      for (const key of Object.keys(listFilters)) listFilters[key]=typeof listFilters[key]==='boolean'?control(key).checked:control(key).value;
+      limit=18;
+      found=filterLists(entries,listFilters);
+      results();
+    }
+    function bind(){
+      for (const [key,value] of Object.entries(listFilters)) {
+        control(key)[typeof listFilters[key]==='boolean'?'checked':'value']=value;
+        control(key).oninput=update;
+      }
+      update();
+    }
+    control('reset').onclick=()=>{
+      Object.assign(listFilters,{query:'',school:'',subject:'',status:'',mobile:false,assigned:false});
+      bind();
+    };
+    control('more').onclick=()=>{limit+=30; results();};
+    control('export').onclick=()=>saveMatches(found);
+    document.querySelector('.la-index').onclick=event=>{
+      const button=event.target.closest('[data-pin]');
+      if (button) {pinned=button.dataset.pin; results(); control('query').focus();}
+    };
+    bind();
+  }
+
+  function access(r) {
+    const query='title:('+r.title.replace(/[^\p{L}\p{N}]+/gu,' ').trim()+') AND mediatype:texts';
+    const dest='https://www.abebooks.com/servlet/SearchResults?tn='+encodeURIComponent(r.title)+(r.author?'&an='+encodeURIComponent(r.author):'');
+    const phone=r.phone;
+    return `<details><summary>Find a copy${phone?' · Dumbphone available':''}</summary>
+      <div class="sg-links">${source('https://archive.org/search?query='+encodeURIComponent(query),'Search Archive.org')}
+      <a href="https://affiliates.abebooks.com/c/349003/77798/2029?u=${encodeURIComponent(dest)}" target="_blank" rel="sponsored noopener noreferrer">Search AbeBooks (affiliate) ↗︎</a></div>
+      ${phone?`<p>${source(phone.source,phone.title)} · ${html(phone.detail)} The translation, pages or starting point may differ.</p>
+        <p>Text <code>${html(phone.key)}</code> or <code>READ ${html(phone.id)}</code> to your reader number. <a href="sms:?body=READ%20${encodeURIComponent(phone.id)}">Draft SMS</a></p>`:''}</details>`;
+  }
+
+  function listHead(c) {
+    return `<div class="sg-code">${html(c.institution)}</div>
+      <h3>${html(c.title)}</h3>
+      <p>${html([c.code,c.term||(c.kind==='program list'?'Undated program list':'Term not stated'),c.instructor].filter(Boolean).join(' · '))}</p>
+      <p class="sg-note">${html(c.scope)}</p>
+      <p>${source(c.source,'Open '+c.kind)}</p>
+      <details class="sg-locator"><summary>Source fingerprint</summary>SHA-256 · ${html(c.sha256)}</details>`;
+  }
+
+  function detailPage({entries,index},left,right) {
+    const selected=[index.get(left)];
+    if (right) selected.push(index.get(right));
+    const back=jump('lists','← All reading lists');
+    if (!selected.every(Boolean)||left===right) return `<p>Choose different lists. ${back}</p>`;
+    const pair=selected.length===2;
+    const starters=examples.find(e=>e[3]===left && e[4]===right);
+    const headers=selected.map((c,i)=>`<section>
+      <label>${pair?(i?'Second list':'First list'):'Reading list'}<select data-side="${i}">${entries.map(entry=>
+        `<option value="${entry.id}" ${entry===c?'selected':''} ${entry===selected[1-i]?'disabled':''}>${html(entryLabel(entry))}</option>`).join('')}</select></label>
+      ${listHead(c)}</section>`).join('');
+    return `<div class="la-detail ${pair?'la-pair':''}">
+      <p>${back}</p>
+      <div class="la-columns">${headers}</div>
+      ${pair?'':'<button class="linkbutton" id="la-pin-open">Compare with another list</button>'}
+      <div class="la-tools"><label>Filter readings<input type="search" id="la-within" value="${html(starters?.[5]||'')}" placeholder="Author, title or portion"></label>
+      ${pair?'<label><input type="checkbox" id="la-shared"> Same author and title on both lists</label>':''}
+      <button class="linkbutton" id="la-full">Show all readings</button></div>
+      ${pair?'<p class="sg-locator">Matching ignores case, accents and punctuation. It requires a named author. Different editions can match, and spelling variants can go unmatched.</p>':''}
+      <div class="la-columns" id="la-items"></div>
+      <p class="sg-note">AbeBooks links may earn a commission. A search does not establish access.</p>
+      ${back}</div>`;
+  }
+
+  function bindDetail({index},left,right) {
+    const selected=[left,right].filter(Boolean).map(id=>index.get(id));
+    const pane=document.querySelector('.la-detail');
+    if (!pane) return;
+    for (const node of pane.querySelectorAll('select[data-side]')) node.onchange=()=>{
+      const ids=selected.map(c=>c.id);
+      ids[Number(node.dataset.side)]=node.value;
+      location.hash='syllabi/'+artsRoute(...ids);
+    };
+    if (!right) pane.querySelector('#la-pin-open').onclick=()=>{pinned=left;location.hash='syllabi/lists';};
+    const input=pane.querySelector('#la-within');
+    if (!right) input.value=folded(listFilters.query).split(' ').filter(word=>!selected[0].search.includes(word)).join(' ');
+    const shared=pane.querySelector('#la-shared');
+    const identities=selected.map(c=>new Set(c.items.map(bothKey).filter(Boolean)));
+    function draw(){
+      const need=folded(input.value).split(' ').filter(Boolean);
+      pane.querySelector('#la-items').innerHTML=selected.map((c,i)=>{
+        const rows=c.items.filter(r=>(!shared?.checked||identities[1-i].has(bothKey(r))) && need.every(word=>r.search.includes(word)));
+        return `<section><h4>${html([c.institution,c.code||c.title,c.term].filter(Boolean).join(' · '))}</h4>
+          <p class="sg-note" role="status">${rows.length} of ${countLabel(c.items.length,'record')}</p>
+          <ol>${rows.map(r=>`<li>${badge(r.status)}
+          ${identities[1-i]?.has(bothKey(r))?'<span class="la-both">On both lists</span>':''}
+          <strong>${html(r.title)}</strong>${html(r.author)}
+          ${r.portion?`<p>${html(r.portion)}</p>`:''}<p class="sg-locator">${html(r.locator)}</p>
+          ${access(r)}</li>`).join('')}</ol></section>`;
+      }).join('');
+    }
+    pane.querySelector('#la-full').onclick=()=>{input.value=''; if(shared) shared.checked=false; draw();};
+    input.oninput=draw;
+    if(shared) shared.onchange=draw;
+    draw();
+  }
+  function printableLists(data) {
+    const {entries}=collection(data);
+    return `<section id="syllabi/lists"><h2>Reading lists</h2>${entries.map(c=>
+      `<details><summary>${html(entryLabel(c))}</summary>${listHead(c)}<ol>${c.items.map(r=>
+       `<li>${html([r.status,r.author,r.title,r.portion,r.locator].filter(Boolean).join(' · '))}</li>`).join('')}</ol></details>`).join('')}</section>`;
   }
 
   let tables;
@@ -121,7 +343,7 @@ const syllabusGuide = (() => {
       return terms.every(word => text.includes(word));
     });
   }
-  const normalized = value => value.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const normalized = folded;
 
   function search(rows) {
     const input = document.querySelector('#sg-query');
@@ -149,9 +371,20 @@ const syllabusGuide = (() => {
     }
     if (token !== routeToken) return;
     const topics = tables['syllabus-topics'], rows = tables.syllabi;
-    const page = section || topics[0].id;
+    const page = section || 'lists';
+    if (page==='lists' && !tables['arts-courses']) {
+      content.innerHTML='<p class="loading">Opening reading lists…</p>';
+      try {
+        const rows=await Promise.all(listNames.map(fetchTable));
+        Object.assign(tables,Object.fromEntries(rows));
+      } catch {
+        if (token===routeToken) content.innerHTML='<p>Could not open reading lists. <button class="btn" data-action="retry">Retry</button></p>';
+        return;
+      }
+      if (token!==routeToken) return;
+    }
     const topic = topics.find(t=>t.id===page);
-    const menu = [...topics,{id:'all',subject:'Search all'},{id:'pair',subject:'Compare two'}];
+    const menu = [{id:'lists',subject:'Reading lists'},...topics,{id:'all',subject:'Search guides'},{id:'pair',subject:'Compare guides'}];
     const defaults = topic || topics[0];
     const pair = page === 'pair' && [left,right].every(id => rows.some(row=>row.id === id))
       ? [left,right] : [defaults.left,defaults.right];
@@ -160,7 +393,9 @@ const syllabusGuide = (() => {
       return `<a href="#syllabi/${route}" ${page===t.id?'aria-current="page"':''}>${html(t.subject)}</a>`;
     }).join('');
     let body;
-    if (topic) body=topicPage(topic,tables,false,!!edition);
+    const catalog=page==='lists'?collection(tables):null;
+    if (catalog) body=left?detailPage(catalog,left,right):listIndex(catalog.entries);
+    else if (topic) body=topicPage(topic,tables,false,!!edition);
     else if (page==='all') body=`<h2>Find a syllabus</h2><label for="sg-query">College, book, course, teacher or assignment</label><input type="search" id="sg-query" placeholder="Try Homestead or Gilgamesh"><p id="sg-count" role="status"></p><div id="sg-results" class="sg-grid"></div>`;
     else if (page==='pair') body=pairPage(rows,left,right);
     else {
@@ -169,7 +404,9 @@ const syllabusGuide = (() => {
     }
     lastRoute=['syllabi',page,left,right].filter(Boolean).join('/');
     document.title=(topic?.subject || 'Liberal arts syllabi')+' · Blackball';
-    content.innerHTML=`<div class="sg">${mast(rows)}<nav class="sg-menu" aria-label="Syllabus subjects">${nav}</nav>${body}${scope(rows)}</div>`;
+    const masthead=catalog ? `<div class="sg-head"><h1>Liberal arts</h1><p>${countLabel(tables['arts-readings'].length,'reading record')} · ${countLabel(catalog.entries.length,'list')}</p></div>` : mast(rows);
+    content.innerHTML=`<div class="sg">${masthead}<nav class="sg-menu" aria-label="Syllabus subjects">${nav}</nav>${body}${catalog?"":scope(rows)}</div>`;
+    if (catalog) left ? bindDetail(catalog,left,right) : bindIndex(catalog);
     if (page==='all') search(rows);
     if (page==='pair') {
       content.querySelectorAll('.sg-pair select').forEach(select => {
@@ -184,6 +421,6 @@ const syllabusGuide = (() => {
       });
     }
   }
-  return {show, portableGuide, pairPage, matches, backRoute:()=>lastRoute};
+  return {show, portableGuide, pairPage, matches, collection, filterLists, listNames, examples, backRoute:()=>lastRoute};
 })();
 if (typeof module !== 'undefined') module.exports = syllabusGuide;

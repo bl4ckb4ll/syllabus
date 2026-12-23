@@ -59,3 +59,50 @@ test('A missing reading cannot become a syllabus through a catalog, repeated cou
   core.humanities='bls-300 ssc-350';
   assert.throws(()=>verifyGuide(data),/Wrong degree slot/);
 });
+
+test('Changing reading portions and separate evidence categories survive filtering',()=>{
+  const {entries,index}=guide.collection(loadGuide());
+  const find=criteria=>guide.filterLists(entries,criteria);
+  const reed=term=>find({school:'Reed College',query:'Homer Iliad '+term,status:'scheduled'});
+  assert.deepEqual(reed('Fall 2017')[0].items.map(r=>r.portion),['Bks 1-6','Books 7-15','Books 16-20','Books 21-24']);
+  assert.deepEqual(reed('Fall 2025')[0].items.map(r=>r.portion),['books 1, 2, 3 and 6','books 9, 18','books 22, 23, 24']);
+  assert.equal(find({query:'Zhadan Depeche Mode',subject:'Ukrainian literature'}).flatMap(h=>h.items).length,4);
+  const frank=find({school:'Texas A&M International University',query:'Frankenstein 2323 2026',status:'scheduled'});
+  assert(frank.some(h=>h.items.some(r=>r.portion==='pp. 19–99')));
+  assert(frank.some(h=>h.items.some(r=>r.portion==='pp. 5–99')));
+  const evidence=find({assigned:true});
+  assert(evidence.length>0);
+  for (const {c,items} of evidence) {
+    assert(c.term && !c.term.includes('2027') && c.kind!=='program list');
+    assert(items.every(r=>r.status==='scheduled' || r.status==='required'));
+  }
+  assert(index.get('sf-sophomore-27').items.length>5);
+  assert.equal(find({assigned:true,query:'Santa Fe 2027'}).length,0);
+  assert.equal(find({assigned:true,status:'optional'}).length,0);
+  assert.equal(find({query:'Ukrainian',subject:'Polish language'}).length,0);
+});
+
+test('An edition requires an explicit author and title mapping',()=>{
+  const data=loadGuide();
+  const find=()=>guide.filterLists(guide.collection(data).entries,{mobile:true,query:'Iliad',school:'Reed College'});
+  const first=find()[0].items[0];
+  assert.equal(first.phone.id,'iliad');
+  const changed=loadGuide();
+  const book=changed['arts-readings'].find(r=>r.course===first.course && r.title===first.title);
+  book.author='A different author';
+  const match=guide.collection(changed).index.get(first.course).items.find(r=>r.author===book.author);
+  assert.equal(match.phone,undefined);
+});
+
+test('Reject missing locators, orphan or repeated rows, source conflicts and promoted program lists',()=>{
+  const data=loadGuide();
+  const rows=data['arts-readings'], lists=data['arts-courses'];
+  const badRow=changes=>({...data,'arts-readings':[{...rows[0],...changes},...rows.slice(1)]});
+  assert.throws(()=>verifyGuide(badRow({locator:''})),/locator/);
+  assert.throws(()=>verifyGuide(badRow({course:'unlisted-course'})),/Unknown list/);
+  assert.throws(()=>verifyGuide(badRow({status:'probable'})),/Unknown status/);
+  assert.throws(()=>verifyGuide({...data,'arts-readings':[...rows,rows[0]]}),/Duplicate reading/);
+  assert.throws(()=>verifyGuide(badRow({course:'sjc-list-senior',status:'required'})),/Program list/);
+  assert.throws(()=>verifyGuide({...data,'arts-courses':lists.map(c=>c.id==='sf-freshman-26'?{...c,sha256:'0'.repeat(64)}:c)}),/Conflicting digests/);
+  assert.throws(()=>verifyGuide({...data,'arts-courses':lists.map(c=>c.id==='sf-freshman-26'?{...c,source:'javascript:alert(1)'}:c)}),/HTTPS/);
+});

@@ -1,0 +1,84 @@
+/* A compact front door for the curriculum-only edition. */
+:root { --body:#171c1a; --panel:#202824; --line:#36423b; --gold:#f0c48c; }
+body { overflow-wrap:anywhere; }
+.masthead { background:var(--body); }
+.mast-inner nav { align-content:stretch; }
+#content { outline:0; }
+.welcome {
+  display:grid;
+  grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);
+  gap:clamp(2rem,6vw,5rem);
+  align-items:center;
+  margin:clamp(2rem,4.5vw,4.6rem) 0 2.35rem;
+}
+.welcome h1 { font-size:clamp(3.6rem,6vw,5.6rem); line-height:.99; max-width:14ch; }
+.welcome .sub { max-width:47ch; margin-top:1.2rem; }
+.figures { display:flex; flex-wrap:wrap; align-items:baseline; gap:.25rem 1.4rem; margin-top:1.25rem; }
+.figures span { color:var(--muted); font-size:.94rem; white-space:nowrap; }
+.figures b { font:400 1.65rem var(--serif); color:var(--paper); margin-right:.15rem; }
+.feature {
+  display:grid; gap:1rem; text-decoration:none; color:#d6dbcf;
+  border:1px solid #405249; border-top:3px double #93ac96;
+  background:linear-gradient(115deg,#283a31,#202b25); padding:clamp(1.25rem,2.5vw,2rem);
+}
+.feature:hover { border-color:var(--gold); }
+.feature .overline { color:#bcd3bd; margin:0; }
+.feature strong { font:400 clamp(2rem,3.2vw,2.75rem)/1.02 var(--serif); color:var(--paper); }
+.action { border-top:1px solid #45554c; padding-top:.85rem; color:var(--gold); font-weight:600; }
+.history-search {
+  max-width:none; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.5rem 1.6rem;
+  padding:1.35rem 0; margin:0 0 2.4rem; border-block:1px solid var(--border);
+}
+.history-search label:first-child, #result-count { grid-column:1/-1; }
+.history-search label:has(#phone-only) { display:flex; gap:.6rem; align-items:center; cursor:pointer; }
+#phone-only { width:1.18rem; height:1.18rem; flex-shrink:0; margin:0; }
+#find-reading { padding:.85rem 1rem; font-size:1rem; background:#222c27; border:1px solid #516258; border-radius:4px; color:var(--paper); }
+#find-reading::placeholder { color:#b6bfb4; }
+#result-count:empty { display:none; }
+.degree-schools { grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5rem 2rem; margin:1.5rem 0 3.5rem; }
+.degree-schools .compare-card { padding:1.2rem 0 0; background:none; border:0; border-top:1px solid var(--line); border-radius:0; }
+.degree-schools h2 { font-size:1.65rem; letter-spacing:-.005em; }
+.degree-schools .small { margin-top:.35rem; }
+.pagehead > div, .degree-event dd, .study-field select, .study-field input, summary span { min-width:0; }
+.pagehead .aside-link { flex-shrink:0; }
+.pagehead .small, .copy-link { margin-top:.65rem; }
+.pagehead .sub { margin-bottom:.4rem; }
+.history-pair .study-field { grid-template-columns:minmax(0,1fr); }
+.compare-reading:has(.match:not(:empty)) { border-left:2px solid var(--gold); padding-left:1rem; }
+.compare-reading .match { color:var(--gold); }
+.history-results { margin-bottom:2.75rem; }
+.footer { gap:1.25rem; align-items:baseline; flex-wrap:wrap; }
+.footer p { max-width:72ch; }
+.footer a:hover { text-decoration:underline; }
+.book-access a { padding:.2rem 0; }
+@media(max-width:900px) {
+  .degree-schools { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .welcome { grid-template-columns:1.2fr 1fr; gap:1.5rem; }
+  .figures { column-gap:1rem; }
+}
+@media(max-width:720px) {
+  .mast-inner { flex-wrap:wrap; padding-top:.7rem; gap:.3rem; }
+  .brand-section { margin-left:.5rem; }
+  .mast-inner nav { width:100%; justify-content:space-between; column-gap:.3rem; }
+  .mast-inner nav a { padding:.65rem 0; font-size:clamp(.78rem,3.65vw,.93rem); }
+  .welcome { grid-template-columns:minmax(0,1fr); gap:1.25rem; margin:1.6rem 0; }
+  .welcome h1 { font-size:clamp(2.9rem,12.8vw,4rem); }
+  .welcome .sub { margin-top:.8rem; font-size:.98rem; }
+  .figures { gap:.6rem; justify-content:space-between; max-width:24rem; margin-top:.8rem; }
+  .figures span { display:grid; font-size:.81rem; }
+  .figures b { font-size:1.6rem; }
+  .feature { gap:.55rem; padding:1rem; font-size:.93rem; }
+  .feature strong { font-size:1.85rem; }
+  .action { padding-top:.6rem; }
+  .history-search { grid-template-columns:minmax(0,1fr); margin-bottom:1.7rem; padding:.95rem 0; }
+  .history-search label:has(#phone-only) { min-height:2.5rem; font-size:.92rem; }
+  .pagehead { display:block; }
+  .pagehead h1 { font-size:clamp(2.25rem,10.5vw,3.25rem); }
+  .pagehead .aside-link { display:inline-block; margin-top:.55rem; }
+  .degree-course-body, .degree-event { padding-left:.4rem; }
+  .book-access { padding:.75rem; }
+  .sourceLine a { line-height:1.6; }
+}
+@media(max-width:580px) {
+  .degree-schools { grid-template-columns:minmax(0,1fr); gap:1.25rem; }
+}

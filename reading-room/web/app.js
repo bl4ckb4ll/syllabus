@@ -229,7 +229,7 @@ function detail(id,cid) {
   const additional = corpus.supplements.filter(row => row.course===cid && row.parent===id);
   content.innerHTML=crumbs('Book details')+`<div class="subhead"><p class="kicker">${aa.length?'On the shelf':'Related reading'}</p><h1>${esc(b.title)}</h1><p class="author">${esc(b.author)}${b.year?' · '+esc(b.year):''}</p>${b.description?`<p class="sub">${esc(b.description)}</p>`:''}
   <div class="actions">${primaryAction(b,cid)}${r?`<a class="btn soft" href="#${routeFor('listen',id,cid)}">${icon('play')} Listen</a>`:companionAudio(b,cid)}${b.text?link('Short screens',routeFor('short',id,cid),'quietlink'):''}${link('Study guide & check-in','study/book-'+id,'quietlink')}<button class="linkbutton" data-action="save-book" data-book="${id}" data-course="${cid}">${logged?'Open my reading log':'Save to my reading log'}</button></div></div>
-  <div class="grid-detail"><section class="detail-section"><h2>Copies & editions</h2>${copiesPanel(b,cid)}
+  <div class="grid-detail"><section class="detail-section"><h2>Copies & editions</h2>${bookAccess.render(b)}${copiesPanel(b,cid)}
   ${start?.course&&!b.text?`<p class="small start-note">${esc(start.detail)}</p>`:''}
   ${additional.length?`<div class="detail-section"><p class="kicker">Also assigned by Cohn</p><div class="stack">${additional.map(row=>`<p>${link(getBook(row.work).short,routeFor('book',row.work,cid),'textlink')}<br><span class="small">${esc(row.scope)}</span></p>`).join('')}</div></div>`:''}
   ${id==='foner'?`<div class="detail-section"><p class="kicker">Related work</p>${link('Reconstruction: America’s Unfinished Revolution','book/foner-long','textlink')}</div>`:''}
@@ -528,7 +528,7 @@ function renderRoute(autoplay=false) {
   reader=null;
   const token=++routeToken;
   const [page='shelf',id='',cid='',rid='']=location.hash.replace(/^#/,'').split('/').filter(Boolean);
-  const navPage=['open','plans','study'].includes(page)?'open':['compare','log','degree-path','syllabi'].includes(page)?page:'shelf';
+  const navPage=['open','plans','study'].includes(page)?'open':['compare','log','degree-path','philosophy','syllabi'].includes(page)?page:'shelf';
   document.querySelectorAll('[data-nav]').forEach(el=>{if(el.dataset.nav===navPage)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
   if(['shelf','compare','log','path','degree-path','syllabi'].includes(previousView))breadcrumb=previousView;
   previousView=page;
@@ -541,6 +541,7 @@ function renderRoute(autoplay=false) {
   else if(page==='sources')sources();
   else if(page==='path')collegePath(id);
   else if(page==='degree-path')degreePathUI.show(id,cid,token);
+  else if(page==='philosophy')philosophyUI.show(id,token,cid,rid);
   else if(page==='book'){detail(id,cid);if(getBook(id))document.title=getBook(id).short+' · Blackball';}
   else if(page==='read'||page==='short')openReader(id,cid,page==='short',token);
   else if(page==='listen')openPlayer(id,cid,rid,autoplay);
@@ -591,6 +592,8 @@ document.addEventListener('click',event=>{
 });
 window.addEventListener('hashchange',()=>renderRoute());
 window.addEventListener('storage',event=>{if(event.key===storageKey)state=readState();});
-Promise.all(['courses','course-context','slots','works','assignments','supplements','reading-starts','copies','recordings','recording-mirrors','tracks'].map(fetchTable)).then(pairs=>{
-  Object.assign(corpus,Object.fromEntries(pairs));return studyUI.session().then(()=>renderRoute());
+Promise.all(['courses','course-context','slots','works','assignments','supplements','reading-starts','copies','recordings','recording-mirrors','tracks','work-links','phone-links','phone-works'].map(fetchTable)).then(pairs=>{
+  Object.assign(corpus,Object.fromEntries(pairs));
+  bookAccess.register(corpus);
+  return studyUI.session().then(()=>renderRoute());
 }).catch(()=>{content.innerHTML=`<section class="loading"><h1>The shelf could not load</h1><p>${external('Read Douglass at chapter I','https://pressbooks.library.torontomu.ca/narrativeofthelifeoffrederickdouglass/chapter/1/','textlink')}</p><button class="btn" onclick="location.reload()">Reload the shelf</button></section>`;});

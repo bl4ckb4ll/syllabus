@@ -16,8 +16,54 @@ function table(name) {
   });
 }
 export function loadGuide() {
-  return Object.fromEntries(['syllabi','syllabus-topics','syllabus-paths'].map(name=>[name,table(name)]));
+  return Object.fromEntries(['syllabi','syllabus-topics','syllabus-paths',...guide.listNames].map(name=>[name,table(name)]));
 }
+export function verifyLists(data) {
+  const lists=data['arts-courses'], readings=data['arts-readings'];
+  const courses=new Set(), documents=new Map(), unique=new Set(), labels=new Set();
+  const readers=new Set(data['phone-works'].map(b=>b.id));
+  const seenBooks=new Set(), links=new Set();
+  for (const c of lists) {
+    assert.match(c.id,/^[a-z0-9-]+$/);
+    assert(!courses.has(c.id),'Duplicate list '+c.id);
+    courses.add(c.id);
+    for (const key of ['institution','subject','title','kind','scope']) assert(c[key].trim(),c.id+' missing '+key);
+    const url=new URL(c.source);
+    assert.equal(url.protocol,'https:','Source must use HTTPS');
+    url.hash='';
+    assert.match(c.sha256,/^[0-9a-f]{64}$/,'Missing source digest '+c.id);
+    if (documents.has(url.href)) assert.equal(documents.get(url.href),c.sha256,'Conflicting digests');
+    documents.set(url.href,c.sha256);
+    const identity=[c.institution,c.term,c.code,c.title,c.instructor].join('\t');
+    assert(!labels.has(identity),'Indistinguishable lists '+identity);
+    labels.add(identity);
+  }
+  const pending=new Set(courses);
+  const programs=new Set(lists.filter(c=>c.kind==='program list').map(c=>c.id));
+  for (const r of readings) {
+    assert(courses.has(r.course),'Unknown list '+r.course);
+    pending.delete(r.course);
+    assert(['required','scheduled','listed','optional'].includes(r.status),'Unknown status');
+    if (programs.has(r.course)) assert(['listed','optional'].includes(r.status),'Program list used as assignment');
+    assert(r.title.trim() && r.locator.trim(),'Missing title or locator');
+    const key=[r.course,r.author,r.title,r.portion,r.locator].join('\t');
+    assert(!unique.has(key),'Duplicate reading '+key);
+    unique.add(key);
+    seenBooks.add(r.author+'\t'+r.title);
+  }
+  assert.equal(pending.size,0,'Empty reading list');
+  for (const p of data['arts-phone']) {
+    const book=p.author+'\t'+p.title;
+    assert(readers.has(p.reader) && seenBooks.has(book) && !links.has(book),'Check reader link '+book);
+    links.add(book);
+  }
+  const {index}=guide.collection(data);
+  for (const [,,,left,right,query] of guide.examples) {
+    assert(left!==right && index.has(left) && index.has(right),'Missing example');
+    assert.equal(guide.filterLists([index.get(left),index.get(right)],{query}).length,2,'Example needs two matches');
+  }
+}
+
 export function verifyGuide(data) {
   const rows=data.syllabi, topics=data['syllabus-topics'], paths=data['syllabus-paths'];
   const ids = new Map(rows.map(r=>[r.id,r]));
@@ -61,6 +107,7 @@ export function verifyGuide(data) {
   }
   assert.ok(pathIds.has('ssc-301'));
   assert.ok(rows.every(r=>r.topic!=='degree' || pathIds.has(r.id)));
+  verifyLists(data);
   const page = guide.portableGuide(data);
   for (const row of rows) assert.equal(page.split('id="course-'+row.id+'"').length,2,row.id);
   return page;
@@ -88,15 +135,15 @@ ${text('syllabi.css')}
 <a class="brand" href="#syllabi"><span class="brandmark"></span><b>Blackball</b></a>
 <span class="brand-section">Reading room</span>
 </div></header>
-<main id="content" tabindex="-1" class="wrap">${articles}</main>
-<footer class="wrap footer">Blackball · 17 December 2026
+<main id="content" tabindex="-1" class="wrap"><noscript>${articles}</noscript></main>
+<footer class="wrap footer">Blackball · 23 December 2026
 <a href="https://github.com/bl4ckb4ll/syllabus">Syllabus project ↗</a></footer>
 <script>
 ${text('syllabi.js')}
 const content=document.querySelector('#content'), edition=${embedded};
 let routeToken=0;
 function render(){
-  if (location.hash === '#content') return;
+  if (location.hash === '#content' && routeToken) return;
   const [,page,left,right]=location.hash.slice(1).split('/');
   syllabusGuide.show(page,left,right,++routeToken,edition);
   window.scrollTo(0,0);

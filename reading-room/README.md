@@ -4,25 +4,55 @@ The Reading Room opens a work at a place a student was assigned to read. The she
 
 ## Liberal arts syllabi
 
-Choose **Liberal arts** or open `#syllabi`. Start with [Plato’s defense of Socrates](https://classics.mit.edu/Plato/apology.html). [Lamar State College Port Arthur](https://www2.lamarpa.edu/syllabus/Summer%20Sessions%202025/Bruno%20Julian/PHIL-1301-01%20-%20Introduction%20to%20Philosophy%20Syllabus.html) includes an essay on a favorite song. [UT Dallas](https://dox.utdallas.edu/syl154101) goes on to Foucault. [Texas A&M–San Antonio](https://apps.tamusa.edu/course-information/syllabi/Spring2026/Syllabus-PHIL-1301-%28Spring-2026%29.pdf) asks students to conduct and write up a Socratic conversation. Each class has its own evidence for PHIL 1301.
+Choose **Liberal arts** or open `#syllabi`. Try **Which books of the Iliad?** Reed’s [fall 2017 schedule](https://www.reed.edu/humanities/hum110/syllabus/2017-18/fall.html) spans all 24 books in four meetings. The [fall 2025 schedule](https://www.reed.edu/humanities/hum110/syllabus/2025-26/fall.html) assigns nine books in three meetings and supplies summaries for the rest. Select **Show all readings** to put those meetings back in context.
+
+Use **Compare with…** to hold one course while searching for another. Search for *Forefathers* to compare Mickiewicz at Michigan and Wisconsin, or *Between Shades of Gray* for two Amarillo College schedules. The shared-reading filter matches the printed author and title after normalizing case, punctuation and accents. It cannot identify translations or resolve variant names.
+
+### Reading lists, 23 December 2026
+
+The [524 lists](web/data/arts-courses.tsv) draw on 330 documents at 29 schools. The selector separates St. John’s Annapolis and Santa Fe from its college-wide program. They count as one school here. The two Rutgers campuses have distinct offerings and count separately. The lists include 515 course or seminar records and nine program lists. Some syllabi cover multiple sections. An individual course can span many dated entries.
+
+| Area | Lists | [Reading records](web/data/arts-readings.tsv) |
+| --- | ---: | ---: |
+| English, composition and literature | 340 | 2,388 |
+| Humanities, seminars and Great Books programs | 57 | 2,164 |
+| History | 106 | 1,527 |
+| Regional languages, literature and history | 21 | 530 |
+| Total | 524 | 6,609 |
+
+**Required or scheduled through 2026** keeps 5,332 records from 374 dated lists. It omits two undated courses, the four spring 2027 Santa Fe schedules, the program lists, optional items and works that appear only as named materials. Some sections report an academic year only. The full index includes 866 required, 4,665 scheduled, 962 listed and 116 optional records. It contains 2,604 distinct title strings. Author spellings, translations, anthologies and titles vary.
+
+Use **Save matching rows as TSV** to export the filtered records with their sources. **Has a dumbphone edition** selects 253 records connected to 16 texts through [reviewed author and title pairs](web/data/arts-phone.tsv). The source page, translation and starting point are shown separately. The draft command has no recipient.
+
+This is a sample of publicly readable documents. Reed contributes 36 terms of HUM 110, starting in spring 2009. Texas A&M International contributes 170 English and History lists. There are 792 records for *The American Yawp* alone. A textbook and a dated portion of that book can each have a row. A reading line may group several companion pieces. Section counts, student exposure and full degree requirements are separate questions.
+
+Course pages, department descriptions and program lists differ in what they establish. The course table gives the document kind, scope, original URL and SHA-256 of the research copy. For PDFs a page fragment shares the document digest. Each reading joins by course ID and includes a page, heading, table row or date. Transcriptions use selected bibliographic fields, with some spelling and punctuation normalized. The source documents remain with their publishers. This editorial index uses public HTML and PDF review with local text and table extraction. It does not confer ICU capture, checked Ithon replay or canonical shelf admission. The History and Philosophy catalogs retain their own evidence and counts.
+
+### Course guides
+
+Start with [Plato’s defense of Socrates](https://classics.mit.edu/Plato/apology.html). [Lamar State College Port Arthur](https://www2.lamarpa.edu/syllabus/Summer%20Sessions%202025/Bruno%20Julian/PHIL-1301-01%20-%20Introduction%20to%20Philosophy%20Syllabus.html) includes an essay on a favorite song. [UT Dallas](https://dox.utdallas.edu/syl154101) goes on to Foucault. [Texas A&M–San Antonio](https://apps.tamusa.edu/course-information/syllabi/Spring2026/Syllabus-PHIL-1301-%28Spring-2026%29.pdf) asks students to conduct and write up a Socratic conversation. Each class has its own evidence for PHIL 1301.
 
 **Search all** finds a teacher, place, book or assignment. **Compare two** puts any two sections side by side. The six subject comparisons cover philosophy, labor history, poetry, modern China, cultural anthropology and humanities core courses. The Grinnell course also appears in the history path as HIS 275-01, Fall 2021. It counts once here.
 
 **Degree paths** uses the UNC Greensboro [BA rules for humanities](https://catalog.uncg.edu/arts-sciences/liberal-and-professional-studies/liberal-and-interdisciplinary-studies-ba/liberal-and-interdisciplinary-studies-ba.pdf#page=4) and [social sciences](https://catalog.uncg.edu/arts-sciences/liberal-and-professional-studies/liberal-and-interdisciplinary-studies-ba/liberal-and-interdisciplinary-studies-ba.pdf#page=16). Each minimum 30-credit concentration has ten slots. Humanities combines 6 core credits, 12 distribution, 9 in one field and a 3-credit capstone. Social sciences combines 9 core and intermediate credits, 9 across departments, 9 more within one department and a 3-credit capstone. Blackball chose examples with literature and sociology emphases. The Fall 2026 sections span class years. Check prerequisites separately. In particular, SSC 350 follows SSC 300 and 301 and requires 12 hours in residence. Only a [catalog entry](https://catalog.uncg.edu/courses/ssc/) was established for SSC 301. That gap remains visible in the path and supplies no reading or assignment.
 
-### Record scope, 17 December 2026
+### Course guide scope, 17 December 2026
 
 The [41 course records](web/data/syllabi.tsv) from 21 institutions comprise 21 course syllabi or equivalent course sites, 19 UNC Greensboro public summaries and one Westmont syllabus with proposed changes. They are a selection for comparing related assignments. Terms range from 2007 to 2026. Program links sometimes describe a different catalog year. A purchase list gives evidence about materials, not assigned pages. The questions and [reading exercises](web/data/syllabus-topics.tsv) are editorial. The [degree choices](web/data/syllabus-paths.tsv) refer to the same course IDs. The existing book comparison still operates on the separately documented work lists.
 
-This is a manual review of published material. Each record gives the source, a location in it, and program evidence. Original documents stay with the publishers. Original-byte capture and checked extraction remain pending. These records do not add canonical assignments or imply complete reading lists.
+The guides overlap the index at Reed HUM 110 in fall 2026 and Yale ENGL 310 in spring 2007. Do not add the two course counts. The guides are a manual review of published material. Each record gives the source, a location in it, and program evidence. Original documents stay with the publishers. Original-byte capture and checked extraction remain pending. These records do not add canonical assignments or imply complete reading lists.
 
 For a portable edition run `node reading-room/source/syllabus-edition.mjs Blackball-liberal-arts.html` from the repository root with a fresh output filename. The file includes the guide, data, typography and interactive comparisons. The contents and course records remain readable without scripts. Opening external texts and syllabi requires a connection. Run `node --test reading-room/source/check-syllabi.mjs` to check the references, search, selection and export.
 
 ## History degree paths
 
-Open **History majors** in the Reading Room for three sequences drawn from public syllabi. Grinnell's eight courses form a chronological 32-credit example checked against the archived 2020–21 entry catalog. Florida State shows a 13-course, 39-credit example across class years. Miami shows a 12-course, 36-credit example with the formal pre-1500 designation still open. The latter two use Fall 2026 sections. [Syllabi and degree rules](../planning/2026-11-28-history-majors/README.md)
+[Open the History catalog](https://bl4ckb4ll.github.io/syllabus/) or [build this revision locally](source/pages/README.md). It includes the History catalog, comparison and coverage views. Reader accounts, notes, full texts and the optional study service stay outside this edition.
 
-The three paths preserve 79 Grinnell, 47 Florida State and 44 Miami reading records. Each course shows the recorded portion, edition and syllabus location where available. Some assignments give a chapter or source volume. Unnamed reserves and individual projects can add further reading. An existing Reading Room work page opens separately from the degree-path assignment and carries its own edition and access information. [Degree-path provenance](../planning/2026-11-29-history-bookshelves/README.md)
+Open **History majors** to search books, authors and courses across 198 schools. Choose **Compare two courses** to see which titles two sections share and how much of each text they assign. Try the two Boston University sections of HI 200 or compare [the pages of Elsa Barkley Brown assigned at Corpus Christi](https://bl4ckb4ll.github.io/syllabus/#degree-path/compare/tamucc-mbgnd2oro~tamucc-wiqg74cn2). Open **School coverage** to filter the [national search](../planning/2026-12-21-history/batch/README.md) by state, program reporting and evidence. Select **Positive · states + DC** to see 1,199 reporting units with completions. Of these, 286 have a documented major rule and 172 have explicit assignments or schedules. At 40 units the evidence connects an assignment to a course in the major. Eleven schools have example paths. The Arkansas at Monticello example draws on ten years of syllabi to show one possible set of 11 courses. The Chattanooga example leaves a World history course and two electives open. Chicago has a collection of surveys, electives and research colloquia. The [source guide](source/history/README.md) explains the public syllabus searches, Common Crawl queries, reading tables and unresolved gaps.
+
+The 5,880 records include repeated assignments, recommended material, bookstore adoptions and some proposals in a cancelled class. The reading index preserves course-specific portions and sources. Grinnell has a dated 32-credit sequence. Florida State and Miami use one term’s offerings across class years. Miami’s pre-1500 designation remains open. USF separates 30 major credits from six admission credits.
+
+Each record has Archive.org and AbeBooks searches. AbeBooks links may earn an affiliate commission. 1,598 records also link to specific Archive items. Access may be restricted. Use the dumbphone filter to see the 165 course records linked to a reader edition. Check its translation and starting passage before relying on it for an assignment.
 
 ## Run and edit
 
@@ -68,3 +98,9 @@ To add an offering, keep the syllabus repository’s existing acquisition conven
 ## Reader assets
 
 The built-in texts are generated data in `web/text`, loaded only when opened. The provenance TSV records the exact upstream Git blob, SHA-256, catalog record and scope of the work. Obtain inputs from those pinned sources under the names listed in the table. With Python and lxml installed, run `python3 reading-room/source/rebuild_texts.py INPUT_DIRECTORY reading-room/web/text`. It runs the extractors, checks source and output, and combines their provenance records. Opening, downloading or hearing a copy is independent of the reader’s explicit completion mark.
+
+## Philosophy
+
+Open **Philosophy** for 4,835 assigned reading records across 68 schools, including specific chapters, dates, sources and editions where available. [Review scope, evidence and access](source/philosophy/README.md) describe all 349 documents and the independent program review for 167 schools.
+
+Choose **Compare philosophy curricula** for 383 additional program outlines and selected rules at 123 schools from the original sample. [Compare schools offline](source/philosophy/README.md#compare-major-requirements).
