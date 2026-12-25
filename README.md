@@ -11,6 +11,8 @@
 
 [The Reading Room](reading-room/README.md) lets readers compare course lists and open the assigned readings. Its source, editable data and text-rebuild instructions live together in this repository.
 
+Compare [essay prompts and problem sets](reading-room/source/prompts/README.md) from 14 schools. Start with a quiz and a paper on the same passage from Mill, or check how soon a judgment was due after a book appeared on the schedule.
+
 [Open courses and private study plans](reading-room/study/README.md) let a prospective student try a reading, lecture or assignment and record what they want to do next. The searchable index includes The Open University, Open Yale Courses, HarvardX and NPTEL.
 
 [The revision-stamped course/evidence inventory](coverage/README.md) separates documented assignments, partial captures, synthetic fixtures, branch-only work, failed stages and unsearched coverage.

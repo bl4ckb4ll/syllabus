@@ -2,6 +2,10 @@
 
 The Reading Room opens a work at a place a student was assigned to read. The shelf starts with one text and one listening action. The book detail page holds the rest of the editions, recordings and lecture links. The browser can run the shelf with a static server. Reading and listening positions, notes and manual completion live in the browser.
 
+## Essay prompts and problem sets
+
+Choose **Prompts** or open `#prompts` in the full Reading Room. Search the wording, school, instructor or topic. Compare any two passages and follow the links to the original assignments. [Examples, evidence and scope](source/prompts/README.md) include nine comparisons between the schedule and a deadline.
+
 ## History degree paths
 
 [Open the History catalog](https://bl4ckb4ll.github.io/syllabus/) or [build this revision locally](source/pages/README.md). It includes the History catalog, comparison and coverage views. Reader accounts, notes, full texts and the optional study service stay outside this edition.
