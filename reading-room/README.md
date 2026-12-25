@@ -59,6 +59,8 @@ The built-in texts are generated data in `web/text`, loaded only when opened. Th
 
 ## Philosophy
 
+Try [Hegel on having to prove yourself](https://github.com/bl4ckb4ll/blackball/blob/7d437e08ee0f311f60c7b38b7f1c100c9c957074/sources/g-w-f-hegel/philosophy-of-right/README.md). In the full Reading Room, choose **Philosophy → Read Hegel on having to prove yourself**. Open §252 and select **First sentence**. The German keeps everything. What happened to the English promise of help when something goes wrong? [Passage links and sources](source/philosophy/README.md#reading-hegel) explain how to repeat the comparison offline.
+
 Open **Philosophy** for 4,835 assigned reading records across 68 schools, including specific chapters, dates, sources and editions where available. [Review scope, evidence and access](source/philosophy/README.md) describe all 349 documents and the independent program review for 167 schools.
 
 Choose **Compare philosophy curricula** for 383 additional program outlines and selected rules at 123 schools from the original sample. [Compare schools offline](source/philosophy/README.md#compare-major-requirements).

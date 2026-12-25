@@ -2,6 +2,23 @@
 
 Open **Philosophy** in the navigation or use #philosophy. Try searching for Crito under All documents at MIT. Spring 2016 recommended the Grube translation. Fall 2025 required Jowett. Use the school coverage filter for schools without dated readings.
 
+## Reading Hegel
+
+[Read the selection on GitHub](https://github.com/bl4ckb4ll/blackball/blob/7d437e08ee0f311f60c7b38b7f1c100c9c957074/sources/g-w-f-hegel/philosophy-of-right/README.md) or open it in the full Reading Room under **Philosophy**. The course entry for Oregon PHIL 607, week 7, links to the same selection. The syllabus covers the preface, introduction and §§1–274 and permits different editions. Blackball chose the four main paragraphs and an excerpt from the remark on §253. The working English translation and short answers are AI-assisted editorial work. The source page gives the German transcription, corrections and instructions.
+
+Save the address after choosing a passage and a view. The following fragments work with the full Reading Room and its offline HTML build. The separate History site omits the philosophy tables.
+
+| Fragment | Result |
+| --- | --- |
+| `#philosophy/hegel-right/253/read` | What can a member take for granted? Read both versions. |
+| `#philosophy/hegel-right/252/first` | Stop at the first full stop followed by whitespace, or the end. |
+| `#philosophy/hegel-right/253r/last` | Keep the last sentence of the selected part of the remark using the same rule. |
+| `#philosophy/hegel-right/254/words-g` | Keep words beginning with G. Try *Gef* to see the two mentions of danger. |
+
+The sentence rule fits these paragraphs and can split an abbreviation elsewhere. A word starts with a Unicode letter and continues through letters and combining marks. The filter compares lowercased NFC forms, preserving the written words, order and repetitions. It operates independently on each language. Only the passage enters the filter. Open **Compare with full text** to see what dropped out.
+
+The [passage importer](import-passages.mjs) takes the root of the linked Blackball checkout as its sole argument. It verifies the dossier digest before regenerating [the five rows](../../web/data/philosophy-passages.tsv). The tests bind the output to the scheduled reading ID and exercise a saved link in the single-file build. This import is independent of the historical course and program replay below.
+
 ## Evidence
 
 The [reviewed input](https://github.com/bl4ckb4ll/blackball/tree/695cd515e83f237dc448da1639da0d8319a0706e/education/philosophy/readings) records 357 original IDs, including eight aliases, and ten linked MIT schedules. [Flexible Pipes](https://github.com/isomorphisms/flexible-pipes/tree/646f49aff27a4e5ee84215d896bf816a39220a5b/scripts/philosophy/readings) owns retrieval, extraction and replay. The import uses their validated output. Admission to the repository’s canonical root shelf, ICU capture and checked-Ithon extraction are separate decisions.

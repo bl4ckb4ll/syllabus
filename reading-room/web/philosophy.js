@@ -60,6 +60,7 @@ const philosophyUI = (() => {
       (r.portion?'<p><strong>'+esc(r.portion)+'</strong></p>':'')+
       '<p class="small">'+esc(r.edition)+'</p><p class="sourceLine">'+
       external((r.course===r.source?'Syllabus':'Reading schedule')+' · '+r.locator,url)+'</p>'+
+      (r.id===passageUI.reading ? link('Read §§251–254 in English and German',passageUI.path('251','read'),'btn') : '')+
       bookAccess.render(r)+'</article>';
   }
   function detail(id) {
@@ -135,7 +136,8 @@ const philosophyUI = (() => {
     content.innerHTML = '<div class="ph-view"><div class="subhead"><p class="kicker">Blackball · College reading lists</p>'+
       '<h1>Philosophy</h1><p class="sub">'+total('assignments')+' required or scheduled readings in '+total('assigned_documents')+
       ' dated documents from '+a.length+' schools.</p><p>Find a book, see which portions a class read, or check the school’s major requirements.</p>'+
-      link('Compare philosophy curricula','philosophy/curricula','btn')+'</div>'+
+      '<div class="actions">'+link('Compare philosophy curricula','philosophy/curricula','btn')+
+      link('Read Hegel on having to prove yourself',passageUI.path('253','read'),'btn soft')+'</div></div>'+
       '<div class="ph-controls"><label class="searchbox"><span class="sr-only">Search readings and courses</span><input id="ph-query" type="search" placeholder="Work, author, course or instructor" value="'+esc(filter.query)+'"></label>'+
       select('ph-school','School',[['','All 167 schools'],...schools.map(s=>[s.domain,s.school])],filter.school)+
       select('ph-scope','Evidence', [['assigned','Dated assignments'],['major','Major code matches'],['core','General education code matches'],['all','All documents'],['other','Optional, bibliography or listed'],['phone','Dumbphone editions'],['gaps','Outside assignment count'],['coverage','School coverage and majors']],filter.scope)+'</div>'+
@@ -161,6 +163,11 @@ const philosophyUI = (() => {
       if (token!==routeToken) return;
       document.title='Philosophy · Blackball';
       if (id==='curricula') return curriculaUI.show(data,left,right,program);
+      if (id==='hegel-right') {
+        data.passages ??= (await fetchTable('philosophy-passages'))[1];
+        if (token===routeToken) passageUI.show(data,left,right);
+        return;
+      }
       if (id==='school' && data.coverage.some(r=>r.domain===left)) {
         Object.assign(filter,{query:'',scope:'assigned',school:left});
         return browse();
