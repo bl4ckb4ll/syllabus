@@ -60,9 +60,15 @@ Start with [Plato’s defense of Socrates](https://classics.mit.edu/Plato/apolog
 
 The [41 course records](web/data/syllabi.tsv) from 21 institutions comprise 21 course syllabi or equivalent course sites, 19 UNC Greensboro public summaries and one Westmont syllabus with proposed changes. They are a selection for comparing related assignments. Terms range from 2007 to 2026. Program links sometimes describe a different catalog year. A purchase list gives evidence about materials, not assigned pages. The questions and [reading exercises](web/data/syllabus-topics.tsv) are editorial. The [degree choices](web/data/syllabus-paths.tsv) refer to the same course IDs. The existing book comparison still operates on the separately documented work lists.
 
-The guides overlap the index at Reed HUM 110 in fall 2026 and Yale ENGL 310 in spring 2007. Do not add the two course counts. The guides are a manual review of published material. Each record gives the source, a location in it, and program evidence. Original documents stay with the publishers. Original-byte capture and checked extraction remain pending. These records do not add canonical assignments or imply complete reading lists.
+The guides overlap the index at Reed HUM 110 in fall 2026 and Yale ENGL 310 in spring 2007. Do not add the two course counts. The guides are a manual review of published material. Each record gives the source, a location in it, and program evidence. The [assignment review](source/prompts/README.md) revisited all 41 guide URLs on December 25 and recorded document hashes separately. The Washington page now gives catalog information only. Its earlier interview description could not be reconfirmed. Checked Ithon extraction and canonical admission remain pending.
 
 For a portable edition run `node reading-room/source/syllabus-edition.mjs Blackball-liberal-arts.html` from the repository root with a fresh output filename. The file includes the guide, data, typography and interactive comparisons. The contents and course records remain readable without scripts. Opening external texts and syllabi requires a connection. Run `node --test reading-room/source/check-syllabi.mjs` to check the references, search, selection and export.
+
+## Essay prompts and problem sets
+
+Choose **Prompts** or open `#prompts` in the full Reading Room. In **Recall or apply?**, the same Colorado philosophy section first identifies Socrates’ accuser and later has the option to test whether an objection transfers to a different ethical theory. Choose **What earns credit?** for two versions of a history grading rule.
+
+Search 215 records across 59 course records at 34 schools. Filter by task, level, subject, document status, assessment and evidence. **Save matches** exports every matching record with its course, wording and source identity. [Examples, access, verification and the offline edition](source/prompts/README.md) describe the limits of this sample.
 
 ## History degree paths
 
