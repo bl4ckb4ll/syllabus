@@ -23,11 +23,18 @@ const introduction = document.querySelector('#introduction').innerHTML;
 const navigation = document.querySelectorAll('.mast-inner nav a');
 async function navigate() {
   const token = ++routeToken;
-  const [page,id,view] = (location.hash.slice(1) || 'degree-path').split('/');
-  const active = ['compare','coverage'].includes(id) ? '#degree-path/'+id : '#degree-path';
+  const [page,id,view] = (location.hash.slice(1) || 'try').split('/');
+  const active = ['try','questions'].includes(page)?'#try':page==='pair'?'#pair':page==='degree-path'?'#degree-path':'#browse';
   for (const anchor of navigation) {
     if (anchor.hash === active) anchor.setAttribute('aria-current','page');
     else anchor.removeAttribute('aria-current');
+  }
+  if (classroom.pages.includes(page)) {
+    await classroom.show(page,id,view,token);
+    if (token!==routeToken) return;
+    if (token>1) content.focus({preventScroll:true});
+    window.scrollTo(0,0);
+    return;
   }
   await degreePathUI.show(page === 'degree-path' ? id : undefined,view,token,{introduction,pageSize:40});
   if (routeToken !== token) return;

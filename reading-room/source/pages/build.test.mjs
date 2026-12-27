@@ -1,3 +1,4 @@
+import './course-index.test.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {appendFileSync,copyFileSync,mkdirSync,mkdtempSync,readFileSync,rmSync,symlinkSync,writeFileSync} from 'node:fs';
@@ -16,7 +17,7 @@ test('only the reviewed catalog is deployable', async t=>{
   const source = 'source/pages/';
   const reviewed = readFileSync(new URL('./reviewed.sha256',import.meta.url),'utf8').trimEnd()
     .split('\n').map(line=>'web/'+line.split('  ')[1]);
-  for (const name of [...reviewed,'web/style.css','web/book-access.js','web/degree-paths.js',
+  for (const name of [...reviewed,'web/style.css','web/try-class.css','web/try-class.js','web/course-index.js','web/seminars.js','web/book-access.js','web/degree-paths.js',
       ...['index.html','catalog.js','catalog.css','build.mjs','reviewed.sha256'].map(name=>source+name)]) {
     mkdirSync(dirname(join(root,name)),{recursive:true});
     copyFileSync(new URL('../../'+name,import.meta.url),join(root,name));

@@ -20,7 +20,11 @@ const data = html.match(/id="catalog">([^<]+)<\/script>/)[1];
 const tables = JSON.parse(data);
 const publicTables = ['degree-paths','degree-path-courses','degree-path-readings','degree-path-gaps',
   'degree-path-copies','degree-path-links','degree-path-archive','history-coverage','history-index','history-majors','history-matches',
-  'phone-links','phone-works'];
+  'phone-links','phone-works',
+  'essay-courses','essay-assignments','essay-readings','essay-questions','first-questions',
+  'arts-courses','arts-readings','arts-regions','philosophy-courses','philosophy-readings',
+  'philosophy-linked','prompt-courses','prompts','prompt-documents','prompt-schedule',
+  'syllabi','prompt-pairs','courses','works','assignments'];
 assert.deepEqual(Object.keys(tables).sort(), publicTables.sort());
 for (const name of publicTables) assert.ok(tables[name]===read(name),name);
 const licenses = JSON.parse(html.match(/id="font-licenses">([^<]+)<\/script>/)[1]);
@@ -30,6 +34,7 @@ for (const license of licenses) assert.match(license,/SIL OPEN FONT LICENSE Vers
 // Exercise the actual embedded renderer, including both views for each program.
 const controls = new Map();
 function select(selector) {
+  if (/^[.#]tc-/.test(selector)) return null; // Interactive controls use the browser check.
   if (!controls.has(selector)) controls.set(selector,{
     value:'', textContent:selector==='#catalog'?data:'', innerHTML:'',
     addEventListener(){},querySelector:select,focus(){}
@@ -39,7 +44,7 @@ function select(selector) {
 const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
 const context = createContext({
   document:{querySelector:select,querySelectorAll:()=>[]},
-  window:{addEventListener(){},scrollTo(){}},location:{hash:''}
+  window:{addEventListener(){},scrollTo(){}},location:{hash:'#degree-path',protocol:'file:'}
 });
 await runInContext(script,context);
 const ui = runInContext('({degreePathUI,fetchTable,bookAccess,routeToken})',context);
@@ -89,3 +94,22 @@ for (const path of paths) {
 }
 console.log('PASS one-file reproducibility, '+paths.length+' paths in both views, '+readings.length+
   ' records, '+files.size+' evidence files, '+urls.size+' source URLs, Archive and affiliate links, '+phone+' SMS drafts.');
+
+// Test the inlined offering, question, calendar and comparison code as shipped.
+const classroom = runInContext('classroom',context);
+for (const [page,id,other,needle] of [
+  ['try','','','Cut the bagel'],
+  ['try','oberlin-metaphysics-2009-second-2','','Do you think that holes exist?'],
+  ['course','smith-borders-2023','','Essay 2 · 9 topics'],
+  ['pair','reed-hum-2025-one-1','reed-hum-2026-one-1','inspect Uruk'],
+  ['pair','prompt-american-exam-2023','prompt-american-exam-2026','not receive credit']
+]) {
+  await classroom.show(page,id,other,ui.routeToken);
+  assert.ok(content.innerHTML.includes(needle),needle);
+  assert.doesNotMatch(content.innerHTML,/\bundefined\b/);
+}
+for (const s of table('first-questions')) {
+  await classroom.show('try',s.id,'',ui.routeToken);
+  assert.ok(content.innerHTML.includes('data-task="'+s.id+'"'),s.id);
+}
+console.log('PASS featured classes, same-term assignments and comparisons in the shipped HTML.');
