@@ -79,6 +79,7 @@ const degreePathUI = (() => {
       <input id="find-reading" type="search" placeholder="Try Douglass or HIST 355">
       <label><input id="phone-only" type="checkbox"> Available in the dumbphone catalog</label>
       <p class="small" id="result-count" role="status"></p>
+      <div id="all-departments"></div>
     </div>
     <div id="found-readings"></div>
     <div id="history-schools">
@@ -114,6 +115,10 @@ const degreePathUI = (() => {
       schools.hidden = active;
       count.textContent = '';
       results.innerHTML = '';
+      if (typeof classroom !== 'undefined') {
+        content.querySelector('#all-departments').innerHTML = query && !phoneOnly.checked ?
+          link('Search all courses and assignments for “'+field.value.trim()+'”', 'browse/'+encodeURIComponent(field.value.trim()), 'textlink') : '';
+      }
       if (!active) return;
       let total = 0;
       results.innerHTML = groups.map(({path, byCourse, index}) => {

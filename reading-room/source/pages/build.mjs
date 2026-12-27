@@ -14,7 +14,11 @@ const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 // and font bytes, even when an upstream process generates them under old names.
 const names = ['degree-paths','degree-path-courses','degree-path-readings','degree-path-gaps',
   'degree-path-copies','degree-path-links','degree-path-archive','history-coverage','history-index','history-majors','history-matches',
-  'phone-links','phone-works'];
+  'phone-links','phone-works',
+  'essay-courses','essay-assignments','essay-readings','essay-questions','first-questions',
+  'arts-courses','arts-readings','arts-regions','philosophy-courses','philosophy-readings',
+  'philosophy-linked','prompt-courses','prompts','prompt-documents','prompt-schedule',
+  'syllabi','prompt-pairs','courses','works','assignments'];
 const fonts = ['instrument', 'dmsans'];
 function bytes(name) {
   const path = join(root, name);
@@ -45,7 +49,7 @@ export function build() {
     return rows.map(line=>line.split('\t')[index]);
   };
   const licenses = fonts.map(font=>input('assets/'+font+'-license.txt').toString('utf8'));
-  let css = web('style.css') + '\n' + local('catalog.css');
+  let css = web('style.css') + '\n' + local('catalog.css') + '\n' + web('try-class.css');
   for (const font of fonts) {
     const path = 'assets/'+font+'.ttf';
     assert.ok(css.includes(path));
@@ -53,7 +57,8 @@ export function build() {
   }
   assert.equal(reviewed.size,0,'Unexpected public inputs');
   assert.doesNotMatch(css, /<\/style|@import|url\((?!'data:font\/ttf;base64,)/i);
-  const js = ["'use strict';",web('book-access.js'),web('degree-paths.js'),local('catalog.js')].join('\n');
+  const js = ["'use strict';",web('book-access.js'),web('degree-paths.js'),
+    web('course-index.js'),web('seminars.js'),web('try-class.js'),local('catalog.js')].join('\n');
   assert.doesNotMatch(js, /<\/script|\b(?:fetch|XMLHttpRequest|WebSocket|localStorage|sessionStorage|indexedDB|sendBeacon)\b|\/api\//i);
   const fields = {
     css, js, jsHash:digest(js,'base64'), cssHash:digest(css,'base64'),

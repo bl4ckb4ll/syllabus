@@ -2,6 +2,10 @@
 
 The Reading Room opens a work at a place a student was assigned to read. The shelf starts with one text and one listening action. The book detail page holds the rest of the editions, recordings and lecture links. The browser can run the shelf with a static server. Reading and listening positions, notes and manual completion live in the browser.
 
+## Try a class
+
+Choose **Try a class** to try one question before you know which course to look for. Use **Find a course** to search for *Gilgamesh* or Stacie Cassarino. Open a paper to see when it was due, the length and the sources where available. You can compare two papers or two course lists. See the [standalone edition](source/pages/README.md) for offline use and links to specific classes.
+
 ## Liberal arts syllabi
 
 Choose **Liberal arts** or open `#syllabi`. Try **Which books of the Iliad?** Reed’s [fall 2017 schedule](https://www.reed.edu/humanities/hum110/syllabus/2017-18/fall.html) spans all 24 books in four meetings. The [fall 2025 schedule](https://www.reed.edu/humanities/hum110/syllabus/2025-26/fall.html) assigns nine books in three meetings and supplies summaries for the rest. Select **Show all readings** to put those meetings back in context.

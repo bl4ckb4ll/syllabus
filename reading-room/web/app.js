@@ -528,12 +528,13 @@ function renderRoute(autoplay=false) {
   reader=null;
   const token=++routeToken;
   const [page='shelf',id='',cid='',rid='']=location.hash.replace(/^#/,'').split('/').filter(Boolean);
-  const navPage=['open','plans','study'].includes(page)?'open':['compare','log','degree-path','philosophy','syllabi','prompts'].includes(page)?page:'shelf';
+  const navPage=['browse','course','question','pair'].includes(page)?'browse':classroom.pages.includes(page)?'try':['open','plans','study'].includes(page)?'open':['compare','log','degree-path','philosophy','syllabi','prompts'].includes(page)?page:'shelf';
   document.querySelectorAll('[data-nav]').forEach(el=>{if(el.dataset.nav===navPage)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
   if(['shelf','compare','log','path','degree-path','syllabi'].includes(previousView))breadcrumb=previousView;
   previousView=page;
   document.title='Blackball · Reading room';
   if(page==='shelf')shelf();
+  else if(classroom.pages.includes(page))classroom.show(page,id,cid,token);
   else if(page==='compare')compare(id,cid);
   else if(page==='syllabi')syllabusGuide.show(id,cid,rid,token).then(()=>promptUI.offerGuides(token));
   else if(['open','plans','study'].includes(page))studyUI.show(page,id,token);

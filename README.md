@@ -2,6 +2,8 @@
 
 **[Browse the published History reading lists](https://bl4ckb4ll.github.io/syllabus/)** · [Compare two Boston University sections](https://bl4ckb4ll.github.io/syllabus/#degree-path/compare/bu-200-s19~bu-200-f19) · [Check school coverage](https://bl4ckb4ll.github.io/syllabus/#degree-path/coverage)
 
+**[Try a class](reading-room/source/pages/README.md)** in the standalone edition. Our warm-up asks where the hole goes when you cut a bagel in half. Then read Megan Wallace’s actual paper topic about the existence of holes at Oberlin. [Browse the 25-college writing guide](https://github.com/bl4ckb4ll/blackball/blob/4e6e8dbf06160a4af5738483529a6ee299fceb9a/education/teaching/liberal-arts/README.md) for more questions.
+
 [Compare liberal arts reading lists](reading-room/README.md#liberal-arts-syllabi) across 40 schools. See how much of the *Iliad* Reed assigned in 2017 and 2025, or compare two Texas sections of *Frankenstein* page by page. The [course and program lists](reading-room/web/data/arts-courses.tsv) connect [8,229 reading records](reading-room/web/data/arts-readings.tsv) to source documents. The [course guides](reading-room/web/data/syllabi.tsv) also compare student work and program requirements.
 
 [Regional studies](reading-room/README.md#regional-studies) covers 96 of those lists. Compare the pages of Sindbad assigned at UT Austin in 2020 and 2023, or check which Polish language courses counted toward Florida’s certificate in two different catalogs.

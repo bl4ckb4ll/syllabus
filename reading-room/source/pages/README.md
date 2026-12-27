@@ -1,20 +1,37 @@
-# History on GitHub Pages
+# Reading Room on GitHub Pages
 
 The same `index.html` works from disk and from a project directory such as
 `/syllabus/`. Open it in a browser with JavaScript enabled. No install or server
-is needed to browse the downloaded file. The first screen links to the spring
-and fall 2019 sections of HI 200 at Boston University. Look for Davis and
-Browning in both lists. The assigned portions and editions remain separate.
+is needed to browse the downloaded file. Start with the bagel. Cut the ring into two
+pieces. Where did the hole go? Open **See the paper topic** for the writing
+option in Megan Wallace’s Oberlin class and the reading behind it.
+
+**Pick another question** opens 65 short exercises. Each leads to one
+documented task. Blackball wrote the exercises. A source link opens the
+original instructions where available. Any first sentence you type lives in
+memory in that tab. Refreshing the page or closing the tab clears it.
+
+**Find a course** searches titles, instructors, colleges, readings and
+assignments together. Try *Gilgamesh*. Compare the first paper at Reed in
+2025 and 2026, then use **History** for the original reading index or the
+spring and fall 2019 sections of HI 200 at Boston University. Look for Davis
+and Browning in both lists. The assigned portions and editions remain separate.
 
 ## Show someone a comparison
 
-Select **Compare courses**, then choose a school and section on each side.
+Select **Compare** for assignments. Select **History** and **compare two courses**
+to choose a History section on each side.
 On a hosted copy, **Copy comparison link** copies the current URL, including
 both section IDs. Reopening or reloading it restores the pair. For an offline
 demo, send the HTML file. A local file address works only on its own machine.
 
 | View | Fragment to append to the Pages URL |
 | --- | --- |
+| All short exercises | `#questions` |
+| Search for a professor | `#browse/Stacie%20Cassarino` |
+| Smith, Literary Borders | `#course/smith-borders-2023` |
+| Two papers on Gilgamesh | `#pair/reed-hum-2025-one-1/reed-hum-2026-one-1` |
+| American University grading criteria | `#pair/prompt-american-exam-2023/prompt-american-exam-2026` |
 | Boston University, HI 200 | `#degree-path/compare/bu-200-s19~bu-200-f19` |
 | Corpus Christi, HIST 1302 | `#degree-path/compare/tamucc-mbgnd2oro~tamucc-wiqg74cn2` |
 | Chattanooga, methods and capstone | `#degree-path/compare/utc-2100~utc-4020` |
@@ -33,7 +50,7 @@ show each collection's own count.
 ## What goes online
 
 The builder uses the existing degree-path and book-access renderers. It embeds
-the thirteen public History, coverage and reader catalog tables, styles and two
+33 public tables covering courses, writing, History, coverage and the reader catalog, styles and two
 fonts with their SIL Open Font License notices. The reviewed hashes in
 [reviewed.sha256](reviewed.sha256) bind the data and fonts. A changed input
 requires reviewing both its contents and the corresponding hash change.
@@ -54,10 +71,28 @@ embedded fonts. Loading and using the catalog makes no API call.
   the message themselves. Try **Common Sense** and the dumbphone filter.
 - The [optional Node service](../../study/README.md) handles reader profiles,
   study plans, reminders and questions. The full Reading Room also has
-  browser-only notes, progress and shelf texts. Neither set of features is
-  in the public catalog. Never publish the checkout, the entire web folder,
+  saved notes, progress and shelf texts. The public catalog leaves those out. Never publish the checkout, the entire web folder,
   the study data directory or the full shelf export. Source PDFs, book scans,
   text bodies, unreviewed images and captures are excluded.
+
+## Where the writing comes from
+
+The [25-college collection](https://github.com/bl4ckb4ll/blackball/tree/4be7a58b1d8a4b25b455d8277e16b76ac42a1f3e/education/teaching/liberal-arts)
+contributes 65 offerings, 582 selected reading entries, 228 assignments and
+373 questions, tasks and options. Several choices can belong to one paper.
+A reading listed for the week can be unrelated to a paper. The views preserve
+those distinctions. The page also includes the separate assignment collection’s
+215 passages. Four Reed excerpts attach to existing questions. Only documented
+grading rules are shown. Missing directions or readings may reflect gaps in the collection.
+
+Run `node reading-room/source/pages/essay-sources.mjs ../blackball` from
+the repository root with an adjacent Blackball checkout containing that
+revision to compare the four mirrored files byte for byte. The check reads
+committed objects. The optional `--import` creates absent files only.
+[First questions](../../web/data/first-questions.tsv) is editorial and has
+one row per featured class. To refresh, review changed rows against the
+source, update the source revision, footer and starter keys, then review the
+corresponding hashes. Recheck term and task matches, especially Reed.
 
 ## Build and verify
 
@@ -66,9 +101,9 @@ the build or the first four checks. In a checkout containing this change, run
 each command from the repository root. Use a fresh output directory for each build.
 
 1. `node reading-room/source/history/check.mjs` checks the projections and original evidence, ISBNs, affiliate account and nested destinations, and phone matches.
-2. `node --test reading-room/source/pages/build.test.mjs` tests unexpected private files, dirty output, changed inputs and symbolic links.
+2. `node --test reading-room/source/pages/build.test.mjs` tests term and question links, unexpected private files, dirty output, changed inputs and symbolic links.
 3. `node reading-room/source/pages/build.mjs preview` produces the HTML and prints its SHA-256.
-4. `node reading-room/source/pages/check.mjs preview` checks the actual document, compares a second build byte for byte and renders the course and reading views for all 208 paths.
+4. `node reading-room/source/pages/check.mjs preview` checks the actual document, compares a second build byte for byte and renders the course and reading views for all 208 paths. It also opens every warm-up and checks the course and comparison views.
 5. For browser acceptance use `node reading-room/source/pages/browser-check.mjs preview/index.html` with Playwright available to Node and its Chromium installed, or set `CHROMIUM_PATH` to a verified Chromium executable. This local check starts a temporary loopback server with only `/syllabus/` available. It also opens the file directly. It blocks unsolicited requests, checks layouts at 320, 360 and 1280 CSS pixels, exercises the selectors and clipboard in a fresh browser context and inspects link targets without sending messages.
 
 ## Publishing a reviewed update
