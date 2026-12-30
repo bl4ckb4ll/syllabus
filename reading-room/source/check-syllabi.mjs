@@ -121,14 +121,20 @@ test('Regional coverage counts list evidence separately from catalog-only school
   };
   assert.deepEqual(counts(regional.filter(c=>c.region.batch==='earlier')),[21,530,9]);
   assert.deepEqual(counts(regional.filter(c=>c.region.batch==='expansion')),[75,1620,17]);
-  assert.deepEqual(counts(regional),[96,2150,22]);
-  assert.deepEqual(counts(regional,{country:'US'}),[83,1952,21]);
+  assert.deepEqual(counts(regional.filter(c=>c.region.batch==='2026-12-30')),[24,768,18]);
+  assert.deepEqual(counts(regional),[120,2918,34]);
+  assert.deepEqual(counts(regional,{country:'US'}),[105,2704,31]);
+  assert.deepEqual(counts(regional,{country:'CZ'}),[1,10,1]);
+  assert.deepEqual(counts(regional,{country:'HU'}),[1,6,1]);
+  assert.deepEqual(counts(regional,{area:'Near Eastern'}),[36,966,13]);
+  assert.deepEqual(counts(regional,{area:'East Asian'}),[8,270,7]);
+  assert.deepEqual(counts(regional,{area:'Central European'}),[8,227,5]);
   assert.deepEqual(counts(regional,{area:'Lithuanian'}),[13,191,2]);
   assert.deepEqual(counts(regional,{area:'Baltic'}),[7,198,2]);
-  assert.deepEqual(counts(regional,{assigned:true}),[77,1583,19]);
-  assert.equal(programs.length,25);
-  assert.equal(new Set(programs.map(p=>[p.institution,p.program,p.credential].join('\t'))).size,24);
-  assert.equal(regional.filter(c=>c.programs.length).length,36);
+  assert.deepEqual(counts(regional,{assigned:true}),[98,2213,29]);
+  assert.equal(programs.length,32);
+  assert.equal(new Set(programs.map(p=>[p.institution,p.program,p.credential].join('\t'))).size,30);
+  assert.equal(regional.filter(c=>c.programs.length).length,44);
   assert.equal(regional.some(c=>c.institution==='Indiana University Bloomington'),false);
   assert.equal(programs.find(p=>p.institution==='Indiana University Bloomington').ids.length,0);
 });
@@ -154,11 +160,53 @@ test('Translations, dates, changes in status and sample assignments remain disti
 test('A catalog can change elective options and cannot silently confer program status across schools',()=>{
   const data=loadGuide(), {index}=guide.collection(data);
   assert.equal(index.get('reg-fsu-his4930-s11').programs.length,0);
-  assert.deepEqual(index.get('reg-uf-pol1130-f14').programs.map(p=>p.year).sort(),['2014–15','2026–27']);
-  assert.deepEqual(index.get('reg-uf-pol2200-f14').programs.map(p=>p.year),['2014–15']);
+  const years=(id,type)=>index.get(id).programs.filter(p=>p.credential===type).map(p=>p.year).sort();
+  assert.deepEqual(years('reg-uf-pol1130-f14','certificate'),['2014–15','2026–27']);
+  assert.deepEqual(years('reg-uf-pol2200-f14','certificate'),['2014–15']);
+  assert.deepEqual(years('reg-uf-pol2200-f14','minor'),['Spring 2026']);
+  assert.deepEqual(years('reg-uf-eus3930-s26','minor'),['Spring 2026']);
+  assert.deepEqual(years('reg-uf-eus3930-f25','minor'),[]);
   const captures=loadCaptures();
   data['arts-programs'][0].courses='reg-fsu-his4930-s11';
   assert.throws(()=>verifyRegions(data,captures),/Catalog and list do not match/);
+});
+
+test('Regional lists keep dated portions, film discussions and sample schedules distinct',()=>{
+  const {entries,index}=guide.collection(loadGuide());
+  const match=(area,query)=>guide.filterLists(entries,{area,query}).flatMap(h=>h.items);
+  const rain=match('East Asian','Rainy Spell');
+  assert.deepEqual(rain.map(r=>r.portion),['part 1, pp. 249–273','part 2, pp. 273–297','']);
+  assert.deepEqual(rain.map(r=>r.author),['Yun Hŭng-gil','Yun Hŭng-gil','Yun Hun-gil']);
+  assert.equal(match('Central European','Daisies').filter(r=>r.title==='Daisies').length,2);
+  assert.deepEqual(match('Near Eastern','Salih Season of Migration').filter(r=>r.portion.startsWith('pp.')).map(r=>r.portion),
+    ['pp. 1–60','pp. 61–133','pp. 134–169']);
+  const sample=index.get('reg-osu-arabic2701-s17');
+  assert.equal(sample.programs.length,2);
+  assert.equal(guide.filterLists([sample],{assigned:true}).length,0);
+  assert.equal(index.get('reg-emory-nature-arabic').term,'');
+  assert.ok(index.get('reg-princeton-turkey').items.every(r=>r.status==='listed'));
+});
+
+test('Assignment exports use one record per task, even for a search matching several portions',()=>{
+  const data=loadGuide(), {entries}=guide.collection(data);
+  const all=guide.filterLists(entries,{work:true});
+  assert.equal(all.length,25);
+  assert.equal(guide.assignmentTable(all).length,74);
+  const filtered=guide.filterLists(entries,{work:true,query:'Rainy Spell',area:'East Asian'});
+  const [head,...rows]=guide.assignmentTable(filtered);
+  assert.equal(rows.length,5);
+  assert.equal(rows.filter(r=>r[0]==='reg-uhm-eall282-s23').length,2);
+  for(const row of rows) {
+    const c=filtered.find(h=>h.c.id===row[0]).c;
+    assert.equal(row[head.indexOf('sha256')],c.sha256);
+    assert.equal(row[head.indexOf('source')].split('#')[0],c.source);
+  }
+  const tasks=data['arts-tasks'], captures=loadCaptures();
+  const mutate=change=>verifyRegions({...data,'arts-tasks':[{...tasks[0],...change},...tasks.slice(1)]},captures);
+  assert.throws(()=>mutate({course:'missing'}),/Unknown regional assignment/);
+  assert.throws(()=>mutate({locator:''}),/Missing assignment locator/);
+  assert.throws(()=>mutate({source:tasks.at(-1).source}),/Wrong assignment source/);
+  assert.throws(()=>verifyRegions({...data,'arts-tasks':[...tasks,tasks[0]]},captures),/Repeated assignment/);
 });
 
 test('Reject incomplete regional provenance and duplicate list classifications',()=>{

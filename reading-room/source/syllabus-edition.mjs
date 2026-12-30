@@ -47,10 +47,10 @@ export function verifyRegions(data, captures) {
   for (const r of data['arts-regions']) {
     const c=courses.get(r.course);
     assert(c && !regions.has(c.id),'Unknown or duplicate regional list '+r.course);
-    assert(['Near Eastern','Polish','Lithuanian','Ukrainian','Baltic','East European and Slavic'].includes(r.area),'Unknown area');
-    assert(['US','PL'].includes(r.country),'Unknown country');
-    assert(['earlier','expansion'].includes(r.batch),'Unknown batch');
-    if (r.batch==='expansion') verifySource(c.source,c.sha256);
+    assert(['Near Eastern','Central European','East Asian','Polish','Lithuanian','Ukrainian','Baltic','East European and Slavic'].includes(r.area),'Unknown area');
+    assert(['US','PL','CZ','HU'].includes(r.country),'Unknown country');
+    assert(['earlier','expansion','2026-12-30'].includes(r.batch),'Unknown batch');
+    if (r.batch!=='earlier') verifySource(c.source,c.sha256);
     if (r.companion || r.caption || r.companion_sha256 || r.companion_locator) {
       assert(r.caption && r.companion!==c.source,'Missing companion description or redundant source');
       verifySource(r.companion,r.companion_sha256);
@@ -58,6 +58,19 @@ export function verifyRegions(data, captures) {
         row.locator.startsWith(r.companion_locator+' ')),'Unmatched companion locator');
     }
     regions.set(c.id,r);
+  }
+  const tasks=new Set();
+  for (const t of data['arts-tasks']) {
+    const c=courses.get(t.course);
+    assert(regions.has(t.course),'Unknown regional assignment list');
+    for (const key of ['deadline_or_meeting','instructions','reading_evidence','locator','source']) {
+      assert(t[key].trim(),'Missing assignment '+key);
+    }
+    assert.equal(t.source.split('#')[0],c.source.split('#')[0],'Wrong assignment source');
+    verifySource(t.source,c.sha256);
+    const identity=[t.course,t.deadline_or_meeting,t.instructions].join('\t');
+    assert(!tasks.has(identity),'Repeated assignment');
+    tasks.add(identity);
   }
   for (const p of data['arts-programs']) {
     for (const key of ['institution','area','credential','program','requirements','locator']) assert(p[key].trim(),'Missing '+key);
@@ -197,7 +210,7 @@ ${text('syllabi.css')}
 <span class="brand-section">Reading room</span>
 </div></header>
 <main id="content" tabindex="-1" class="wrap"><noscript>${articles}</noscript></main>
-<footer class="wrap footer">Blackball · 23 December 2026
+<footer class="wrap footer">Blackball · 30 December 2026
 <a href="https://github.com/bl4ckb4ll/syllabus">Syllabus project ↗</a></footer>
 <script>
 ${text('syllabi.js')}

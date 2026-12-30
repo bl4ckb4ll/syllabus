@@ -110,7 +110,7 @@ const syllabusGuide = (() => {
       ${topics.map(t=>topicPage(t,data,true)).join('')}${scope(data.syllabi)}${printableLists(data)}</div>`;
   }
 
-  const listNames=['arts-courses','arts-readings','arts-regions','arts-programs','arts-phone','phone-works'];
+  const listNames=['arts-courses','arts-readings','arts-regions','arts-programs','arts-tasks','arts-phone','phone-works'];
   const examples=[
     ['Reed College','Which books of the Iliad?','Fall 2017 and fall 2025','reed-fall-2017','reed-fall-2025','Iliad'],
     ['Texas A&M International','Frankenstein by the page','Two sections of ENGL 2323','eng-tx-2026-spring-27472','eng-tx-2026-fall-18913','Frankenstein'],
@@ -118,6 +118,10 @@ const syllabusGuide = (() => {
     ['St. John’s College','When does Plato enter?','Annapolis and Santa Fe, fall 2026','sjc-freshman-26','sf-freshman-26','Plato']
   ];
   const regionalExamples=[
+    ['Rutgers and Hawaiʻi','The Rainy Spell','One class in 2017, two in 2023','reg-rutgers-korean221-s17','reg-uhm-eall282-s23','Rainy Spell'],
+    ['Prague and Florida','Daisies','A blog discussion and a film screening','reg-aau-hss260-f26','reg-uf-eus3100-f25','Daisies'],
+    ['UT Austin','Writing about Rumi','Compare the Lewis pages and the papers','reg-utaustin-rumi-s14','reg-utaustin-rumi-s20','Lewis'],
+    ['Emory and UT Austin','Season of Migration to the North','One week or three meetings?','reg-emory-nature-arabic','reg-utaustin-arabic-lit-f10','Season of Migration'],
     ['UT Austin','How much Sindbad?','Two meetings in 2020, one in 2023','reg-utaustin-nights-f20','reg-utaustin-nights-s23','Sindbad'],
     ['Rochester','Required to optional','Leaning on Legionnaires in 2022 and 2025','reg-rochester-psc108-f22','reg-rochester-psc108-f25','Leaning on Legionnaires'],
     ['Wisconsin–Madison','The Polish Peasant','Which pages remained in 2018?','reg-wisc-hist425-s14','reg-wisc-hist425-s18','Polish Peasant'],
@@ -133,9 +137,10 @@ const syllabusGuide = (() => {
     const phone=new Map(data['arts-phone'].map(p=>[lookupKey(p),phoneBooks.get(p.reader)]));
     const regions=new Map(data['arts-regions'].map(r=>[r.course,r]));
     const programs=data['arts-programs'].map(p=>({...p,ids:p.courses.split(',').filter(Boolean)}));
-    const entries=data['arts-courses'].map(c=>({...c,items:[],region:regions.get(c.id),programs:[],
-      search:folded([c.institution,c.subject,c.code,c.title,c.term,c.instructor,c.kind].join(' '))}));
+    const entries=data['arts-courses'].map(c=>({...c,items:[],tasks:[],region:regions.get(c.id),programs:[],
+      search:folded([c.institution,c.subject,c.code,c.title,c.term,c.instructor,c.kind,regions.get(c.id)?.area].join(' '))}));
     const index=new Map(entries.map(c=>[c.id,c]));
+    for (const task of data['arts-tasks']) index.get(task.course).tasks.push(task);
     for (const row of data['arts-readings']) {
       const course=index.get(row.course), region=course.region;
       const companion=region?.companion_locator && row.locator.startsWith(region.companion_locator+' ');
@@ -150,13 +155,14 @@ const syllabusGuide = (() => {
     return built;
   }
 
-  function filterLists(entries,{query='',school='',subject='',status='',area='',country='',mobile=false,assigned=false}={}) {
+  function filterLists(entries,{query='',school='',subject='',status='',area='',country='',mobile=false,assigned=false,work=false}={}) {
     const terms=folded(query).split(' ').filter(Boolean);
     const found=[];
     for (const c of entries) {
       if (area && c.region?.area!==area || country && c.region?.country!==country) continue;
       if (school && c.institution!==school || subject && c.subject!==subject) continue;
-      if (assigned && (!c.term || c.term.includes('2027') || c.term.includes('(inferred)') || c.kind==='program list')) continue;
+      if (work && !c.tasks.length) continue;
+      if (assigned && (!c.term || c.term.includes('2027') || c.term.includes('(inferred)') || c.kind==='program list' || c.kind==='representative syllabus')) continue;
       const need=terms.filter(word=>!c.search.includes(word));
       const items=c.items.filter(r=>(!mobile || r.phone) && (!status || r.status===status)
         && (!assigned || r.status==='required' || r.status==='scheduled')
@@ -173,7 +179,8 @@ const syllabusGuide = (() => {
   const badge=status=>'<span class="la-badge la-'+status+'">'+html(status)+'</span>';
   const blankFilters=()=>({query:'',school:'',subject:'',status:'',mobile:false,assigned:false});
   const listFilters=blankFilters();
-  const regionalFilters={...blankFilters(),area:'',country:''};
+  const regionalDefaults={...blankFilters(),area:'',country:'',work:false};
+  const regionalFilters={...regionalDefaults};
   let pinned='',limit=18,returnPage='lists';
   const programLabel=p=>[p.institution,p.program,p.credential,p.year||'Year unstated'].join(' · ');
   function programDetails(p,index,links=true) {
@@ -211,28 +218,30 @@ const syllabusGuide = (() => {
     const options=k=>[...new Set(entries.map(c=>c[k]))].sort();
     return `<section class="la-index">
       <h2>${regional?'Regional studies':'What would I read?'}</h2>
-      ${regional?`<p class="sg-intro">Compare courses, books and assigned pages. Each list has one primary area. Baltic surveys and broader East European courses have separate labels. School counts cover the selected lists only.</p>
+      ${regional?`<p class="sg-intro">Compare two syllabi or open a course to see the readings, films and writing assignments. Each list has one primary area. Country refers to the institution.</p>
         ${programCompare(catalog)}
         <div class="la-form la-regions">
           ${selectField('area','Areas',[...new Set(entries.map(c=>c.region.area))].sort())}
-          ${selectField('country','Countries',['US','PL'],{US:'United States',PL:'Poland'})}
+          ${selectField('country','Countries',[...new Set(entries.map(c=>c.region.country))].sort(),{US:'United States',PL:'Poland',CZ:'Czechia',HU:'Hungary'})}
         </div>`:'<p class="sg-intro">Search a book or an instructor, then compare the pages assigned. Each date or portion counts separately.</p>'}
       <div class="la-form"><label>Book, author, instructor or course
-        <input id="la-query" type="search" placeholder="${regional?'Try Metai, Zhadan or Sindbad':'Try Frankenstein, Zhadan or HUM 110'}"></label>
+        <input id="la-query" type="search" placeholder="${regional?'Try Daisies, Rumi or Rainy Spell':'Try Frankenstein, Zhadan or HUM 110'}"></label>
         ${selectField('school','Schools',options('institution'))}
         ${selectField('subject','Subjects',options('subject'))}
         ${selectField('status','Labels',['required','scheduled','listed','optional'])}
       </div>
       <div class="la-tools"><label><input type="checkbox" id="la-assigned"> Required or scheduled through 2026</label>
+        ${regional?'<label><input type="checkbox" id="la-work"> Has assignment details</label>':''}
         <label><input type="checkbox" id="la-mobile"> Has a dumbphone edition</label>
         <button id="la-reset" class="linkbutton">Clear filters</button>
         <details><summary>How to read the labels</summary>
         <p>Required means the source specifies a required text. Scheduled means a reading is assigned for a meeting or described as planned. Listed means the school names the work without establishing a requirement. Optional includes recommendations and electives.</p>
-        <p>A required textbook can also appear as dated excerpts. Lists are partial. Counts describe the records here and say nothing about enrollment or completion. The date filter leaves out undated and inferred terms, general program lists and lists spanning 2027. Warsaw year labels denote course cycles. Numbered bibliographies alone count as listed. The course guides have a separate search.</p></details></div>
+        <p>A required textbook can also appear as dated excerpts. Lists are partial and include some films. Counts describe the records here and say nothing about enrollment or completion. The date filter leaves out undated and inferred terms, representative syllabi, general program lists and lists spanning 2027. Warsaw year labels denote course cycles. Numbered bibliographies alone count as listed. Assignment details apply to the course. A deadline on a reading date alone cannot identify the text for a paper.</p></details></div>
       <div id="la-pinned"></div>
       <div id="la-examples" class="la-examples">${examplesHere.map(([school,heading,sub,a,b])=>
         `<a href="#syllabi/${artsRoute(a,b)}"><span class="sg-code">${html(school)}</span><strong>${html(heading)}</strong><span>${html(sub)}</span></a>`).join('')}</div>
-      <div class="la-tally"><p id="la-count" role="status"></p><button class="linkbutton" id="la-export">Save matching rows as TSV</button></div>
+      <div class="la-tally"><p id="la-count" role="status"></p><button class="linkbutton" id="la-export">Save matching rows as TSV</button>
+      ${regional?'<button class="linkbutton" id="la-tasks">Save assignments for these lists</button>':''}</div>
       <div id="la-results"></div>
       <button id="la-more" class="btn" hidden>Show more lists</button>
     </section>`;
@@ -246,10 +255,24 @@ const syllabusGuide = (() => {
         c.region?.area||'',c.region?.country||'',c.region?.companion||'',c.region?.companion_sha256||'',c.region?.caption||'',
         r.evidence_url,r.evidence_sha256]);
     }
+    saveTable(table,'Blackball-readings.tsv');
+  }
+
+  // A prompt can cover a choice or an entire week. Keep it once per course.
+  function assignmentTable(found) {
+    const table=[['course','institution','code','title','term','instructor','area','deadline_or_meeting','instructions','reading_evidence','locator','source','sha256']];
+    for (const {c} of found) for (const t of c.tasks) {
+      table.push([c.id,c.institution,c.code,c.title,c.term,c.instructor,c.region.area,t.deadline_or_meeting,
+        t.instructions,t.reading_evidence,t.locator,t.source,c.sha256]);
+    }
+    return table;
+  }
+
+  function saveTable(table,filename) {
     const tsv=table.map(line=>line.map(v=>/^[=+@-]/.test(v)?"'"+v:v).join('\t')).join('\n')+'\n';
     const a=document.createElement('a');
     a.href=URL.createObjectURL(new Blob([tsv],{type:'text/tab-separated-values;charset=utf-8'}));
-    a.download='Blackball-readings.tsv';
+    a.download=filename;
     a.click();
     setTimeout(()=>URL.revokeObjectURL(a.href),30000);
   }
@@ -274,12 +297,17 @@ const syllabusGuide = (() => {
       control('count').textContent=countLabel(found.reduce((n,h)=>n+h.items.length,0),'reading record')+' in '+countLabel(found.length,'list')
         +(regional?' · '+countLabel(new Set(found.map(h=>h.c.institution)).size,'school'):'');
       control('export').disabled=!found.length;
+      if (regional) {
+        const n=found.reduce((sum,h)=>sum+h.c.tasks.length,0);
+        control('tasks').disabled=!n;
+        control('tasks').textContent='Save '+countLabel(n,'assignment record')+' for these lists';
+      }
       control('results').innerHTML=found.length ? found.slice(0,limit).map(({c,items})=>{
         const sample=items[0], title=sample.title+(sample.portion?' · '+sample.portion:'');
         return `<article class="la-hit"><div>
           <span class="sg-code">${html(c.institution)} · ${html(c.term||(c.kind==="program list"?"Program list":"Term not stated"))}</span>
           <h3>${jump(artsRoute(c.id),[c.code,c.title].filter(Boolean).join(' · '))}</h3>
-          <p class="sg-by">${html([c.subject,c.instructor,c.kind].filter(Boolean).join(' · '))}</p>
+          <p class="sg-by">${html([c.subject,c.instructor,c.kind,c.tasks.length?countLabel(c.tasks.length,'assignment record'):''].filter(Boolean).join(' · '))}</p>
           <p>${badge(sample.status)} ${html(sample.author?sample.author+' · ':'')}${html(title)}</p></div>
           <div class="la-actions">${jump(artsRoute(c.id),items.length===c.items.length?countLabel(items.length,'record'):items.length+' of '+c.items.length+' match')}
           ${first && first.id!==c.id ? listPair(first.id,c.id)
@@ -301,11 +329,12 @@ const syllabusGuide = (() => {
       update();
     }
     control('reset').onclick=()=>{
-      Object.assign(filters,blankFilters(),regional?{area:'',country:''}:{});
+      Object.assign(filters,regional?regionalDefaults:blankFilters());
       bind();
     };
     control('more').onclick=()=>{limit+=30; results();};
     control('export').onclick=()=>saveMatches(found);
+    if (regional) control('tasks').onclick=()=>saveTable(assignmentTable(found),'Blackball-assignments.tsv');
     document.querySelector('.la-index').onclick=event=>{
       const button=event.target.closest('[data-pin]');
       if (button) {pinned=button.dataset.pin; results(); control('query').focus();}
@@ -333,11 +362,15 @@ const syllabusGuide = (() => {
       <p>${html(p.requirements)}</p><p class="sg-locator">${source(p.source,p.year||'Catalog year unstated')} · ${html(p.locator)}</p>
       <p class="sg-locator">The catalog may describe another year or an elective. A course match does not make this reading a degree requirement.</p></details>`).join(''):
       '<p class="sg-locator">Course evidence only. No program link verified for this list.</p>';
-    return `<div class="sg-code">${html(c.institution)}${r?' · '+html(r.country):''}</div>
+    const work=c.tasks.length?`<details class="la-work"><summary>Student work · ${countLabel(c.tasks.length,'record')}</summary>
+      ${c.tasks.map(t=>`<section><h4>${html(t.deadline_or_meeting)}</h4><p>${html(t.instructions)}</p>
+        <p class="sg-note">${html(t.reading_evidence)}</p>
+        <p class="sg-locator">${source(t.source,t.locator)}</p></section>`).join('')}</details>`:'';
+    return `<div class="sg-code">${html(c.institution)}${r?' · '+html(r.area)+' · '+html(r.country):''}</div>
       <h3>${html(c.title)}</h3>
       <p>${html([c.code,c.term||(c.kind==='program list'?'Undated program list':'Term not stated'),c.instructor].filter(Boolean).join(' · '))}</p>
       <p class="sg-note">${html(c.scope)}</p>
-      <p>${source(c.source,'Open '+c.kind)}</p>
+      <p>${source(c.source,'Open '+c.kind)}</p>${work}
       <details class="sg-locator"><summary>Source fingerprint</summary>SHA-256 · ${html(c.sha256)}</details>${companion}${rules}`;
   }
 
@@ -505,6 +538,6 @@ const syllabusGuide = (() => {
       });
     }
   }
-  return {show, portableGuide, pairPage, matches, collection, filterLists, listNames, examples:[...examples,...regionalExamples], backRoute:()=>lastRoute};
+  return {show, portableGuide, pairPage, matches, collection, filterLists, assignmentTable, listNames, examples:[...examples,...regionalExamples], backRoute:()=>lastRoute};
 })();
 if (typeof module !== 'undefined') module.exports = syllabusGuide;

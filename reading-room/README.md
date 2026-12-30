@@ -8,19 +8,19 @@ Choose **Liberal arts** or open `#syllabi`. Try **Which books of the Iliad?** Re
 
 Use **Compare with…** to hold one course while searching for another. Search for *Forefathers* to compare Mickiewicz at Michigan and Wisconsin, or *Between Shades of Gray* for two Amarillo College schedules. The shared-reading filter matches the printed author and title after normalizing case, punctuation and accents. It cannot identify translations or resolve variant names.
 
-### Reading lists, 23 December 2026
+### Reading lists, 30 December 2026
 
-The [599 lists](web/data/arts-courses.tsv) draw on 403 primary documents at 40 schools. The selector separates St. John’s Annapolis and Santa Fe from its college-wide program. They count as one school here. The two Rutgers campuses have distinct offerings and count separately. The lists include 590 course or seminar records and nine program lists. Some syllabi cover multiple sections. An individual course can span many dated entries.
+The [623 lists](web/data/arts-courses.tsv) draw on 427 primary documents at 51 schools and programs. The selector separates St. John’s Annapolis and Santa Fe from its college-wide program. They count as one school here. The two Rutgers campuses have distinct offerings and count separately. The lists include 614 course or seminar records and nine program lists. Some syllabi cover multiple sections. An individual course can span many dated entries.
 
 | Area | Lists | [Reading records](web/data/arts-readings.tsv) |
 | --- | ---: | ---: |
 | English, composition and literature | 340 | 2,388 |
 | Humanities, seminars and Great Books programs | 57 | 2,164 |
 | History | 106 | 1,527 |
-| Regional languages, literature and history | 96 | 2,150 |
-| Total | 599 | 8,229 |
+| Regional languages, literature, film and history | 120 | 2,918 |
+| Total | 623 | 8,997 |
 
-**Required or scheduled through 2026** keeps 6,523 records from 432 dated lists. It omits undated and inferred terms, lists spanning 2027, program lists, optional items and works that appear only as named materials. Some sections report an academic year only. The full index includes 1,313 required, 5,485 scheduled, 1,211 listed and 220 optional records. It contains 3,432 distinct title strings. Author spellings, translations, anthologies and titles vary.
+**Required or scheduled through 2026** keeps 7,153 records from 453 dated lists. It omits representative syllabi, undated and inferred terms, lists spanning 2027, program lists, optional items and works that appear only as named materials. Some sections report an academic year only. The full index includes 1,449 required, 6,055 scheduled, 1,246 listed and 247 optional records. It contains 3,967 distinct title strings. Author spellings, translations, anthologies and titles vary.
 
 Use **Save matching rows as TSV** to export the filtered records with their sources. **Has a dumbphone edition** selects 254 records connected to 16 texts through [reviewed author and title pairs](web/data/arts-phone.tsv). The source page, translation and starting point are shown separately. The draft command has no recipient.
 
@@ -30,21 +30,34 @@ Course pages, department descriptions and program lists differ in what they esta
 
 ### Regional studies
 
-Choose **Regional studies** under **Liberal arts** or open `#syllabi/regions`. **How much Sindbad?** shows two assignments from Husain Haddawy’s translation in fall 2020 and three shorter portions for one day in spring 2023. **Required to optional** follows the same article between two Rochester syllabi. **The Polish Peasant** compares Wisconsin’s page ranges. **Lithuania: Independent Again** compares one excerpt with a series of readings in two Washington courses.
+Choose **Regional studies** under **Liberal arts** or open `#syllabi/regions`. Select **Has assignment details** to find a paper, exam or discussion. Open **Student work** on a course to see what the instructor asked for and which texts the instructions identify.
 
-| Primary area | Lists added | Readings added | All lists | All readings |
+| What changes from one course to the next? | First syllabus | Second syllabus |
+| --- | --- | --- |
+| When does the class finish *The Rainy Spell*? | [Rutgers, 2017](https://alc.rutgers.edu/images/Documents/jwm_rutgers_2017-spring_special-topics-syllabus.pdf#page=3) puts the story beside two other works on February 7. | [Hawaiʻi, 2023](https://eall.manoa.hawaii.edu/wp-content/uploads/2023/03/EALL-282-Syllabus-Spring-2023.pdf#page=6) divides the story between March 21 and 23. Page 273 appears in both parts. |
+| What would I do with Havel’s *The Power of the Powerless*? | [Florida politics, 2025](https://polisci.ufl.edu/wp-content/uploads/sites/223/CPO-3614-ODwyer-3.pdf#page=5) assigns pages 43–73 for an in-class essay. The question arrives when class begins. | [Florida cinema, 2025](https://ces.ufl.edu/wp-content/uploads/sites/162/SYLLABUS-MODERN-CZECH-CINEMA-Fall-2025.pdf#page=8) asks for a close reading of pages 168–174. Students who pick that unit can use Havel to explain what it means to live in truth. |
+| How long would I spend on *Season of Migration to the North*? | [Emory](https://piedmont.emory.edu/documents/2011/Elbousty_2011.pdf#page=4) pairs Tayeb Salih with *Postcolonial Ecologies* in week 13. The syllabus gives no term. | [UT Austin, 2010](https://utdirect.utexas.edu/apps/student/coursedocs/nlogon/download/726010/#page=5) divides the novel across November 16, 18 and 23. |
+| What happens to the draft of a paper on Rumi? | [UT Austin, 2014](https://utdirect.utexas.edu/apps/student/coursedocs/nlogon/download/4030401/) specifies peer review, a draft meeting with Michael Hillmann and ten pages for the term paper. | [Hillmann in 2020](https://utdirect.utexas.edu/apps/student/coursedocs/nlogon/download/10024263/) schedules discussion of subjects and papers. This syllabus leaves the term paper length open. |
+
+**Daisies** pairs a lesson in Prague with a screening and criticism at Florida. **How much Sindbad?** compares two UT Austin schedules. **Required to optional** follows one article between two Rochester syllabi. **The Polish Peasant** compares Wisconsin’s page ranges. **Lithuania: Independent Again** compares one excerpt with a series of readings at Washington.
+
+| Primary area | Lists added Dec 30 | Records added Dec 30 | All lists | All reading and film records |
 | --- | ---: | ---: | ---: | ---: |
-| Near Eastern | 23 | 507 | 28 | 695 |
-| Ukrainian | 16 | 378 | 19 | 468 |
-| Polish | 18 | 317 | 26 | 513 |
-| Lithuanian | 10 | 179 | 13 | 191 |
-| Baltic | 7 | 198 | 7 | 198 |
-| East European and Slavic | 1 | 41 | 3 | 85 |
-| Total | 75 | 1,620 | 96 | 2,150 |
+| Near Eastern | 8 | 271 | 36 | 966 |
+| Central European | 8 | 227 | 8 | 227 |
+| East Asian | 8 | 270 | 8 | 270 |
+| Ukrainian | 0 | 0 | 19 | 468 |
+| Polish | 0 | 0 | 26 | 513 |
+| Lithuanian | 0 | 0 | 13 | 191 |
+| Baltic | 0 | 0 | 7 | 198 |
+| East European and Slavic | 0 | 0 | 3 | 85 |
+| Total | 24 | 768 | 120 | 2,918 |
 
-There are 83 US lists at 21 schools and 13 lists at the University of Warsaw in Poland. Country identifies the institution. UT Austin contributes 22 lists and Florida 14. The [area table](web/data/arts-regions.tsv) assigns each list once. It includes Rice’s Commonwealth course in East European and Slavic. Filtering to **Lithuanian** gives 4 US lists at Washington and 9 in Warsaw. The wider Baltic surveys stay separate. Of 198 Warsaw readings, 178 are listed, 15 optional and 5 required. The regional date and assignment filter retains 1,583 readings on 77 lists at 19 schools.
+The [area table](web/data/arts-regions.tsv) assigns each list once. Country identifies the institution. There are 105 lists at 31 US institutions, 13 at the University of Warsaw, one at Anglo-American University in Prague and one at Budapest Semesters in Mathematics. Existing Polish, Ukrainian and Lithuanian lists keep their own labels. The regional date and assignment filter retains 2,213 records on 98 lists at 29 institutions. Ohio State’s representative syllabus and two undated outlines remain visible in the full index.
 
-**Compare requirements** opens [25 catalog records](web/data/arts-programs.tsv) at 15 schools. They describe 24 distinct programs and options, including six degrees or majors, four concentrations, ten minors, three certificates and one cluster. Compare Florida’s two certificate years to see how the Polish options changed. Published course or option codes match 36 regional lists. Check the year and any choice of topics. The other 60 lists have course evidence alone. Indiana Bloomington and Illinois Urbana-Champaign contribute catalog evidence only. Neither increases the school count.
+The [73 assignment records](web/data/arts-tasks.tsv) cover the 24 additions and an earlier Rumi course. A record can describe a recurring exercise or several drafts. The assignment export includes all documented tasks for the matching lists, once per task. A search for *The Rainy Spell* returns three reading rows and five course tasks. Open each task to see whether the instructor names a particular reading or leaves the choice open.
+
+**Compare requirements** opens [32 program records](web/data/arts-programs.tsv) at 19 schools. They describe 30 programs and options. Compare Florida’s two certificate years or see which courses its [spring 2026 minor schedule](https://ces.ufl.edu/wp-content/uploads/sites/162/ECES-Schedule-Spring-2026.pdf) puts in the core and elective groups. The Habsburgs course is one core option. A shared special-topics code alone cannot put a different topic in that group. Published course or option codes match 44 regional lists. The other 76 lists have course evidence alone. Indiana Bloomington and Illinois Urbana-Champaign contribute program evidence only.
 
 For an offline copy starting on this page, run `node reading-room/source/syllabus-edition.mjs Blackball-regional-studies.html --regional` from the repository root with a fresh filename. See [source selection and offline verification](source/regional/README.md).
 
