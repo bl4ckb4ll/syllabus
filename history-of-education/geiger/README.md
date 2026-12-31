@@ -50,3 +50,9 @@ IDs start with the chapter number, with 00 for the prologue. Every training reco
 For 03d the [legislative history](https://ncleg.gov/Files/Library/studies/1967/st11328.pdf#page=28) separates the 1804 appointment change from the 1805 change in board leadership. For 03e the [North Carolina historical record](https://www.dncr.nc.gov/blog/2023/12/08/hinton-james-1776-1847-d-13) gives 1798 for the first degrees. The indexed p. 118 gives 1797. For 10e keep the 1933 consolidation distinct from the 1934 Wayne name, as in the [university bulletin](https://assets.wayne.edu/bulletin/archive/wsu_79-80.pdf#page=7). Disagreement with a transcription alone does not identify the cause of the discrepancy.
 
 **Scope.** These are public development cases. Wording is held out within the experiment. The facts may occur elsewhere in pretraining and explanations. There is no claim to independent sampling, full passage verification against printed copies, or exhaustive coverage of the text or notes.
+
+## When is a question new?
+
+The [proposition review and separate assessment](assessment/) distinguish
+a change of wording from a new fact. Keep the six published reserve records
+out of any claim about previously unseen subject matter.
