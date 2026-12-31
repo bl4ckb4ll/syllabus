@@ -1,0 +1,59 @@
+name: Curriculum Pages
+on:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish this build to GitHub Pages
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+      - name: Check sources, editions and links
+        run: node reading-room/source/history/check.mjs
+      - name: Reject private, changed and linked inputs
+        run: node --test reading-room/source/pages/build.test.mjs
+      - name: Build only the curriculum
+        run: node reading-room/source/pages/build.mjs "${{ runner.temp }}/curriculum"
+      - name: Check the actual artifact and repeat the build
+        run: node reading-room/source/pages/check.mjs "${{ runner.temp }}/curriculum"
+      - name: Package reviewed HTML only
+        if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/syllabus' && github.repository == 'bl4ckb4ll/syllabus'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: ${{ runner.temp }}/curriculum
+          retention-days: 1
+  deploy:
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/syllabus' && github.repository == 'bl4ckb4ll/syllabus'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: curriculum-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the checked artifact
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

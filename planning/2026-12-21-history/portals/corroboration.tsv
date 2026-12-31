@@ -1,0 +1,5 @@
+id	status	format	sha256	redirect	url
+05ecd12ef2b1	extracted	pdf	dc3047ef360d4afb08be1b64be47e8000b6a192a8335f7aee5c7952b8ba312c8	-	https://www-s3-live.kent.edu/s3fs-root/s3fs-public/file/Academic_Scheduler_Banner_User_Guide.pdf?VersionId=wMFRjcn1bFTgqJ0UQZSOyduhQ.D3JVf_
+b2624850fa0a	extracted	html	658d4286a7e58bcd61c9c8765fe3de194ee6f988e0bfeb1f4efb0ed14ab85be8	-	https://www.kent.edu/stark/history-faculty
+4d89a7e1ba37	extracted	pdf	d39c3e843c8e8445f341995a2e49f2e1b19d2d5417c23eda7897cbf8b69157aa	-	https://catalog.kent.edu/colleges/sh/hist/history-ba/history-ba.pdf
+bbd222a20246	extracted	html	7b8b1af1845389bff826ed2afd1c2c3940b61fb73de77dcfa5ec7543a6e8dc67	-	https://history.osu.edu/course-information/course-descriptions/autumn-2026-undergraduate-course-descriptions

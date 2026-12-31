@@ -1,0 +1,551 @@
+school	domain	state	unitid	origin	support	assigned_documents	assignments	linked_documents
+Albertus Magnus College	albertus.edu	CT	128498	outline	direct			
+Alfred University	alfred.edu	NY	188641	outline	direct			
+Allegheny College	allegheny.edu	PA	210669	outline	direct			
+Alma College	alma.edu	MI	168591	outline	direct			
+Alvernia University	alvernia.edu	PA	210775	outline	direct			
+American Public University System	apus.edu	WV	449339	history	direct	0	0	0
+American University	american.edu	DC	131159	history	none	0	0	0
+Amherst College	amherst.edu	MA	164465	outline	direct			
+Andrews University	andrews.edu	MI		history	none	2	68	0
+Angelo State University	angelo.edu	TX	222831	outline	direct			
+Aquinas College	aquinas.edu	MI	168786	outline	direct			
+Arizona State University	asu.edu	AZ	104151	outline	direct			
+Asbury University	asbury.edu	KY	156213	outline	direct			
+Assumption University	assumption.edu	MA	164562	outline	direct			
+Auburn University	auburn.edu	AL	100858	history	direct	0	0	0
+Augsburg University	augsburg.edu	MN	173045	outline	direct			
+Augustana College	augustana.edu	IL	143084	outline	direct			
+Augustana University	augie.edu	SD	219000	outline	direct			
+Ave Maria University	avemaria.edu	FL	446048	outline	direct			
+Azusa Pacific University	apu.edu	CA	109785	outline	direct			
+Baker University	bakeru.edu	KS	154688	outline	direct			
+Ball State University	bsu.edu	IN	150136	outline	direct			
+Bard College	bard.edu	NY		outline	direct			
+Barnard College	barnard.edu	NY	189097	outline	direct			
+Barry University	barry.edu	FL	132471	outline	direct			
+Bates College	bates.edu	ME	160977	outline	direct			
+Baylor University	baylor.edu	TX	223232	outline	direct			
+Belmont Abbey College	belmontabbeycollege.edu	NC	197984	outline	direct			
+Beloit College	beloit.edu	WI	238333	outline	direct			
+Benedictine College	benedictine.edu	KS	154712	outline	direct			
+Bentley University	bentley.edu	MA	164739	outline	direct			
+Berea College	berea.edu	KY	156295	outline	direct			
+Berry College	berry.edu	GA		history	indexed	0	0	0
+Bethany Lutheran College	blc.edu	MN		history	none	5	191	0
+Bethel University	bethel.edu	MN	173160	outline	direct			
+Binghamton University	binghamton.edu	NY	196079	outline	direct			
+Biola University	biola.edu	CA	110097	outline	direct			
+Boise State University	boisestate.edu	ID	142115	history	direct	1	12	1
+Boston College	bc.edu	MA	164924	outline	direct			
+Boston University	bu.edu	MA	164988	history	direct	2	76	0
+Bowdoin College	bowdoin.edu	ME	161004	history	direct	0	0	0
+Bowie State University	bowiestate.edu	MD		history	none	2	20	0
+Bowling Green State University	bgsu.edu	OH	201441	outline	direct			
+Bradley University	bradley.edu	IL	143358	outline	direct			
+Brandeis University	brandeis.edu	MA	165015	outline	direct			
+Brigham Young University	byu.edu	UT	230038	outline	direct			
+Brown University	brown.edu	RI	217156	outline	direct			
+Bryn Mawr College	brynmawr.edu	PA	211273	outline	direct			
+Butler University	butler.edu	IN	150163	outline	direct			
+CUNY Bernard M Baruch College	baruch.cuny.edu	NY	190512	history	direct	0	0	0
+CUNY Brooklyn College	brooklyn.edu	NY	190549	outline	direct			
+CUNY City College of New York	ccny.cuny.edu	NY	190567	outline	direct			
+CUNY Hunter College	hunter.cuny.edu	NY	190594	history	indexed	0	0	0
+CUNY John Jay College of Criminal Justice	jjay.cuny.edu	NY	190600	outline	direct			
+CUNY Lehman College	lehman.cuny.edu	NY	190637	outline	direct			
+CUNY Queens College	qc.cuny.edu	NY	190664	outline	direct			
+CUNY York College	york.cuny.edu	NY	190691	history	none	0	0	0
+California Baptist University	calbaptist.edu	CA	110361	outline	direct			
+California Institute of Technology	caltech.edu	CA	110404	history	direct	2	45	0
+California Polytechnic State University, San Luis Obispo	calpoly.edu	CA	110422	outline	direct			
+California State Polytechnic University, Humboldt	humboldt.edu	CA	115755	outline	direct			
+California State Polytechnic University, Pomona	cpp.edu	CA	110529	outline	direct			
+California State University San Marcos	csusm.edu	CA		outline	direct			
+California State University, Bakersfield	csub.edu	CA	110486	outline	direct			
+California State University, Chico	csuchico.edu	CA	110538	outline	direct			
+California State University, Dominguez Hills	csudh.edu	CA	110547	outline	direct			
+California State University, Fresno	fresnostate.edu	CA	110556	outline	direct			
+California State University, Fullerton	fullerton.edu	CA	110565	outline	direct			
+California State University, Long Beach	csulb.edu	CA	110583	outline	direct			
+California State University, Northridge	csun.edu	CA	110608	outline	direct			
+California State University, San Bernardino	csusb.edu	CA	110510	outline	direct			
+California State University-East Bay	csueastbay.edu	CA	110574	history	direct	0	0	0
+California State University-Los Angeles	calstatela.edu	CA	110592	history	direct	0	0	0
+California State University-Sacramento	csus.edu	CA	110617	history	direct	2	11	0
+Calvary University	calvary.edu	MO		history	none	0	0	0
+Canisius University	canisius.edu	NY	189705	outline	direct			
+Carleton College	carleton.edu	MN	173258	outline	direct			
+Carnegie Mellon University	cmu.edu	PA	211440	outline	direct			
+Carroll College	carroll.edu	MT	180106	outline	direct			
+Carson-Newman University	cn.edu	TN	219806	outline	direct			
+Case Western Reserve University	case.edu	OH	201645	outline	direct			
+Centenary College of Louisiana	centenary.edu	LA	158477	outline	direct			
+Central College	central.edu	IA	153108	outline	direct			
+Central Connecticut State University	ccsu.edu	CT	128771	outline	direct			
+Centre College	centre.edu	KY	156408	outline	direct			
+Chaminade University of Honolulu	chaminade.edu	HI		history	none	4	25	0
+Clark University	clarku.edu	MA	165334	history	direct	0	0	0
+Clarke University	clarke.edu	IA	153126	outline	direct			
+Clemson University	clemson.edu	SC	217882	outline	direct			
+Cleveland State University	csuohio.edu	OH	202134	outline	direct			
+Coastal Carolina University	coastal.edu	SC	218724	outline	direct			
+Colby College	colby.edu	ME	161086	outline	direct			
+Colgate University	colgate.edu	NY	190099	outline	direct			
+College of Charleston	charleston.edu	SC	217819	history	indexed	3	41	0
+College of Saint Benedict and Saint John's University	csbsju.edu	MN	174747|174792	outline	direct			
+College of St. Scholastica	css.edu	MN	174899	outline	direct			
+College of the Holy Cross	holycross.edu	MA	166124	history	direct	0	0	0
+Colorado College	coloradocollege.edu	CO	126678	outline	direct			
+Colorado Mesa University	coloradomesa.edu	CO		history	none	0	0	0
+Colorado State University-Fort Collins	colostate.edu	CO	126818	history	direct	2	37	0
+Columbia University	columbia.edu	NY	190150	outline	direct			
+Conception Seminary College	conception.edu	MO	177083	outline	direct			
+Concordia College at Moorhead	concordiacollege.edu	MN	173300	outline	direct			
+Connecticut College	conncoll.edu	CT	128902	outline	direct			
+Converse University	converse.edu	SC	217961	outline	direct			
+Cornell University	cornell.edu	NY	190415	outline	direct			
+Creighton University	creighton.edu	NE	181002	outline	direct			
+Dallas Baptist University	dbu.edu	TX	224226	outline	direct			
+Dartmouth College	dartmouth.edu	NH	182670	outline	direct			
+DePaul University	depaul.edu	IL	144740	outline	direct			
+DePauw University	depauw.edu	IN	150400	outline	direct			
+Denison University	denison.edu	OH	202523	outline	direct			
+Dickinson College	dickinson.edu	PA	212009	history	direct	2	36	1
+Divine Word College	dwci.edu	IA	153241	outline	direct			
+Drake University	drake.edu	IA	153269	outline	direct			
+Drexel University	drexel.edu	PA	212054	outline	direct			
+Duke University	duke.edu	NC	198419	outline	direct			
+Duquesne University	duq.edu	PA	212106	outline	direct			
+East Tennessee State University	etsu.edu	TN	220075	outline	direct			
+Eastern Connecticut State University	easternct.edu	CT	129215	outline	direct			
+Eastern Illinois University	eiu.edu	IL	144892	outline	direct			
+Eastern Kentucky University	eku.edu	KY	156620	outline	direct			
+Eastern University	eastern.edu	PA	212133	outline	direct			
+Eastern Washington University	ewu.edu	WA	235097	outline	direct			
+Elmhurst University	elmhurst.edu	IL	144962	outline	direct			
+Elon University	elon.edu	NC	198516	outline	direct			
+Emmanuel College	emmanuel.edu	MA	165671	outline	direct			
+Emory University	emory.edu	GA	139658	history	direct	0	0	0
+Evangel University	evangel.edu	MO	177339	outline	direct			
+Fairfield University	fairfield.edu	CT	129242	outline	direct			
+Fayetteville State University	uncfsu.edu	NC		history	none	0	0	0
+Florida Agricultural and Mechanical University	famu.edu	FL		history	none	3	63	0
+Florida Atlantic University	fau.edu	FL	133669	history	indexed	0	0	0
+Florida Gulf Coast University	fgcu.edu	FL	433660	history	indexed	2	45	0
+Florida International University	fiu.edu	FL	133951	history	direct	5	63	0
+Florida Southern College	flsouthern.edu	FL	134079	outline	direct			
+Florida State University	fsu.edu	FL	134097	history	direct	0	0	0
+Fordham University	fordham.edu	NY	191241	outline	direct			
+Franklin & Marshall College	fandm.edu	PA	212577	outline	direct			
+Gannon University	gannon.edu	PA	212601	outline	direct			
+Geneva College	geneva.edu	PA	212656	outline	direct			
+George Mason University	gmu.edu	VA	232186	history	direct	0	0	0
+George Washington University	gwu.edu	DC	131469	outline	direct			
+Georgetown College	georgetowncollege.edu	KY	156745	outline	direct			
+Georgetown University	georgetown.edu	DC	131496	outline	direct			
+Georgia College & State University	gcsu.edu	GA	139861	outline	direct			
+Georgia Gwinnett College	ggc.edu	GA		history	none	0	0	0
+Georgia Institute of Technology-Main Campus	gatech.edu	GA		history	none	4	65	0
+Georgia State University	gsu.edu	GA	139940	outline	direct			
+Gettysburg College	gettysburg.edu	PA	212674	outline	direct			
+Gonzaga University	gonzaga.edu	WA	235316	outline	direct			
+Goucher College	goucher.edu	MD	162654	outline	direct			
+Grand Valley State University	gvsu.edu	MI	170082	outline	direct			
+Grinnell College	grinnell.edu	IA	153384	history	direct	0	0	0
+Grove City College	gcc.edu	PA	212805	outline	direct			
+Gustavus Adolphus College	gustavus.edu	MN	173647	outline	direct			
+Gwynedd Mercy University	gmercyu.edu	PA	212832	outline	direct			
+Hamilton College	hamilton.edu	NY	191515	outline	direct			
+Hampden-Sydney College	hsc.edu	VA	232256	outline	direct			
+Hanover College	hanover.edu	IN	150756	history	direct	1	13	0
+Harvard University	harvard.edu	MA	166027	history	indexed	0	0	0
+Haverford College	haverford.edu	PA	212911	outline	direct			
+Hendrix College	hendrix.edu	AR	107080	outline	direct			
+High Point University	highpoint.edu	NC	198695	outline	direct			
+Hillsdale College	hillsdale.edu	MI	170286	outline	direct			
+Hobart and William Smith Colleges	hws.edu	NY	191630	outline	direct			
+Hollins University	hollins.edu	VA	232308	outline	indexed			
+Holy Apostles College and Seminary	holyapostles.edu	CT	129534	outline	direct			
+Holy Cross College	hcc-nd.edu	IN	150774	outline	direct			
+Hope College	hope.edu	MI	170301	history	direct	0	0	0
+Houston Christian University	hc.edu	TX	225399	outline	direct			
+Howard University	howard.edu	DC	131520	outline	direct			
+Idaho State University	isu.edu	ID	142276	outline	direct			
+Illinois State University	illinoisstate.edu	IL	145813	outline	direct			
+Illinois Wesleyan University	iwu.edu	IL	145646	outline	direct			
+Indiana State University	indianastate.edu	IN	151324	history	none	0	0	0
+Indiana University Bloomington	bloomington.iu.edu	IN	151351	outline	direct			
+Indiana University Indianapolis	indianapolis.iu.edu	IN	151111	outline	direct			
+Indiana University Northwest	northwest.iu.edu	IN	151360	outline	direct			
+Indiana University South Bend	southbend.iu.edu	IN	151342	outline	direct			
+Indiana University Southeast	southeast.iu.edu	IN	151379	outline	direct			
+Indiana University of Pennsylvania	iup.edu	PA	213020	outline	direct			
+Iowa State University	iastate.edu	IA	153603	outline	direct			
+Ithaca College	ithaca.edu	NY	191968	outline	direct			
+Jackson State University	jsums.edu	MS		history	none	0	0	0
+John Carroll University	jcu.edu	OH	203368	outline	direct			
+Johns Hopkins University	jhu.edu	MD	162928	outline	direct			
+Juniata College	juniata.edu	PA	213251	outline	direct			
+Kalamazoo College	kzoo.edu	MI	170532	outline	direct			
+Kansas State University	k-state.edu	KS	155399	outline	direct			
+Kennesaw State University	kennesaw.edu	GA	486840	history	indexed	0	0	0
+Kent State University at Kent	kent.edu	OH	203517	history	indexed	0	0	0
+Kenyon College	kenyon.edu	OH	203535	history	direct	0	0	0
+King's College	kings.edu	PA	213321	history	direct	1	24	1
+Knox College	knox.edu	IL	146427	outline	direct			
+Kutztown University of Pennsylvania	kutztown.edu	PA	213349	outline	direct			
+La Sierra University	lasierra.edu	CA	117627	outline	direct			
+Lake Forest College	lakeforest.edu	IL	146481	outline	direct			
+Lawrence University	lawrence.edu	WI	239017	outline	direct			
+Lehigh University	lehigh.edu	PA	213543	outline	direct			
+Lenoir-Rhyne University	lr.edu	NC	198835	outline	direct			
+Lewis & Clark College	lclark.edu	OR	209056	history	direct	0	0	0
+Liberty University	liberty.edu	VA	232557	outline	direct			
+Lindsey Wilson University	lindsey.edu	KY		history	none	0	0	0
+Linfield University	linfield.edu	OR	209065	outline	direct			
+Longwood University	longwood.edu	VA		history	none	0	0	0
+Louisiana State University	lsu.edu	LA	159391	outline	direct			
+Loyola Marymount University	lmu.edu	CA	117946	outline	direct			
+Loyola University Chicago	luc.edu	IL	146719	history	indexed	0	0	0
+Loyola University Maryland	loyola.edu	MD	163046	outline	direct			
+Loyola University New Orleans	loyno.edu	LA	159656	history	direct	0	0	0
+Lycoming College	lycoming.edu	PA	213668	outline	direct			
+Macalester College	macalester.edu	MN	173902	history	direct	4	128	2
+Manhattan University	manhattan.edu	NY	192703	outline	direct			
+Marian University	marian.edu	IN	151786	outline	direct			
+Marquette University	marquette.edu	WI	239105	outline	direct			
+Marshall University	marshall.edu	WV		history	none	0	0	0
+Mary Baldwin University	marybaldwin.edu	VA		history	direct	0	0	0
+Maryville College	maryvillecollege.edu	TN	220710	outline	direct			
+Massachusetts College of Liberal Arts	mcla.edu	MA	167288	outline	direct			
+Massachusetts Institute of Technology	mit.edu	MA	166683	history	direct	10	328	5
+Mercer University	mercer.edu	GA	140447	outline	direct			
+Metropolitan State University (Minnesota)	metrostate.edu	MN	174020	outline	direct			
+Metropolitan State University of Denver	msudenver.edu	CO	127565	outline	direct			
+Miami University-Oxford	miamioh.edu	OH	204024	history	direct	0	0	0
+Michigan State University	msu.edu	MI	171100	outline	direct			
+Middle Tennessee State University	mtsu.edu	TN	220978	history	direct	5	22	1
+Middlebury College	middlebury.edu	VT	230959	history	direct	0	0	0
+Midwestern State University	msutexas.edu	TX		history	none	5	74	0
+Millersville University of Pennsylvania	millersville.edu	PA	214041	outline	direct			
+Millsaps College	millsaps.edu	MS	175980	outline	direct			
+Minnesota State University, Mankato	mnsu.edu	MN	173920	outline	direct			
+Mississippi State University	msstate.edu	MS	176080	outline	direct			
+Mississippi Valley State University	mvsu.edu	MS		history	none	0	0	0
+Missouri State University-Springfield	missouristate.edu	MO	179566	history	direct	0	0	0
+Missouri University of Science and Technology	mst.edu	MO	178411	outline	direct			
+Missouri Western State University	missouriwestern.edu	MO	178387	history	none	2	25	0
+Montana State University	montana.edu	MT	180461	history	indexed	2	59	0
+Moravian University	moravian.edu	PA	214157	history	indexed	4	52	0
+Morehouse College	morehouse.edu	GA	140553	outline	direct			
+Morgan State University	morgan.edu	MD	163453	outline	direct			
+Mount Holyoke College	mtholyoke.edu	MA	166939	outline	direct			
+Mount Mercy University	mtmercy.edu	IA	154013	outline	direct			
+Mount Saint Mary's University	msmu.edu	CA	119173	outline	direct			
+Muhlenberg College	muhlenberg.edu	PA	214175	outline	direct			
+New College of Florida	ncf.edu	FL	262129	outline	direct			
+New Jersey Institute of Technology	njit.edu	NJ		history	none	2	34	0
+New Mexico State University	nmsu.edu	NM	188030	outline	direct			
+New York University	nyu.edu	NY	193900	outline	direct			
+Newlane University	newlane.edu	UT	496405	outline	direct			
+Newman University	newmanu.edu	KS	155335	outline	direct			
+Niagara University	niagara.edu	NY	193973	outline	direct			
+Norfolk State University	nsu.edu	VA		history	none	0	0	0
+North Carolina State University	ncsu.edu	NC	199193	outline	direct			
+Northeastern Illinois University	neiu.edu	IL	147776	outline	direct			
+Northeastern University	northeastern.edu	MA	167358	outline	direct			
+Northern Arizona University	nau.edu	AZ	105330	history	direct	1	2	1
+Northern Kentucky University	nku.edu	KY	157447	outline	direct			
+Northern Michigan University	nmu.edu	MI	171456	outline	direct			
+Northern State University	northern.edu	SD		history	none	0	0	0
+Northwest Missouri State University	nwmissouri.edu	MO	178624	outline	direct			
+Northwest Nazarene University	nnu.edu	ID	142461	outline	direct			
+Northwestern University	northwestern.edu	IL	147767	outline	direct			
+Notre Dame of Maryland University	ndm.edu	MD	163578	outline	direct			
+Nova Southeastern University	nova.edu	FL	136215	outline	direct			
+Oakland University	oakland.edu	MI	171571	outline	direct			
+Oberlin College	oberlin.edu	OH	204501	history	none	0	0	0
+Occidental College	oxy.edu	CA	120254	outline	direct			
+Oglethorpe University	oglethorpe.edu	GA	140696	outline	direct			
+Ohio Dominican University	ohiodominican.edu	OH	204617	outline	direct			
+Ohio State University-Main Campus	osu.edu	OH	204796	history	direct	2	27	0
+Ohio University-Main Campus	ohio.edu	OH	204857	outline	direct			
+Oklahoma City University	okcu.edu	OK	207458	outline	direct			
+Oklahoma State University	okstate.edu	OK	207388	outline	direct			
+Old Dominion University	odu.edu	VA	232982	history	direct	1	1	0
+Oregon State University	oregonstate.edu	OR	209542	outline	direct			
+Pacific Lutheran University	plu.edu	WA	236230	outline	direct			
+Pennsylvania State University (University Park)	psu.edu	PA	214777	outline	direct			
+Pepperdine University	pepperdine.edu	CA	121150	outline	direct			
+Pitzer College	pitzer.edu	CA	121257	outline	direct			
+Point Loma Nazarene University	pointloma.edu	CA	121309	history	direct	3	36	3
+Pomona College	pomona.edu	CA	121345	outline	direct			
+Portland State University	pdx.edu	OR	209807	history	direct	0	0	0
+Princeton University	princeton.edu	NJ	186131	history	indexed	4	74	0
+Principia College	principiacollege.edu	IL	148016	outline	direct			
+Providence College	providence.edu	RI	217402	outline	direct			
+Purdue University-Main Campus	purdue.edu	IN	243780	history	direct	10	297	0
+Quinnipiac University	qu.edu	CT	130226	outline	direct			
+Ramapo College of New Jersey	ramapo.edu	NJ	186201	outline	direct			
+Reed College	reed.edu	OR	209922	history	indexed	0	0	0
+Regis University	regis.edu	CO	127918	outline	direct			
+Rhode Island College	ric.edu	RI	217420	outline	direct			
+Rhodes College	rhodes.edu	TN	221351	outline	direct			
+Rice University	rice.edu	TX	227757	history	direct	0	0	0
+Roanoke College	roanoke.edu	VA	233426	outline	direct			
+Rollins College	rollins.edu	FL	136950	outline	direct			
+Roosevelt University	roosevelt.edu	IL	148487	outline	direct			
+Rowan University	rowan.edu	NJ	184782	outline	direct			
+Rutgers University-Camden	camden.rutgers.edu	NJ	186371	history	direct	0	0	0
+Rutgers University-New Brunswick	rutgers.edu	NJ	186380	history	direct	4	74	0
+Rutgers University-Newark	newark.rutgers.edu	NJ	186399	history	direct	0	0	0
+SUNY Buffalo State University	buffalostate.edu	NY	196130	history	direct	0	0	0
+SUNY Geneseo	geneseo.edu	NY	196167	outline	direct			
+SUNY New Paltz	newpaltz.edu	NY	196176	outline	direct			
+Sacred Heart University	sacredheart.edu	CT	130253	outline	direct			
+Saint Joseph's University	sju.edu	PA	215770	outline	indexed			
+Saint Louis University	slu.edu	MO	179159	outline	direct			
+Saint Mary's College of California	stmarys-ca.edu	CA	123554	outline	direct			
+Saint Mary’s College	saintmarys.edu	IN	152390	outline	direct			
+Saint Peter's University	saintpeters.edu	NJ	186432	outline	direct			
+Saint Vincent College	stvincent.edu	PA	215798	outline	direct			
+Salve Regina University	salve.edu	RI	217536	outline	direct			
+Sam Houston State University	shsu.edu	TX	227881	history	direct	1	3	0
+Samford University	samford.edu	AL	102049	outline	direct			
+San Diego State University	sdsu.edu	CA	122409	history	direct	0	0	0
+San Francisco State University	sfsu.edu	CA	122597	outline	direct			
+San Jose State University	sjsu.edu	CA	122755	history	direct	6	99	0
+Santa Clara University	scu.edu	CA	122931	outline	direct			
+Seton Hall University	shu.edu	NJ	186584	outline	indexed			
+Simpson College	simpson.edu	IA	154350	outline	direct			
+Skidmore College	skidmore.edu	NY	195526	outline	direct			
+Slippery Rock University of Pennsylvania	sru.edu	PA	216038	outline	direct			
+Smith College	smith.edu	MA	167835	outline	direct			
+Sonoma State University	sonoma.edu	CA	123572	outline	direct			
+Southeast Missouri State University	semo.edu	MO	179557	outline	direct			
+Southern Illinois University Carbondale	siu.edu	IL	149222	outline	direct			
+Southern Illinois University Edwardsville	siue.edu	IL	149231	history	direct	0	0	0
+Southern Methodist University	smu.edu	TX	228246	history	direct	0	0	0
+Southern Utah University	suu.edu	UT	230603	history	indexed	10	153	0
+Southern Virginia University	svu.edu	VA	233611	outline	indexed			
+Southwestern University	southwestern.edu	TX	228343	outline	direct			
+Spelman College	spelman.edu	GA	141060	outline	direct			
+Spring Hill College	shc.edu	AL	102234	outline	direct			
+St. Ambrose University	sau.edu	IA	154235	outline	direct			
+St. Bonaventure University	sbu.edu	NY	195164	outline	direct			
+St. Catherine University	stkate.edu	MN	175005	outline	direct			
+St. Edward's University	stedwards.edu	TX	227845	outline	direct			
+St. Francis College	sfc.edu	NY	195173	outline	direct			
+St. John's University	stjohns.edu	NY	195809	outline	direct			
+St. Lawrence University	stlawu.edu	NY	195216	outline	direct			
+St. Mary's University (San Antonio)	stmarytx.edu	TX	228149	outline	direct			
+St. Norbert College	snc.edu	WI	239716	outline	direct			
+St. Olaf College	stolaf.edu	MN	174844	outline	direct			
+Stanford University	stanford.edu	CA	243744	outline	direct			
+State University of New York at Cortland	cortland.edu	NY	196149	history	direct	2	22	0
+Stephen F Austin State University	sfasu.edu	TX	228431	history	none	8	23	0
+Stetson University	stetson.edu	FL	137546	outline	direct			
+Stevens Institute of Technology	stevens.edu	NJ		outline	direct			
+Stony Brook University	stonybrook.edu	NY	196097	outline	direct			
+Suffolk University	suffolk.edu	MA	168005	outline	direct			
+Sul Ross State University	sulross.edu	TX		history	none	0	0	0
+Syracuse University	syracuse.edu	NY	196413	outline	direct			
+Taylor University	taylor.edu	IN	152530	outline	direct			
+Temple University	temple.edu	PA	216339	outline	direct			
+Texas A & M International University	tamiu.edu	TX		history	none	0	0	0
+Texas A & M University-Corpus Christi	tamucc.edu	TX	224147	history	direct	0	0	0
+Texas A&M University-College Station	tamu.edu	TX	228723	history	direct	0	0	0
+Texas A&M University-San Antonio	tamusa.edu	TX		history	none	9	64	0
+Texas Christian University	tcu.edu	TX	228875	outline	direct			
+Texas Lutheran University	tlu.edu	TX	228981	outline	direct			
+Texas Southern University	tsu.edu	TX		history	none	0	0	0
+Texas State University	txst.edu	TX	228459	history	direct	4	27	3
+Texas Tech University	ttu.edu	TX	229115	outline	direct			
+The Catholic University of America	catholic.edu	DC	131283	outline	direct			
+The College of Idaho	collegeofidaho.edu	ID	142294	outline	direct			
+The College of New Jersey	tcnj.edu	NJ	187134	outline	direct			
+The New School	newschool.edu	NY	193654	outline	direct			
+The University of Tennessee-Chattanooga	utc.edu	TN		history	none	0	0	0
+The University of Texas at Austin	utexas.edu	TX	228778	history	direct	4	106	0
+The University of Texas at Dallas	utdallas.edu	TX	228787	history	direct	6	137	5
+The University of Texas at El Paso	utep.edu	TX	228796	history	indexed	9	205	8
+The University of Texas at Tyler	uttyler.edu	TX		history	none	0	0	0
+The University of the South	sewanee.edu	TN	221519	outline	direct			
+Thiel College	thiel.edu	PA	216357	outline	direct			
+Thomas More University	thomasmore.edu	KY	157809	outline	direct			
+Towson University	towson.edu	MD	164076	outline	direct			
+Trinity College	trincoll.edu	CT	130590	history	direct	0	0	0
+Trinity University	trinity.edu	TX	229267	outline	direct			
+Truman State University	truman.edu	MO		history	none	0	0	0
+Tufts University	tufts.edu	MA	168148	outline	direct			
+Tulane University	tulane.edu	LA	160755	outline	direct			
+United States Military Academy	westpoint.edu	NY	197036	outline	direct			
+University at Albany	albany.edu	NY	196060	outline	direct			
+University of Akron	uakron.edu	OH	200800	outline	direct			
+University of Alabama	ua.edu	AL	100751	outline	direct			
+University of Alabama at Birmingham	uab.edu	AL	100663	outline	direct			
+University of Alaska Anchorage	uaa.alaska.edu	AK	102553	outline	direct			
+University of Alaska Fairbanks	uaf.edu	AK	102614	history	direct	0	0	0
+University of Arizona	arizona.edu	AZ	104179	history	direct	0	0	0
+University of Arkansas at Little Rock	ualr.edu	AR	106245	outline	direct			
+University of Arkansas at Monticello	uamont.edu	AR		history	none	0	0	0
+University of Arkansas-Fayetteville	uark.edu	AR	106397	outline	direct			
+University of California, Berkeley	berkeley.edu	CA	110635	outline	direct			
+University of California, Davis	ucdavis.edu	CA	110644	outline	direct			
+University of California, Irvine	uci.edu	CA	110653	outline	direct			
+University of California, Los Angeles	ucla.edu	CA	110662	outline	direct			
+University of California, Merced	ucmerced.edu	CA	445188	outline	direct			
+University of California, Riverside	ucr.edu	CA	110671	outline	direct			
+University of California, San Diego	ucsd.edu	CA	110680	outline	direct			
+University of California, Santa Cruz	ucsc.edu	CA	110714	outline	direct			
+University of California-Santa Barbara	ucsb.edu	CA	110705	history	direct	0	0	0
+University of Central Arkansas	uca.edu	AR	106704	outline	direct			
+University of Central Florida	ucf.edu	FL	132903	history	direct	9	155	2
+University of Central Missouri	ucmo.edu	MO	176965	outline	direct			
+University of Chicago	uchicago.edu	IL	144050	history	direct	2	37	0
+University of Cincinnati	uc.edu	OH	201885	outline	direct			
+University of Colorado Boulder	colorado.edu	CO	126614	history	direct	11	182	2
+University of Colorado Colorado Springs	uccs.edu	CO	126580	outline	direct			
+University of Colorado Denver	ucdenver.edu	CO	126562	outline	direct			
+University of Connecticut	uconn.edu	CT	129020	history	indexed	0	0	0
+University of Dallas	udallas.edu	TX	224323	outline	direct			
+University of Dayton	udayton.edu	OH	202480	outline	direct			
+University of Delaware	udel.edu	DE	130943	history	direct	1	8	0
+University of Denver	du.edu	CO	127060	outline	direct			
+University of Detroit Mercy	udmercy.edu	MI	169716	outline	direct			
+University of Dubuque	dbq.edu	IA	153278	outline	direct			
+University of Florida	ufl.edu	FL	134130	history	direct	0	0	0
+University of Georgia	uga.edu	GA	139959	outline	direct			
+University of Guam	uog.edu	GU		history	direct	4	92	2
+University of Hawaii at Hilo	hilo.hawaii.edu	HI	141565	history	direct	0	0	0
+University of Hawaiʻi at Mānoa	manoa.hawaii.edu	HI	141574	outline	direct			
+University of Houston	uh.edu	TX	225511	history	direct	3	44	0
+University of Houston-Clear Lake	uhcl.edu	TX		history	none	0	0	0
+University of Houston-Downtown	uhd.edu	TX	225432	history	none	0	0	0
+University of Idaho	uidaho.edu	ID	142285	history	direct	0	0	0
+University of Illinois Chicago	uic.edu	IL	145600	history	indexed	0	0	0
+University of Illinois Urbana-Champaign	illinois.edu	IL	145637	outline	direct			
+University of Indianapolis	uindy.edu	IN	151263	outline	direct			
+University of Iowa	uiowa.edu	IA	153658	history	direct	0	0	0
+University of Kansas	ku.edu	KS	155317	history	indexed	0	0	0
+University of Kentucky	uky.edu	KY	157085	history	direct	5	199	0
+University of La Verne	laverne.edu	CA	117140	outline	direct			
+University of Louisville	louisville.edu	KY	157289	outline	direct			
+University of Lynchburg	lynchburg.edu	VA	232609	outline	direct			
+University of Mary Washington	umw.edu	VA		outline	direct			
+University of Maryland-Baltimore County	umbc.edu	MD	163268	history	direct	4	107	1
+University of Maryland-College Park	umd.edu	MD	163286	history	direct	2	29	0
+University of Massachusetts Boston	umb.edu	MA	166638	outline	direct			
+University of Massachusetts Dartmouth	umassd.edu	MA	167987	outline	direct			
+University of Massachusetts Lowell	uml.edu	MA	166513	outline	direct			
+University of Massachusetts-Amherst	umass.edu	MA	166629	history	direct	4	57	1
+University of Memphis	memphis.edu	TN	220862	outline	direct			
+University of Miami	miami.edu	FL	135726	outline	direct			
+University of Michigan-Ann Arbor	umich.edu	MI	170976	history	direct	2	54	0
+University of Michigan–Dearborn	umdearborn.edu	MI	171137	outline	direct			
+University of Minnesota Morris	morris.umn.edu	MN	174251	outline	direct			
+University of Minnesota-Duluth	d.umn.edu	MN	174233	history	none	0	0	0
+University of Mississippi	olemiss.edu	MS	176017	history	indexed	8	57	3
+University of Missouri-Columbia	missouri.edu	MO	178396	history	direct	0	0	0
+University of Missouri–Kansas City	umkc.edu	MO	178402	outline	direct			
+University of Missouri–St. Louis	umsl.edu	MO	178420	outline	direct			
+University of Montana	umt.edu	MT	180489	outline	direct			
+University of Nebraska Omaha	unomaha.edu	NE	181394	outline	direct			
+University of Nebraska-Lincoln	unl.edu	NE	181464	history	direct	0	0	0
+University of Nevada-Las Vegas	unlv.edu	NV	182281	history	direct	4	102	1
+University of New Hampshire-Main Campus	unh.edu	NH	183044	history	direct	0	0	0
+University of New Mexico-Main Campus	unm.edu	NM	187985	history	direct	1	8	0
+University of North Carolina at Chapel Hill	unc.edu	NC	199120	outline	direct			
+University of North Carolina at Charlotte	charlotte.edu	NC	199139	outline	direct			
+University of North Carolina at Greensboro	uncg.edu	NC	199148	history	direct	0	0	0
+University of North Dakota	und.edu	ND	200280	history	direct	0	0	0
+University of North Florida	unf.edu	FL	136172	history	direct	0	0	0
+University of North Georgia	ung.edu	GA		history	none	0	0	0
+University of North Texas	unt.edu	TX	227216	history	direct	0	0	0
+University of North Texas at Dallas	untdallas.edu	TX		history	none	0	0	0
+University of Northern Colorado	unco.edu	CO	127741	outline	direct			
+University of Northern Iowa	uni.edu	IA	154095	history	direct	0	0	0
+University of Northwestern–St. Paul	unwsp.edu	MN	174491	outline	direct			
+University of Notre Dame	nd.edu	IN	152080	outline	direct			
+University of Oklahoma-Norman Campus	ou.edu	OK	207500	history	direct	0	0	0
+University of Oregon	uoregon.edu	OR	209551	history	indexed	10	223	2
+University of Pennsylvania	upenn.edu	PA	215062	outline	indexed			
+University of Pittsburgh-Pittsburgh Campus	pitt.edu	PA	215293	history	direct	1	17	0
+University of Portland	up.edu	OR	209825	outline	direct			
+University of Puerto Rico-Mayaguez	uprm.edu	PR		history	none	0	0	0
+University of Puget Sound	pugetsound.edu	WA	236328	outline	direct			
+University of Redlands	redlands.edu	CA	121691	outline	direct			
+University of Rhode Island	uri.edu	RI	217484	history	direct	1	1	1
+University of Richmond	richmond.edu	VA	233374	outline	direct			
+University of Rochester	rochester.edu	NY	195030	history	direct	4	129	0
+University of San Diego	sandiego.edu	CA	122436	outline	direct			
+University of Scranton	scranton.edu	PA	215929	outline	direct			
+University of South Alabama	southalabama.edu	AL	102094	outline	direct			
+University of South Carolina-Columbia	sc.edu	SC	218663	outline	direct			
+University of South Dakota	usd.edu	SD	219471	history	none	0	0	0
+University of South Florida	usf.edu	FL	137351	history	direct	0	0	0
+University of St. Thomas (Houston)	stthom.edu	TX	227863	outline	direct			
+University of St. Thomas (Minnesota)	stthomas.edu	MN	174914	outline	direct			
+University of Tampa	ut.edu	FL	137847	outline	direct			
+University of Texas Rio Grande Valley	utrgv.edu	TX	227368	outline	direct			
+University of Texas at Arlington	uta.edu	TX	228769	outline	direct			
+University of Texas at San Antonio	utsa.edu	TX	229027	outline	direct			
+University of Toledo	utoledo.edu	OH	206084	history	indexed	0	0	0
+University of Utah	utah.edu	UT	230764	history	direct	5	91	1
+University of Vermont	uvm.edu	VT	231174	outline	direct			
+University of Virginia	virginia.edu	VA	234076	outline	direct			
+University of Washington-Seattle Campus	washington.edu	WA	236948	history	direct	4	95	0
+University of West Florida	uwf.edu	FL	138354	history	direct	0	0	0
+University of Wisconsin-Madison	wisc.edu	WI	240444	history	direct	1	44	0
+University of Wisconsin-Milwaukee	uwm.edu	WI	240453	history	direct	0	0	0
+University of Wisconsin–Eau Claire	uwec.edu	WI	240268	outline	direct			
+University of Wisconsin–Green Bay	uwgb.edu	WI	240277	outline	direct			
+University of Wisconsin–La Crosse	uwlax.edu	WI	240329	outline	direct			
+University of Wisconsin–Oshkosh	uwosh.edu	WI	240365	outline	direct			
+University of Wisconsin–Parkside	uwp.edu	WI	240374	outline	direct			
+University of Wisconsin–Stevens Point	uwsp.edu	WI	240480	outline	direct			
+University of Wyoming	uwyo.edu	WY	240727	history	direct	0	0	0
+University of the Pacific	pacific.edu	CA	120883	outline	direct			
+Ursinus College	ursinus.edu	PA	216524	outline	direct			
+Utah State University	usu.edu	UT	230728	history	direct	0	0	0
+Utah Valley University	uvu.edu	UT	230737	outline	direct			
+Vanderbilt University	vanderbilt.edu	TN	221999	outline	direct			
+Villanova University	villanova.edu	PA	216597	outline	direct			
+Virginia Commonwealth University	vcu.edu	VA	234030	outline	direct			
+Virginia Tech	vt.edu	VA	233921	outline	direct			
+Wabash College	wabash.edu	IN	152673	outline	direct			
+Wake Forest University	wfu.edu	NC	199847	outline	direct			
+Warren Wilson College	warren-wilson.edu	NC	199865	outline	direct			
+Washburn University	washburn.edu	KS	156082	outline	direct			
+Washington College	washcoll.edu	MD	164216	outline	direct			
+Washington University in St. Louis	wustl.edu	MO	179867	outline	direct			
+Wayne State University	wayne.edu	MI	172644	outline	direct			
+Wellesley College	wellesley.edu	MA	168218	outline	direct			
+Wesleyan College	wesleyancollege.edu	GA		history	none	3	55	0
+Wesleyan University	wesleyan.edu	CT	130697	outline	direct			
+West Chester University of Pennsylvania	wcupa.edu	PA	216764	outline	direct			
+West Virginia Wesleyan College	wvwc.edu	WV	237969	outline	direct			
+Western Kentucky University	wku.edu	KY		history	direct	1	25	0
+Western Michigan University	wmich.edu	MI	172699	history	direct	0	0	0
+Western Oregon University	wou.edu	OR	210429	outline	direct			
+Western Washington University	wwu.edu	WA	237011	outline	direct			
+Westfield State University	westfield.ma.edu	MA		history	none	0	0	0
+Westminster College (Missouri)	wcmo.edu	MO	179946	outline	direct			
+Westminster University	westminsteru.edu	UT	230807	outline	direct			
+Westmont College	westmont.edu	CA	125727	history	none	0	0	0
+Wheaton College	wheaton.edu	IL	149781	outline	direct			
+Whitman College	whitman.edu	WA	237057	outline	direct			
+Whittier College	whittier.edu	CA	125763	outline	direct			
+Wichita State University	wichita.edu	KS	156125	outline	direct			
+Willamette University	willamette.edu	OR	210401	history	direct	0	0	0
+William & Mary	wm.edu	VA	231624	outline	direct			
+William Paterson University of New Jersey	wpunj.edu	NJ	187444	history	indexed	0	0	0
+Williams College	williams.edu	MA	168342	outline	direct			
+Wittenberg University	wittenberg.edu	OH	206525	outline	direct			
+Wofford College	wofford.edu	SC	218973	outline	direct			
+Wright State University-Main Campus	wright.edu	OH	206604	history	none	0	0	0
+Xavier University	xavier.edu	OH	206622	outline	direct			
+Yale University	yale.edu	CT	130794	history	direct	3	82	0
+Yeshiva University	yu.edu	NY	197708	history	direct	1	29	0
+Youngstown State University	ysu.edu	OH	206695	history	direct	1	6	0

@@ -4,9 +4,13 @@ The Reading Room opens a work at a place a student was assigned to read. The she
 
 ## History degree paths
 
-Open **History majors** in the Reading Room for three sequences drawn from public syllabi. Grinnell's eight courses form a chronological 32-credit example checked against the archived 2020–21 entry catalog. Florida State shows a 13-course, 39-credit example across class years. Miami shows a 12-course, 36-credit example with the formal pre-1500 designation still open. The latter two use Fall 2026 sections. [Syllabi and degree rules](../planning/2026-11-28-history-majors/README.md)
+[Open the History catalog](https://bl4ckb4ll.github.io/syllabus/) or [build this revision locally](source/pages/README.md). It includes the History catalog, comparison and coverage views. Reader accounts, notes, full texts and the optional study service stay outside this edition.
 
-The three paths preserve 79 Grinnell, 47 Florida State and 44 Miami reading records. Each course shows the recorded portion, edition and syllabus location where available. Some assignments give a chapter or source volume. Unnamed reserves and individual projects can add further reading. An existing Reading Room work page opens separately from the degree-path assignment and carries its own edition and access information. [Degree-path provenance](../planning/2026-11-29-history-bookshelves/README.md)
+Open **History majors** to search books, authors and courses across 198 schools. Choose **Compare two courses** to see which titles two sections share and how much of each text they assign. Try the two Boston University sections of HI 200 or compare [the pages of Elsa Barkley Brown assigned at Corpus Christi](https://bl4ckb4ll.github.io/syllabus/#degree-path/compare/tamucc-mbgnd2oro~tamucc-wiqg74cn2). Open **School coverage** to filter the [national search](../planning/2026-12-21-history/batch/README.md) by state, program reporting and evidence. Select **Positive · states + DC** to see 1,199 reporting units with completions. Of these, 286 have a documented major rule and 172 have explicit assignments or schedules. At 40 units the evidence connects an assignment to a course in the major. Eleven schools have example paths. The Arkansas at Monticello example draws on ten years of syllabi to show one possible set of 11 courses. The Chattanooga example leaves a World history course and two electives open. Chicago has a collection of surveys, electives and research colloquia. The [source guide](source/history/README.md) explains the public syllabus searches, Common Crawl queries, reading tables and unresolved gaps.
+
+The 5,880 records include repeated assignments, recommended material, bookstore adoptions and some proposals in a cancelled class. The reading index preserves course-specific portions and sources. Grinnell has a dated 32-credit sequence. Florida State and Miami use one term’s offerings across class years. Miami’s pre-1500 designation remains open. USF separates 30 major credits from six admission credits.
+
+Each record has Archive.org and AbeBooks searches. AbeBooks links may earn an affiliate commission. 1,598 records also link to specific Archive items. Access may be restricted. Use the dumbphone filter to see the 165 course records linked to a reader edition. Check its translation and starting passage before relying on it for an assignment.
 
 ## Run and edit
 
@@ -52,3 +56,9 @@ To add an offering, keep the syllabus repository’s existing acquisition conven
 ## Reader assets
 
 The built-in texts are generated data in `web/text`, loaded only when opened. The provenance TSV records the exact upstream Git blob, SHA-256, catalog record and scope of the work. Obtain inputs from those pinned sources under the names listed in the table. With Python and lxml installed, run `python3 reading-room/source/rebuild_texts.py INPUT_DIRECTORY reading-room/web/text`. It runs the extractors, checks source and output, and combines their provenance records. Opening, downloading or hearing a copy is independent of the reader’s explicit completion mark.
+
+## Philosophy
+
+Open **Philosophy** for 4,835 assigned reading records across 68 schools, including specific chapters, dates, sources and editions where available. [Review scope, evidence and access](source/philosophy/README.md) describe all 349 documents and the independent program review for 167 schools.
+
+Choose **Compare philosophy curricula** for 383 additional program outlines and selected rules at 123 schools from the original sample. [Compare schools offline](source/philosophy/README.md#compare-major-requirements).

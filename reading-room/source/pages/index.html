@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-{{jsHash}}'; style-src 'sha256-{{cssHash}}'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#181b1a">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Explore history reading lists at US colleges, compare two sections and follow each assignment back to its source.">
+<title>What do history majors read? · Blackball</title>
+<link rel="icon" href="data:,">
+<style>{{css}}</style>
+</head>
+<body>
+<button class="skip" type="button">Skip to content</button>
+<header class="masthead"><div class="wrap mast-inner">
+  <a class="brand" href="#degree-path"><span class="brandmark" aria-hidden="true"></span><b>Blackball</b></a>
+  <span class="brand-section">Reading Room</span>
+  <nav aria-label="Main navigation">
+    <a href="#degree-path">History majors</a>
+    <a href="#degree-path/compare">Compare courses</a>
+    <a href="#degree-path/coverage">Coverage</a>
+  </nav>
+</div></header>
+<template id="introduction">
+  <section class="welcome">
+    <div>
+      <p class="overline">University reading lists</p>
+      <h1>What do history majors read?</h1>
+      <p class="sub">Look up a book, <a href="#degree-path/coverage">check major requirements</a> or see how two instructors teach the same course.</p>
+      <p class="figures"><span><b>{{schools}}</b> schools</span><span><b>{{courses}}</b> sections</span><span><b>{{records}}</b> reading records</span></p>
+    </div>
+    <a class="feature" href="#degree-path/compare/bu-200-s19~bu-200-f19">
+      <span class="overline">Boston University &nbsp;·&nbsp; HI 200</span>
+      <strong>Two versions of the same course</strong>
+      <span>Alexis Peri and James Johnson both assigned <i>The Return of Martin Guerre</i>. What else did each choose?</span>
+      <span class="action">Compare the 2019 sections &nbsp; →</span>
+    </a>
+  </section>
+</template>
+<main id="content" class="wrap" tabindex="-1">
+  <noscript>Enable JavaScript to browse the collection. You can also <a href="{{guide}}">read the research notes on GitHub</a>.</noscript>
+</main>
+<footer class="wrap footer">
+  <div><a href="#degree-path">Blackball · History majors</a> &nbsp; / &nbsp; <a href="{{guide}}">Sources and methods ↗</a></div>
+  <p>Lists include repeat assignments, optional works and bookstore listings. AbeBooks links may earn a commission. Archive access varies by edition.</p>
+</footer>
+<script type="application/json" id="font-licenses">{{licenses}}</script>
+<script type="application/json" id="catalog">{{data}}</script>
+<script>{{js}}</script>
+</body>
+</html>

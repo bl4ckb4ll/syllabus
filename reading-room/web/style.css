@@ -1347,3 +1347,74 @@ details[open]>summary:after {
   .study-first {gap:1.1rem}.study-choices {padding:1rem 0 0;border-left:0;border-top:1px solid var(--border)}
   .study-hit {display:block}.mast-inner nav {flex-wrap:wrap;gap:0 .7rem}
 }
+
+.history-search { display: grid; gap: .65rem; max-width: 42rem; margin: 0 0 1.5rem; }
+.history-search input[type=search] { width: 100%; min-width: 0; }
+.history-search input[type=checkbox] { accent-color: var(--gold); }
+.history-search label:first-child { font-weight: 650; }
+.history-search #result-count { margin: 0; }
+.history-results { margin-bottom: 2rem; }
+.history-results h2 { margin: 0 0 .3rem; }
+.history-results > .textlink { display: inline-block; margin-bottom: 1rem; }
+.book-access { margin: .85rem 0; padding: .85rem 1rem; background: var(--panel); border-left: 2px solid var(--gold); overflow-wrap: anywhere; }
+.book-access p { margin: 0; }
+.book-access p + p { margin-top: .55rem; }
+.book-access code { color: var(--paper); font-size: 1rem; user-select: all; }
+.book-access .sourceLine { display: flex; gap: .5rem 1.2rem; flex-wrap: wrap; align-items: baseline; }
+.book-access a { overflow-wrap: anywhere; }
+.degree-meta,.degree-reading summary,.degree-course summary { overflow-wrap: anywhere; }
+
+.history-rule { margin-block: .7rem; line-height: 1.5; max-width: 75ch; overflow-wrap: anywhere; }
+.history-rule summary { cursor: pointer; font-weight: 600; }
+.history-rule p { margin-block: .45rem; }
+.coverage-controls { display: grid; grid-template-columns: 1.5fr 1fr 1.4fr 1.5fr 1.4fr; gap: .85rem; margin-block: 1.6rem 1rem; }
+.coverage-note { max-width: 78ch; }
+.campus-list { margin: .75rem 0 1.4rem; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 0 1.5rem; }
+.campus { border-top: 1px solid var(--line); padding: 1rem 0; overflow-wrap: anywhere; }
+.campus h2 { font-size: 1.4rem; margin: .25rem 0; }
+.campus p { margin: .35rem 0; }
+.campus details { font-size: .9rem; }
+.campus summary { cursor: pointer; }
+#coverage-more[hidden] { display: none; }
+@media (max-width: 1080px) { .coverage-controls { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .coverage-controls { grid-template-columns: 1fr; } }
+
+.history-pairs { display: flex; flex-wrap: wrap; gap: .65rem 1.5rem; padding: 0 0 1.25rem; }
+.history-pair { display: grid; gap: 2rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.history-pair section { min-width: 0; overflow-wrap: anywhere; }
+.history-pair .study-field { margin-bottom: .65rem; }
+.history-pair select { max-width: 100%; min-width: 0; text-overflow: ellipsis; }
+.history-pair h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin: 1rem 0 .5rem; }
+.compare-reading { border-top: 1px solid var(--line); padding: .7rem 0; }
+.compare-reading > p { margin: .1rem 0 .35rem; }
+.compare-reading > .degree-reading { margin: .3rem 0; }
+@media (max-width: 690px) { .history-pair { grid-template-columns: minmax(0, 1fr); } }
+
+/* Philosophy keeps catalog rules separate from course documents. */
+.ph-view {max-width: 960px; margin:0 auto 3rem; overflow-wrap:anywhere}
+.ph-controls {display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:.6rem; margin:1.25rem 0}
+.ph-controls .searchbox input,.ph-controls select {width:100%; max-width:100%}
+.ph-controls>* {min-width:0}
+.ph-view .fold {margin:1rem 0}
+.ph-view .fold p {margin:.5rem 0}
+.ph-rule,.ph-work {border-top:1px solid var(--line); padding:1rem 0}
+.ph-view h2 {font-size:1.9rem; margin:1.5rem 0 .7rem}
+.ph-view h3 {font-size:1.35rem; line-height:1.25; margin:.45rem 0}
+.ph-view p {margin:.4rem 0}
+.ph-alert {color:var(--gold)}
+#ph-results {display:grid; gap:.85rem}
+#ph-count {margin-bottom:1rem}
+@media(max-width:780px){.ph-controls {grid-template-columns:1fr}}
+
+#ph-jump {max-width:100%; white-space:normal; text-align:left}
+
+.ph-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0}
+.ph-pair select {width:100%;max-width:100%}
+.ph-program {min-width:0;background:var(--panel);border:1px solid var(--border);padding:1.2rem;border-radius:12px}
+.ph-program:only-child {grid-column:1/-1}
+.ph-program h2 {line-height:1.12;margin:.5rem 0}
+.ph-program dt {color:var(--gold);font-weight:600;margin-top:1rem}
+.ph-program dd {margin:.15rem 0 .7rem}
+.ph-program .ph-rule {margin-top:1rem}
+.ph-program ul {padding-left:1.2rem}
+@media(max-width:660px){.ph-pair {grid-template-columns:1fr;gap:.6rem}}

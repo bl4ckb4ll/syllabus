@@ -1,0 +1,259 @@
+unitid	institution	state	domain	first2024	second2024	first2025	second2025	status	reason
+100706	University of Alabama in Huntsville	AL	uah.edu	1	2	2	1	first	catalog pending
+101693	University of Mobile	AL	umobile.edu	3		0		first	catalog pending
+106458	Arkansas State University	AR	astate.edu	4		2	2	first	catalog pending
+107141	John Brown University	AR	jbu.edu	1		4		first	catalog pending
+107512	Ouachita Baptist University	AR	obu.edu	2		1	2	first	catalog pending
+107558	University of the Ozarks	AR	ozarks.edu	1	2	0	1	first	catalog pending
+110413	California Lutheran University	CA	callutheran.edu	5		5	3	first	catalog pending
+110495	California State University-Stanislaus	CA	csustan.edu	8		4	2	first	catalog pending
+111948	Chapman University	CA	chapman.edu	19	3	8	4	first	catalog pending
+112260	Claremont McKenna College	CA	cmc.edu	7	8	8	11	first	catalog pending
+114813	Fresno Pacific University	CA	fresno.edu	0	1	2		first	catalog pending
+122612	University of San Francisco	CA	usfca.edu	9	2	9	2	first	catalog pending
+123165	Scripps College	CA	scrippscollege.edu	4	1	5	1	first	catalog pending
+123961	University of Southern California	CA	usc.edu	15	4	17	3	first	catalog pending
+125727	Westmont College	CA	westmont.edu	4	2	4	2	first	no major rule
+126669	Colorado Christian University	CO	ccu.edu	2		0	3	first	catalog pending
+127185	Fort Lewis College	CO	fortlewis.edu	4	3	3		first	catalog pending
+128328	United States Air Force Academy	CO	usafa.edu	9	4	8	2	first	catalog pending
+129525	University of Hartford	CT	hartford.edu	2	1	0		first	catalog pending
+130314	University of Saint Joseph	CT	usj.edu			0		zero	catalog pending
+130493	Southern Connecticut State University	CT	southernct.edu	3		1		first	catalog pending
+131159	American University	DC	american.edu	4	4	13	5	first	no major rule
+131450	Gallaudet University	DC	gallaudet.edu	1		0		first	catalog pending
+133492	Eckerd College	FL	eckerd.edu	3	3	2		first	catalog pending
+134945	Jacksonville University	FL	ju.edu	0	1	1		first	catalog pending
+136330	Palm Beach Atlantic University	FL	pba.edu	2		3		first	catalog pending
+137272	St. John Vianney College Seminary	FL	sjvcs.edu	10		11		first	catalog pending
+138600	Agnes Scott College	GA	agnesscott.edu	1		0	1	first	catalog pending
+138947	Clark Atlanta University	GA	cau.edu	0		1		first	catalog pending
+139311	Clayton  State University	GA	clayton.edu	0		0		zero	catalog pending
+139393	Covenant College	GA	covenant.edu	1		4	1	first	catalog pending
+139931	Georgia Southern University	GA	georgiasouthern.edu	17	3	20	5	first	catalog pending
+141185	Toccoa Falls College	GA	tfc.edu	0				zero	catalog pending
+141334	University of West Georgia	GA	westga.edu	3		5		first	catalog pending
+144351	Concordia University-Chicago	IL	cuchicago.edu	0		0		zero	catalog pending
+145619	Benedictine University	IL	ben.edu	1		0	2	first	catalog pending
+146612	Lewis University	IL	lewisu.edu	1		2		first	catalog pending
+147013	McKendree University	IL	mckendree.edu	0		0		zero	catalog pending
+147244	Millikin University	IL	millikin.edu	1	3	1	1	first	catalog pending
+147341	Monmouth College	IL	monmouthcollege.edu	1	2	0		first	catalog pending
+147660	North Central College	IL	northcentralcollege.edu	3	2	1	3	first	catalog pending
+147679	North Park University	IL	northpark.edu	1		0		first	catalog pending
+147703	Northern Illinois University	IL	niu.edu	6	1	7	2	first	catalog pending
+148405	Rockford University	IL	rockford.edu	0		0		zero	catalog pending
+148496	Dominican University	IL	dom.edu	1		0	1	first	catalog pending
+148627	Saint Xavier University	IL	sxu.edu	0		0		zero	catalog pending
+148654	University of Illinois Springfield	IL	uis.edu	2		5		first	catalog pending
+149505	Trinity Christian College	IL	trnty.edu	1		0		first	catalog pending
+150145	Bethel University	IN	betheluniversity.edu	1		0	1	first	catalog pending
+150455	Earlham College	IN	earlham.edu	0		1		first	catalog pending
+150534	University of Evansville	IN	evansville.edu			0	1	second_only	catalog pending
+150604	Franklin College	IN	franklincollege.edu	0		1		first	catalog pending
+150941	Huntington University	IN	huntington.edu	0				zero	catalog pending
+151306	University of Southern Indiana	IN	usi.edu	3	3	2		first	catalog pending
+151324	Indiana State University	IN	indianastate.edu	2		1	2	first	no major rule
+151777	Manchester University	IN	manchester.edu	0		3		first	catalog pending
+152600	Valparaiso University	IN	valpo.edu	0		0		zero	catalog pending
+153144	Coe College	IA	coe.edu	1	1	0	1	first	catalog pending
+153162	Cornell College	IA	cornellcollege.edu	0	2	4	2	first	catalog pending
+153250	Dordt University	IA	dordt.edu	0		0		zero	catalog pending
+153825	Loras College	IA	loras.edu	4	3	2	1	first	catalog pending
+153834	Luther College	IA	luther.edu	1	1			first	catalog pending
+155061	Fort Hays State University	KS	fhsu.edu	6		6		first	catalog pending
+155900	Southwestern College	KS	sckans.edu			1		first	catalog pending
+156286	Bellarmine University	KY	bellarmine.edu	0		1	3	first	catalog pending
+157386	Morehead State University	KY	moreheadstate.edu	1	1	1	1	first	catalog pending
+157818	Transylvania University	KY	transy.edu	3	2	1	3	first	catalog pending
+159939	University of New Orleans	LA	new.uno.edu	5		16		first	catalog pending
+160904	Xavier University of Louisiana	LA	xula.edu	1		1		first	catalog pending
+161253	University of Maine	ME	umaine.edu	5	1	6	3	first	catalog pending
+161554	University of Southern Maine	ME	usm.maine.edu	7		1		first	catalog pending
+162584	Frostburg State University	MD	frostburg.edu	1	1	1	2	first	catalog pending
+163462	Mount St. Mary's University	MD	msmary.edu	2	2	1		first	catalog pending
+163851	Salisbury University	MD	salisbury.edu	12	2	4	1	first	catalog pending
+163912	St. Mary's College of Maryland	MD	smcm.edu	1	2	5	4	first	catalog pending
+164270	McDaniel College	MD	mcdaniel.edu	3	1	4	5	first	catalog pending
+165024	Bridgewater State University	MA	bridgew.edu	2		5		first	catalog pending
+165529	Curry College	MA	curry.edu	0				zero	catalog pending
+165936	Gordon College	MA	gordon.edu	0	3	6		first	catalog pending
+166018	Hampshire College	MA	hampshire.edu	1		3		first	catalog pending
+166850	Merrimack College	MA	merrimack.edu	0	2	1		first	catalog pending
+167729	Salem State University	MA	salemstate.edu	0		3	3	first	catalog pending
+167783	Simmons University	MA	simmons.edu	1		1	1	first	catalog pending
+167792	Simon's Rock at Bard College	NY	simons-rock.edu	0		0		zero	catalog pending
+167996	Stonehill College	MA	stonehill.edu	2	3	1	4	first	catalog pending
+168254	Western New England University	MA	wne.edu	1		0		first	catalog pending
+168281	Wheaton College (Massachusetts)	MA	wheatoncollege.edu	6	1	3	3	first	catalog pending
+168528	Adrian College	MI	adrian.edu	1		1		first	catalog pending
+168546	Albion College	MI	albion.edu	3	2	2	1	first	catalog pending
+169080	Calvin University	MI	calvin.edu	2	4	5	8	first	catalog pending
+169248	Central Michigan University	MI	cmich.edu	2	1	0	1	first	catalog pending
+169798	Eastern Michigan University	MI	emich.edu	2	3	5	2	first	catalog pending
+170037	Cornerstone University	MI	cornerstone.edu	1		2		first	catalog pending
+171146	University of Michigan-Flint	MI	umflint.edu	1		2		first	catalog pending
+172033	Sacred Heart Major Seminary	MI	shms.edu	9		12		first	catalog pending
+172264	Siena Heights University	MI	sienaheights.edu	0		0		zero	catalog pending
+172334	Spring Arbor University	MI	springarbor.edu	1	3	1	1	first	catalog pending
+173665	Hamline University	MN	hamline.edu	2	1	2		first	catalog pending
+174066	University of Minnesota-Twin Cities	MN	twin-cities.umn.edu	23	4	21	8	first	catalog pending
+174233	University of Minnesota-Duluth	MN	d.umn.edu	5	3	5	3	first	no major rule
+174783	Saint Cloud State University	MN	stcloudstate.edu	3		2	1	first	catalog pending
+174817	Saint Mary's University of Minnesota	MN	smumn.edu	3		9		first	catalog pending
+175078	Southwest Minnesota State University	MN	smsu.edu	0	1	2		first	catalog pending
+176372	University of Southern Mississippi	MS	usm.edu	5	2			first	catalog pending
+177065	Columbia College	MO	ccis.edu	1		0		first	catalog pending
+177968	Lindenwood University	MO	lindenwood.edu	3	1	3	4	first	catalog pending
+178387	Missouri Western State University	MO	missouriwestern.edu	1		0		first	no major rule
+179043	Rockhurst University	MO	rockhurst.edu	1	4	1	2	first	catalog pending
+179894	Webster University	MO	webster.edu	4		2	1	first	catalog pending
+179955	William Jewell College	MO	jewell.edu	0	1	0	1	second_only	catalog pending
+180814	Bellevue University	NE	bellevue.edu	0		0		zero	catalog pending
+181127	Hastings College	NE	hastings.edu	0		0		zero	catalog pending
+181446	Nebraska Wesleyan University	NE	nebrwesleyan.edu	0				zero	catalog pending
+182290	University of Nevada-Reno	NV	unr.edu	15	5	12	1	first	catalog pending
+182980	New England College	NH	nec.edu	1		0		first	catalog pending
+183080	Plymouth State University	NH	plymouth.edu	0		0		zero	catalog pending
+183239	Saint Anselm College	NH	anselm.edu	1		4	2	first	catalog pending
+183822	Bloomfield College of Montclair State University	NJ	bloomfield.edu	0		0		zero	catalog pending
+184348	Drew University	NJ	drew.edu	8		5	4	first	catalog pending
+184603	Fairleigh Dickinson University-Metropolitan Campus	NJ	fdu.edu	0		0		zero	catalog pending
+184612	Felician University	NJ	felician.edu	0		0		zero	catalog pending
+184694	Fairleigh Dickinson University-Florham Campus	NJ	fdu.edu	0		0		zero	catalog pending
+185129	New Jersey City University	NJ	njcu.edu	3		2		first	catalog pending
+185590	Montclair State University	NJ	montclair.edu	7		10		first	catalog pending
+186283	Rider University	NJ	rider.edu	0		2		first	catalog pending
+186618	Saint Elizabeth University	NJ	steu.edu	0		0		zero	catalog pending
+188429	Adelphi University	NY	adelphi.edu	4		1		first	catalog pending
+190558	College of Staten Island CUNY	NY	csi.cuny.edu	4		4		first	catalog pending
+190576	CUNY Graduate School and University Center	NY	gc.cuny.edu	0		0		zero	catalog pending
+190691	CUNY York College	NY	york.cuny.edu	1		0		first	no major rule
+190716	D'Youville  University	NY	dyu.edu	0		0		zero	catalog pending
+191533	Hartwick College	NY	hartwick.edu	0	1	0	3	second_only	catalog pending
+191649	Hofstra University	NY	hofstra.edu	4	3	10	4	first	catalog pending
+191931	Iona University	NY	iona.edu	1	1	2	1	first	catalog pending
+192323	Le Moyne College	NY	lemoyne.edu	2		2		first	catalog pending
+192448	Long Island University	NY	liu.edu	0		0		zero	catalog pending
+192749	Manhattanville University	NY	mville.edu	1	2	1	1	first	catalog pending
+192819	Marist University	NY	marist.edu	5	1	4	3	first	catalog pending
+192864	Marymount Manhattan College	NY	mmm.edu	0		0		zero	catalog pending
+193292	Molloy University	NY	molloy.edu	0	3	0	1	second_only	catalog pending
+193353	Mount Saint Mary College	NY	msmc.edu	0		0		zero	catalog pending
+193399	University of Mount Saint Vincent	NY	mountsaintvincent.edu	1		1	2	first	catalog pending
+193584	Nazareth University	NY	www2.naz.edu	1		1		first	catalog pending
+194824	Rensselaer Polytechnic Institute	NY	rpi.edu	3		3		first	catalog pending
+195003	Rochester Institute of Technology	NY	rit.edu	0		3		first	catalog pending
+195474	Siena University	NY	siena.edu	2		2		first	catalog pending
+195544	St. Joseph's University-New York	NY	sjny.edu	1		1		first	catalog pending
+195720	St. John Fisher University	NY	sjf.edu	0		0		zero	catalog pending
+196088	University at Buffalo	NY	buffalo.edu	8	4	9	6	first	catalog pending
+196121	SUNY Brockport	NY	brockport.edu	2		1		first	catalog pending
+196158	SUNY at Fredonia	NY	fredonia.edu	1	1	1		first	catalog pending
+196185	SUNY Oneonta	NY	suny.oneonta.edu	1		5	2	first	catalog pending
+196194	State University of New York at Oswego	NY	oswego.edu	1		0	2	first	catalog pending
+196200	SUNY College at Potsdam	NY	potsdam.edu	0	2	0		second_only	catalog pending
+196219	SUNY at Purchase College	NY	purchase.edu	4	1	3	2	first	catalog pending
+196246	State University of New York at Plattsburgh	NY	plattsburgh.edu	0	1	0		second_only	catalog pending
+196866	Union College	NY	union.edu	2	6	3	3	first	catalog pending
+197045	Utica University	NY	utica.edu	0		0		zero	catalog pending
+197133	Vassar College	NY	vassar.edu	7		15	2	first	catalog pending
+197197	Wagner College	NY	wagner.edu	0		0		zero	catalog pending
+197869	Appalachian State University	NC	appstate.edu	14		14	1	first	catalog pending
+198385	Davidson College	NC	davidson.edu	8	3	6	2	first	catalog pending
+198464	East Carolina University	NC	ecu.edu	6	3	4	1	first	catalog pending
+198613	Guilford College	NC	guilford.edu	0		0		zero	catalog pending
+199111	University of North Carolina Asheville	NC	new.unca.edu	2		2		first	catalog pending
+200004	Western Carolina University	NC	wcu.edu	9	2	12	1	first	catalog pending
+200217	University of Mary	ND	umary.edu	18	3	9	4	first	catalog pending
+201104	Ashland University	OH	ashland.edu	1	2	1		first	catalog pending
+201195	Baldwin Wallace University	OH	bw.edu	2	1	2	1	first	catalog pending
+201548	Capital University	OH	capital.edu	4		0		first	catalog pending
+202763	The University of Findlay	OH	findlay.edu	0		0		zero	catalog pending
+203085	Heidelberg University	OH	heidelberg.edu	0		0		zero	catalog pending
+203128	Hiram College	OH	hiram.edu	0		0		zero	catalog pending
+203775	Malone University	OH	malone.edu	0	1			second_only	catalog pending
+204185	University of Mount Union	OH	mountunion.edu	0		0		zero	catalog pending
+204501	Oberlin College	OH	oberlin.edu	9	3	13	1	first	no major rule
+204635	Ohio Northern University	OH	onu.edu	1	2	1		first	catalog pending
+204802	Ohio University-Eastern Campus	OH	ohio.edu	0		0		zero	catalog pending
+204820	Ohio University-Chillicothe Campus	OH	ohio.edu	0		0		zero	catalog pending
+204839	Ohio University-Southern Campus	OH	ohio.edu	0		0		zero	catalog pending
+204848	Ohio University-Lancaster Campus	OH	ohio.edu	0		0		zero	catalog pending
+204866	Ohio University-Zanesville Campus	OH	ohio.edu	0		0		zero	catalog pending
+204909	Ohio Wesleyan University	OH	owu.edu	3	2	0	3	first	catalog pending
+204936	Otterbein University	OH	otterbein.edu	0		0		zero	catalog pending
+205027	Pontifical College Josephinum	OH	pcj.edu	5		0		first	catalog pending
+205957	Franciscan University of Steubenville	OH	franciscan.edu	33	4	31	10	first	catalog pending
+206437	Walsh University	OH	walsh.edu	0		0		zero	catalog pending
+206589	The College of Wooster	OH	wooster.edu	5	2	7	3	first	catalog pending
+206604	Wright State University-Main Campus	OH	wright.edu	3		2		first	no major rule
+206941	University of Central Oklahoma	OK	uco.edu	1		12		first	catalog pending
+207403	Oklahoma Baptist University	OK	okbu.edu	2		1		first	catalog pending
+208646	Eastern Oregon University	OR	eou.edu	0				zero	catalog pending
+209241	Mount Angel Seminary	OR	mountangelabbey.org	8		6		first	catalog pending
+209612	Pacific University	OR	pacificu.edu	5	2	2	1	first	catalog pending
+210571	Albright College	PA	albright.edu	0	2	1	1	first	catalog pending
+210739	DeSales University	PA	desales.edu	0		1	2	first	catalog pending
+211088	Arcadia University	PA	arcadia.edu	1		0	1	first	catalog pending
+211291	Bucknell University	PA	bucknell.edu	1	2	11	5	first	catalog pending
+212115	East Stroudsburg University of Pennsylvania	PA	esu.edu	4		4	1	first	catalog pending
+213367	La Salle University	PA	lasalle.edu	0		1		first	catalog pending
+213385	Lafayette College	PA	lafayette.edu	1	5	7	7	first	catalog pending
+213598	Lincoln University	PA	lincoln.edu	2		1		first	catalog pending
+213826	Marywood University	PA	marywood.edu	0		0	1	second_only	catalog pending
+213987	Mercyhurst University	PA	mercyhurst.edu	1		0		first	catalog pending
+213996	Messiah University	PA	messiah.edu	2	1	1		first	catalog pending
+214069	Misericordia University	PA	misericordia.edu	0		1		first	catalog pending
+215691	Rosemont College	PA	rosemont.edu	0		0		zero	catalog pending
+215743	Saint Francis University	PA	francis.edu	0		0		zero	catalog pending
+216047	Saint Charles Borromeo Seminary-Overbrook	PA	scs.edu	6		6		first	catalog pending
+216278	Susquehanna University	PA	susqu.edu	4	1	1		first	catalog pending
+216287	Swarthmore College	PA	swarthmore.edu	13	2	10	1	first	catalog pending
+216667	Washington & Jefferson College	PA	washjeff.edu	2		3	1	first	catalog pending
+216807	Westminster College	PA	westminster.edu	1		0		first	catalog pending
+216931	Wilkes University	PA	wilkes.edu	0		0		zero	catalog pending
+217059	York College of Pennsylvania	PA	ycp.edu	1		1		first	catalog pending
+217518	Roger Williams University	RI	rwu.edu	2		0		first	catalog pending
+217688	Charleston Southern University	SC	charlestonsouthern.edu	1		1		first	catalog pending
+217998	Erskine College	SC	erskine.edu	0		0		zero	catalog pending
+218070	Furman University	SC	furman.edu	4	8	8	12	first	catalog pending
+218539	Presbyterian College	SC	presby.edu	0		0		zero	catalog pending
+219471	University of South Dakota	SD	usd.edu	2	1	2	1	first	no major rule
+219602	Austin Peay State University	TN	apsu.edu	2		3		first	catalog pending
+219709	Belmont University	TN	belmont.edu	4	1	5	1	first	catalog pending
+219833	Christian Brothers University	TN	cbu.edu	0		0		zero	catalog pending
+219976	Lipscomb University	TN	lipscomb.edu	3	1	6		first	catalog pending
+221759	The University of Tennessee-Knoxville	TN	utk.edu	11	4	15	3	first	catalog pending
+221768	The University of Tennessee-Martin	TN	utm.edu	2	1	3	1	first	catalog pending
+222983	Austin College	TX	austincollege.edu	0		1	1	first	catalog pending
+225432	University of Houston-Downtown	TX	uhd.edu	7		6		first	no major rule
+225627	University of the Incarnate Word	TX	uiw.edu	1		1	1	first	catalog pending
+228431	Stephen F Austin State University	TX	sfasu.edu	1		1		first	no major rule
+230171	Utah Tech University	UT	utahtech.edu			0		zero	catalog pending
+230782	Weber State University	UT	weber.edu	3		5		first	catalog pending
+230816	Bennington College	VT	bennington.edu	3		0	2	first	catalog pending
+231059	Saint Michael's College	VT	smcvt.edu	1	2	3	2	first	catalog pending
+231165	Vermont State University	VT	vermontstate.edu	0		0		zero	catalog pending
+231712	Christopher Newport University	VA	cnu.edu	8	3	10	3	first	catalog pending
+232025	Emory & Henry University	VA	emoryhenry.edu	0	1	1	1	first	catalog pending
+232706	Marymount University	VA	marymount.edu	1		0		first	catalog pending
+233295	Randolph-Macon College	VA	rmc.edu	0		0	2	second_only	catalog pending
+233718	Sweet Briar College	VA	sbc.edu	0	2	1	1	first	catalog pending
+234173	Virginia Wesleyan University	VA	vwu.edu	0		1	1	first	catalog pending
+234207	Washington and Lee University	VA	wlu.edu	3	6	2	11	first	catalog pending
+234915	City University of Seattle	WA	cityu.edu			0		zero	catalog pending
+236577	Seattle Pacific University	WA	spu.edu	4		4		first	catalog pending
+236595	Seattle University	WA	seattleu.edu	2	2	3	2	first	catalog pending
+236939	Washington State University	WA	wsu.edu	7		7		first	catalog pending
+237066	Whitworth University	WA	whitworth.edu	3		2		first	catalog pending
+238032	West Virginia University	WV	wvu.edu	9		9		first	catalog pending
+238476	Carthage College	WI	carthage.edu	0		0		zero	catalog pending
+239390	Mount Mary University	WI	mtmary.edu	1		0		first	catalog pending
+240107	Viterbo University	WI	viterbo.edu	0		0		zero	catalog pending
+479956	Pennsylvania State University-World Campus	PA	worldcampus.psu.edu	0		1		first	catalog pending
+483018	Antioch College	OH	antiochcollege.edu	0		1		first	catalog pending
+483124	Arizona State University Digital Immersion	AZ	asu.edu	65		58		first	catalog pending
+490805	Purdue University Northwest	IN	pnw.edu	1		2		first	catalog pending
+498562	Commonwealth University of Pennsylvania	PA	commonwealthu.edu	1	1	0	1	first	catalog pending
+498571	Pennsylvania Western University	PA	pennwest.edu	0		1		first	catalog pending

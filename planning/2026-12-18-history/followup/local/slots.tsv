@@ -1,0 +1,12 @@
+order	course	credits	requirement_slot	area	level	gap
+1	uam-1013	3	Semester 1 · World survey I	-	1000	-
+2	uam-1023	3	Semester 2 · World survey II	-	1000	-
+3	uam-2213-01	3	Semester 3 · American survey I	-	2000	-
+4	uam-2223-01	3	Semester 4 · American survey II	-	2000	-
+5	uam-3513	3	Semester 5 · Required methods	-	3000	-
+6	uam-3593-01	3	Semester 5 · American elective 1	American	3000	-
+7	uam-3503	3	Semester 5 · Non-American elective 1	Non-American	3000	-
+8	uam-4543-01	3	Semester 6 · American elective 2	American	4000	-
+9	uam-3643	3	Semester 6 · Non-American elective 2	Non-American	3000	-
+10	uam-4653-01	3	Semester 7 · American elective 3	American	4000	-
+11	uam-4053	3	Semester 7 · Non-American elective 3	Non-American	4000	-

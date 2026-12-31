@@ -1,0 +1,168 @@
+school	domain	selected	assigned_documents	unresolved	assignments	changed	major_rules	program_evidence
+Auburn University	auburn.edu	0	0	0	0	0	1	1
+University of Alaska Fairbanks	uaf.edu	0	0	0	0	0	1	1
+University of Arizona	arizona.edu	0	0	0	0	0	1	1
+Northern Arizona University	nau.edu	1	1	0	2	0	2	2
+University of Arkansas at Monticello	uamont.edu	0	0	0	0	0	0	1
+California Institute of Technology	caltech.edu	2	2	0	45	0	2	2
+California State University-East Bay	csueastbay.edu	0	0	0	0	0	1	1
+California State University-Los Angeles	calstatela.edu	0	0	0	0	0	1	1
+California State University-Sacramento	csus.edu	2	2	0	11	0	1	1
+University of California-Santa Barbara	ucsb.edu	0	0	0	0	0	1	1
+Point Loma Nazarene University	pointloma.edu	4	3	1	36	0	2	2
+San Diego State University	sdsu.edu	0	0	0	0	0	1	1
+San Jose State University	sjsu.edu	6	6	0	99	0	1	2
+Westmont College	westmont.edu	0	0	0	0	0	0	1
+University of Colorado Boulder	colorado.edu	14	11	3	182	0	3	3
+Colorado State University-Fort Collins	colostate.edu	2	2	0	37	0	2	2
+Colorado Mesa University	coloradomesa.edu	0	0	0	0	0	0	1
+University of Connecticut	uconn.edu	1	0	1	0	0	1	1
+Trinity College	trincoll.edu	0	0	0	0	0	1	1
+Yale University	yale.edu	4	3	1	82	0	1	1
+University of Delaware	udel.edu	2	1	1	8	0	1	1
+American University	american.edu	0	0	0	0	0	0	1
+University of Central Florida	ucf.edu	10	9	1	155	0	3	3
+Florida Agricultural and Mechanical University	famu.edu	3	3	0	63	0	0	1
+Florida Atlantic University	fau.edu	0	0	0	0	0	1	1
+Florida International University	fiu.edu	6	5	1	63	0	1	1
+Florida State University	fsu.edu	1	0	1	0	0	1	1
+University of Florida	ufl.edu	0	0	0	0	0	1	1
+University of North Florida	unf.edu	0	0	0	0	0	1	1
+University of South Florida	usf.edu	0	0	0	0	0	1	1
+University of West Florida	uwf.edu	0	0	0	0	0	1	1
+Berry College	berry.edu	0	0	0	0	0	1	1
+Emory University	emory.edu	0	0	0	0	0	1	1
+Georgia Institute of Technology-Main Campus	gatech.edu	7	4	3	65	0	0	2
+Wesleyan College	wesleyancollege.edu	3	3	0	55	0	0	1
+Chaminade University of Honolulu	chaminade.edu	7	4	3	25	0	0	1
+University of Hawaii at Hilo	hilo.hawaii.edu	0	0	0	0	0	1	1
+Boise State University	boisestate.edu	1	1	0	12	0	1	1
+University of Idaho	uidaho.edu	0	0	0	0	0	1	1
+University of Chicago	uchicago.edu	2	2	0	37	0	2	2
+University of Illinois Chicago	uic.edu	0	0	0	0	0	1	1
+Loyola University Chicago	luc.edu	0	0	0	0	0	1	1
+Southern Illinois University Edwardsville	siue.edu	1	0	1	0	0	1	1
+Hanover College	hanover.edu	1	1	0	13	0	2	2
+Indiana State University	indianastate.edu	2	0	2	0	0	0	1
+Grinnell College	grinnell.edu	0	0	0	0	0	1	1
+University of Iowa	uiowa.edu	0	0	0	0	0	1	1
+University of Northern Iowa	uni.edu	0	0	0	0	0	1	1
+University of Kansas	ku.edu	0	0	0	0	0	1	1
+University of Kentucky	uky.edu	5	5	0	199	0	1	1
+Lindsey Wilson University	lindsey.edu	0	0	0	0	0	0	1
+Western Kentucky University	wku.edu	3	1	2	25	0	1	2
+Loyola University New Orleans	loyno.edu	1	0	1	0	0	1	1
+Bowdoin College	bowdoin.edu	0	0	0	0	0	1	1
+Bowie State University	bowiestate.edu	2	2	0	20	0	0	1
+University of Maryland-Baltimore County	umbc.edu	6	4	2	107	0	2	2
+University of Maryland-College Park	umd.edu	5	2	3	29	0	1	1
+Boston University	bu.edu	3	2	1	76	0	1	1
+Clark University	clarku.edu	0	0	0	0	0	1	1
+Harvard University	harvard.edu	0	0	0	0	0	1	1
+College of the Holy Cross	holycross.edu	0	0	0	0	0	1	1
+University of Massachusetts-Amherst	umass.edu	6	4	2	57	0	1	1
+Massachusetts Institute of Technology	mit.edu	10	10	0	328	0	5	5
+Westfield State University	westfield.ma.edu	0	0	0	0	0	0	1
+Andrews University	andrews.edu	2	2	0	68	0	0	1
+Hope College	hope.edu	0	0	0	0	0	1	1
+University of Michigan-Ann Arbor	umich.edu	5	2	3	54	0	1	1
+Western Michigan University	wmich.edu	0	0	0	0	0	1	1
+Bethany Lutheran College	blc.edu	5	5	0	191	0	0	1
+Macalester College	macalester.edu	4	4	0	128	0	3	3
+University of Minnesota-Duluth	d.umn.edu	0	0	0	0	0	0	1
+Jackson State University	jsums.edu	0	0	0	0	0	0	1
+University of Mississippi	olemiss.edu	9	8	1	57	0	3	3
+Mississippi Valley State University	mvsu.edu	0	0	0	0	0	0	1
+Calvary University	calvary.edu	0	0	0	0	0	0	1
+Missouri Western State University	missouriwestern.edu	3	2	1	25	0	0	1
+University of Missouri-Columbia	missouri.edu	0	0	0	0	0	1	1
+Truman State University	truman.edu	0	0	0	0	0	0	1
+Missouri State University-Springfield	missouristate.edu	0	0	0	0	0	1	1
+Montana State University	montana.edu	3	2	1	59	0	2	2
+University of Nebraska-Lincoln	unl.edu	0	0	0	0	0	1	1
+University of Nevada-Las Vegas	unlv.edu	6	4	2	102	0	2	2
+University of New Hampshire-Main Campus	unh.edu	2	0	2	0	0	1	2
+New Jersey Institute of Technology	njit.edu	3	2	1	34	0	0	1
+Princeton University	princeton.edu	4	4	0	74	0	1	1
+Rutgers University-Camden	camden.rutgers.edu	0	0	0	0	0	1	1
+Rutgers University-New Brunswick	rutgers.edu	8	4	4	74	0	2	2
+Rutgers University-Newark	newark.rutgers.edu	0	0	0	0	0	1	1
+William Paterson University of New Jersey	wpunj.edu	1	0	1	0	0	1	2
+University of New Mexico-Main Campus	unm.edu	1	1	0	8	0	2	2
+CUNY Bernard M Baruch College	baruch.cuny.edu	0	0	0	0	0	1	1
+CUNY Hunter College	hunter.cuny.edu	0	0	0	0	0	1	1
+CUNY York College	york.cuny.edu	0	0	0	0	0	0	1
+University of Rochester	rochester.edu	4	4	0	129	0	1	1
+SUNY Buffalo State University	buffalostate.edu	0	0	0	0	0	1	1
+State University of New York at Cortland	cortland.edu	3	2	1	22	2	1	1
+Yeshiva University	yu.edu	2	1	1	29	0	1	1
+Fayetteville State University	uncfsu.edu	0	0	0	0	0	0	1
+University of North Carolina at Greensboro	uncg.edu	3	0	3	0	3	1	1
+University of North Dakota	und.edu	0	0	0	0	0	1	1
+Kent State University at Kent	kent.edu	0	0	0	0	0	1	1
+Kenyon College	kenyon.edu	0	0	0	0	0	1	1
+Miami University-Oxford	miamioh.edu	0	0	0	0	0	1	1
+Oberlin College	oberlin.edu	2	0	2	0	0	0	1
+Ohio State University-Main Campus	osu.edu	3	2	1	27	0	1	1
+University of Toledo	utoledo.edu	0	0	0	0	0	1	1
+Wright State University-Main Campus	wright.edu	0	0	0	0	0	0	1
+Youngstown State University	ysu.edu	1	1	0	6	0	1	1
+University of Oklahoma-Norman Campus	ou.edu	0	0	0	0	0	1	1
+Lewis & Clark College	lclark.edu	0	0	0	0	0	1	1
+University of Oregon	uoregon.edu	11	10	1	223	0	4	4
+Portland State University	pdx.edu	0	0	0	0	0	1	1
+Reed College	reed.edu	0	0	0	0	0	1	1
+Willamette University	willamette.edu	0	0	0	0	0	1	1
+Dickinson College	dickinson.edu	4	2	2	36	0	1	1
+King's College	kings.edu	2	1	1	24	0	2	3
+Moravian University	moravian.edu	4	4	0	52	0	1	1
+University of Pittsburgh-Pittsburgh Campus	pitt.edu	6	1	5	17	0	3	3
+University of Rhode Island	uri.edu	1	1	0	1	0	1	1
+College of Charleston	charleston.edu	3	3	0	41	0	1	2
+Northern State University	northern.edu	0	0	0	0	0	0	1
+University of South Dakota	usd.edu	0	0	0	0	0	0	2
+Middle Tennessee State University	mtsu.edu	6	5	1	22	0	1	2
+The University of Tennessee-Chattanooga	utc.edu	0	0	0	0	0	0	1
+Texas A & M University-Corpus Christi	tamucc.edu	1	0	1	0	0	1	1
+University of Houston-Clear Lake	uhcl.edu	0	0	0	0	0	0	1
+University of Houston-Downtown	uhd.edu	3	0	3	0	0	0	1
+University of Houston	uh.edu	4	3	1	44	0	1	2
+Texas A & M International University	tamiu.edu	1	0	1	0	0	0	1
+Midwestern State University	msutexas.edu	5	5	0	74	0	0	1
+University of North Texas	unt.edu	1	0	1	0	0	1	1
+Rice University	rice.edu	1	0	1	0	0	2	2
+Sam Houston State University	shsu.edu	1	1	0	3	0	2	2
+Southern Methodist University	smu.edu	0	0	0	0	0	1	1
+Stephen F Austin State University	sfasu.edu	8	8	0	23	0	0	1
+Texas State University	txst.edu	7	4	3	27	0	2	2
+Sul Ross State University	sulross.edu	0	0	0	0	0	0	1
+Texas A&M University-College Station	tamu.edu	0	0	0	0	0	1	1
+The University of Texas at Austin	utexas.edu	4	4	0	106	0	2	2
+The University of Texas at Dallas	utdallas.edu	6	6	0	137	0	2	3
+The University of Texas at El Paso	utep.edu	11	9	2	205	0	2	3
+The University of Texas at Tyler	uttyler.edu	0	0	0	0	0	0	1
+Texas Southern University	tsu.edu	0	0	0	0	0	0	1
+Southern Utah University	suu.edu	11	10	1	153	11	2	3
+Utah State University	usu.edu	0	0	0	0	0	1	1
+University of Utah	utah.edu	10	5	5	91	0	3	3
+Middlebury College	middlebury.edu	0	0	0	0	0	1	1
+George Mason University	gmu.edu	0	0	0	0	0	1	1
+Longwood University	longwood.edu	0	0	0	0	0	0	1
+Mary Baldwin University	marybaldwin.edu	0	0	0	0	0	1	1
+Norfolk State University	nsu.edu	0	0	0	0	0	0	1
+Old Dominion University	odu.edu	2	1	1	1	2	2	2
+University of Washington-Seattle Campus	washington.edu	6	4	2	95	0	2	2
+Marshall University	marshall.edu	0	0	0	0	0	0	1
+University of Wisconsin-Madison	wisc.edu	1	1	0	44	0	2	2
+University of Wisconsin-Milwaukee	uwm.edu	0	0	0	0	0	1	1
+University of Wyoming	uwyo.edu	0	0	0	0	0	1	1
+University of Guam	uog.edu	5	4	1	92	0	2	2
+University of Puerto Rico-Mayaguez	uprm.edu	0	0	0	0	0	0	1
+Purdue University-Main Campus	purdue.edu	10	10	0	297	0	2	2
+Florida Gulf Coast University	fgcu.edu	2	2	0	45	0	1	1
+Georgia Gwinnett College	ggc.edu	0	0	0	0	0	0	1
+American Public University System	apus.edu	6	0	6	0	0	4	4
+Texas A&M University-San Antonio	tamusa.edu	9	9	0	64	0	0	1
+University of North Georgia	ung.edu	0	0	0	0	0	0	1
+University of North Texas at Dallas	untdallas.edu	0	0	0	0	0	0	1
+Kennesaw State University	kennesaw.edu	0	0	0	0	0	1	1

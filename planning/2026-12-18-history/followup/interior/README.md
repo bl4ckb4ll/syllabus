@@ -1,0 +1,10 @@
+# Additional undergraduate History sections
+
+These 18 syllabi at 11 institutions produced 73 reading rows. Each entry names a published text, a source and a location. Some readings are recommended or optional. Calendar selections, class packets and documents are often incomplete. The course samples do not independently establish present-day degree requirements.
+
+- [Search trail](searches.tsv) records the SHA-256 of each PDF or HTML response. National search entries use the URLs in the first national domain search. Targeted entries show a host-specific search or follow the [Hanover course archive](https://history.hanover.edu/dept-archive/courses-faculty.html) to the same course on the department’s courses path. A dated student-facing page or document with books was required. A generic outline, high school offering, proposal or syllabus from another institution on a department host was insufficient.
+- Bethany Lutheran explicitly marked HIST 207 as required for its History BA and minor with a C+ minimum on PDF p. 1. Its list separates a required textbook and atlas from an optional national history.
+- At Kentucky, HIS 208 / 354 uses the Penguin edition of Las Casas. HIS 104 assigns selected pages in Andrew Hurley’s translation. The latter’s recitations include books beyond conventional histories, including Feynman on PDF p. 6.
+- At Loyola Chicago, History 299 uses three historical studies for methods. The schedule narrows the assigned portions of each book. The two classes here are department offerings, separate from Loyola’s Rome program.
+- Youngstown HIST 3712 prints an incomplete ISBN for Doctorow. Its book discussion and paper due date establish the assignment. HIST 2605 has a much longer list of short primary documents beyond the textbook, pamphlet and essay shown here.
+- The Western Kentucky on-demand and Southern Illinois online US surveys have no clear term in the syllabus. The table leaves them undated. The Lindsey Wilson display name follows the later federal directory.
