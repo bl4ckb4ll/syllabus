@@ -14,9 +14,10 @@ const syllabusGuide = (() => {
   const ids = list => list.split(' ').filter(Boolean);
 
   function links(row) {
-    return `<div class="sg-links">${source(row.syllabus_url, syllabusLabel(row))}
+    return `<div class="sg-links" data-prompt-guide="${html(row.id)}">${source(row.syllabus_url, syllabusLabel(row))}
       ${row.extra_url ? source(row.extra_url, row.extra_label) : ''}
-      ${source(row.role_url, 'Program context')}</div><p class="sg-locator">${html(row.locator)}</p>`;
+      ${source(row.role_url, 'Program context')}
+      ${typeof promptUI!=='undefined' && promptUI.hasGuide(row.id) ? '<a href="#prompts/course/'+html(row.id)+'">Assignment evidence</a>' : ''}</div><p class="sg-locator">${html(row.locator)}</p>`;
   }
 
   function identity(row) {

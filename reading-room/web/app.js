@@ -528,21 +528,32 @@ function renderRoute(autoplay=false) {
   reader=null;
   const token=++routeToken;
   const [page='shelf',id='',cid='',rid='']=location.hash.replace(/^#/,'').split('/').filter(Boolean);
-  const navPage=['open','plans','study'].includes(page)?'open':['compare','log','degree-path','philosophy','syllabi'].includes(page)?page:'shelf';
+  const navPage=['open','plans','study'].includes(page)?'open':['compare','log','degree-path','philosophy','syllabi','prompts'].includes(page)?page:'shelf';
   document.querySelectorAll('[data-nav]').forEach(el=>{if(el.dataset.nav===navPage)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
   if(['shelf','compare','log','path','degree-path','syllabi'].includes(previousView))breadcrumb=previousView;
   previousView=page;
   document.title='Blackball · Reading room';
   if(page==='shelf')shelf();
   else if(page==='compare')compare(id,cid);
-  else if(page==='syllabi')syllabusGuide.show(id,cid,rid,token);
+  else if(page==='syllabi')syllabusGuide.show(id,cid,rid,token).then(()=>promptUI.offerGuides(token));
   else if(['open','plans','study'].includes(page))studyUI.show(page,id,token);
   else if(page==='log')logView();
   else if(page==='sources')sources();
   else if(page==='path')collegePath(id);
   else if(page==='degree-path')degreePathUI.show(id,cid,token);
-  else if(page==='philosophy')philosophyUI.show(id,token,cid,rid);
-  else if(page==='book'){detail(id,cid);if(getBook(id))document.title=getBook(id).short+' · Blackball';}
+  else if(page==='prompts')promptUI.show(id,cid,token);
+  else if(page==='philosophy'){
+    const view=philosophyUI.show(id,token,cid,rid);
+    if(id && !cid)view.then(()=>promptUI.offer(id,token));
+  }
+  else if(page==='book'){
+    detail(id,cid);
+    if(getBook(id)){
+      document.title=getBook(id).short+' · Blackball';
+      const course=chosenRow(id,cid)?.course;
+      if(course)promptUI.offer(course,token);
+    }
+  }
   else if(page==='read'||page==='short')openReader(id,cid,page==='short',token);
   else if(page==='listen')openPlayer(id,cid,rid,autoplay);
   else notFound();
