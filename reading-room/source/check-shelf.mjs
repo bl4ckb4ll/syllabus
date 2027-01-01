@@ -396,3 +396,4 @@ assert.equal(degreeCopies.find(row => row.reading === 'g212fa23-grinnell-l073')?
 console.log(degreeCourses.length + ' history degree courses, ' + degreeReadings.length + ' sourced reading records across ' + degreePaths.length + ' paths.');
 
 await import('./history/check.mjs');
+await import('./ou/check.mjs');

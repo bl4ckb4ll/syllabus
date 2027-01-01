@@ -45,6 +45,7 @@ const studyUI = (() => {
     const used = new Set(tables.courses.map(c => c.provider));
     const subjects = [...new Set(tables.courses.map(c => c.subject).filter(Boolean))].sort();
     content.innerHTML = '<div class="pagehead"><div><p class="kicker">Reading room</p><h1>Try an open course</h1></div>' + navPlans() + '</div>' +
+      '<p><a class="textlink" href="ou.html">The Open University · 348 modules, reading lists and qualification pathways</a></p>' +
       '<section class="study-first"><div><p class="overline">The Open University</p><h2>Read Homer for an evening</h2>' +
       '<p>Begin with the quarrel in the first book of the <i>Iliad</i>. See how an Open University tutor approaches it, then decide whether to come back.</p>' +
       link('Open the Iliad study guide','study/book-iliad','btn primary') + '</div><div class="study-choices"><h3>Try another starting point</h3>' +

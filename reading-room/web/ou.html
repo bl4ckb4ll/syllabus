@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Open University · Blackball Syllabus</title>
+<style>
+:root{--ink:#182a28;--muted:#536461;--paper:#faf9f4;--line:#d6dad3;--green:#04584c;--accent:#993d1f}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif}
+header{background:#123d37;color:white;border-bottom:4px solid #dc9f60}
+.wrap{max-width:1080px;margin:auto;padding:0 clamp(16px,4vw,46px)}
+header .wrap,nav, .links{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap}
+header .wrap{min-height:64px;justify-content:space-between}
+header a{color:white;text-decoration:none}header b{font:700 22px Georgia,serif;margin-right:.6em}
+nav a{padding:8px 0;border-bottom:2px solid transparent}
+nav [aria-current]{border-color:#efbb81}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,56px);margin:8px 0 14px}
+h2{font-size:28px;margin:30px 0 14px}h3{font-size:22px;margin:20px 0 6px}
+p{margin:.5em 0;max-width:76ch}a{color:var(--green);text-underline-offset:3px}
+a:hover{text-decoration:underline;text-decoration-thickness:2px}
+a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #cf7745;outline-offset:3px}
+.eyebrow{font:600 12px/1.5 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.hero{padding:36px 0 14px}
+.sub, .note,footer{color:var(--muted)}
+.sub{font-size:17px}.note,footer, .ref{font-size:14px}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:16px 0}
+label{flex:1 1 160px;font-size:14px;font-weight:600}label:first-child{flex:3 1 280px}
+input,select{width:100%;font:400 16px system-ui,sans-serif;background:white;border:1px solid #81968d;border-radius:5px;min-height:48px;padding:8px 10px;color:var(--ink);margin-top:5px}
+.examples{display:flex;flex-wrap:wrap;gap:5px 18px;font-size:15px;margin-bottom:24px}
+#count{font-size:14px;margin-bottom:10px;color:var(--muted)}
+.row{padding:14px 0;display:grid;grid-template-columns:minmax(88px,12%) 1fr auto;align-items:baseline;gap:10px;border-top:1px solid var(--line);text-decoration:none}
+.row b{font-size:15px;font-variant-numeric:tabular-nums;color:var(--accent)}
+.row strong{font-size:17px;font-weight:600}
+.row small{font-size:14px;color:var(--muted)}
+.row:hover{background:#f1f3ec}
+.sheet{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:46px}
+section{min-width:0}article{border-top:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}
+article p{margin:.25rem 0}article .note{line-height:1.45}
+article strong{font-size:17px}
+.reading{font:normal 21px/1.3 Georgia,serif;color:var(--ink)}
+.callout{padding:16px 18px;background:#e6eee8;border-left:3px solid #367666;margin:16px 0}
+.callout p{margin:0}.callout p+p{margin-top:.6rem}
+details{margin:12px 0}summary{cursor:pointer;color:var(--green);font-weight:600}
+footer{padding-top:18px!important;padding-bottom:36px!important;border-top:1px solid var(--line);margin-top:36px!important}
+main{min-height:70vh;overflow-wrap:anywhere}
+@media(max-width:680px){header .wrap{padding-top:12px;padding-bottom:4px;gap:2px}nav{width:100%;font-size:15px;gap:18px}
+.sheet{display:block}.hero{padding-top:24px}.row{grid-template-columns:78px 1fr;gap:3px 10px}.row small{grid-column:2}
+.row b{font-size:14px}.row strong{font-size:16px}.tools{gap:8px}label{flex:1 1 135px}select{font-size:15px}h2{font-size:25px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="#modules"><b>Blackball</b> Syllabus</a><nav aria-label="Browse"><a href="#modules">Modules</a><a href="#qualifications">Qualifications</a><a href="#readings">Books</a></nav></div></header>
+<main class="wrap" id="main" tabindex="-1">Opening the module catalogue…</main>
+<footer class="wrap"><strong>The Open University · 1 January 2027</strong>
+<p>Public listings can describe different start dates. Check the linked module and qualification pages before choosing a route or buying a book. A blank reading list means we haven’t identified a title.</p>
+<div class="links"><a href="https://www.open.ac.uk/courses/modules/">Undergraduate index</a><a href="https://www.open.ac.uk/postgraduate/modules/">Postgraduate index</a></div></footer>
+<script id="dataset" type="application/json"></script>
+<script src="ou.js"></script>
+</body></html>

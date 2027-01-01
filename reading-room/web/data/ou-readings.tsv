@@ -1,0 +1,171 @@
+module_code	role	author	title	isbn	note	source_url
+A111	set book	Dickens, Charles	A Christmas Carol and Other Christmas Books	9780199536306		https://css2.open.ac.uk/outis/descs/courses/A111.htm
+A111	set book	Muldoon, Paul (ed.)	The Faber Book of Beasts	9780571195473		https://css2.open.ac.uk/outis/descs/courses/A111.htm
+A111	set book	Sophocles	Antigone	9780413776044		https://css2.open.ac.uk/outis/descs/courses/A111.htm
+A112	set book	Shakespeare, William	Twelfth Night	9780199536092		https://css2.open.ac.uk/outis/descs/courses/A112.htm
+A112	option	Shakespeare, William	A Midsummer Night’s Dream	9780199535866	One of two for the English literature end-of-module option.	https://css2.open.ac.uk/outis/descs/courses/A112.htm
+A112	option	Dickens, Charles	Great Expectations	9780199219766	One of two for the English literature end-of-module option.	https://css2.open.ac.uk/outis/descs/courses/A112.htm
+A112	set book	Brontë, Charlotte	Jane Eyre	9780198804970		https://css2.open.ac.uk/outis/descs/courses/A112.htm
+A215	supplied		Creative Writing: A Workbook with Readings		2nd edition, printed course guide	https://css2.open.ac.uk/outis/descs/mc_courses/A215.htm
+A223	set book	Kümin, Beat (ed.)	The European World 1500–1800	9780367691554	4th edition	https://css2.open.ac.uk/outis/descs/mc_courses/A223.htm
+A229	set book	Pliny the Younger	The Letters of the Younger Pliny	9780140441277	Betty Radice translation	https://css2.open.ac.uk/outis/descs/courses/A229.htm
+A229	set book	Pomeroy, S. B. et al.	A Brief History of Ancient Greece	9780197783481	5th edition	https://css2.open.ac.uk/outis/descs/courses/A229.htm
+A229	set book	Homer	The Iliad	9780199645213	Anthony Verity translation	https://css2.open.ac.uk/outis/descs/courses/A229.htm
+A229	set book	Gwynn, D. M.	The Roman Republic: A Very Short Introduction	9780199595112		https://css2.open.ac.uk/outis/descs/courses/A229.htm
+A233	set book	Hardy, Thomas	Far from the Madding Crowd	9780199537013	01 · Realism	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A233	set book	Wharton, Edith	The Custom of the Country	9780199555123	02 · Realism	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A233	set book	Smith, Ali	Hotel World	9780140296792	03 · Realism	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A233	set book	Blunden, Edmund	Undertones of War	9780141184364	04 · Realism	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A233	set book	Roy, Arundhati	The God of Small Things	9780008556174	05 · Realism. Alternative ISBN 9780006550686 also accepted.	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A233	set book	Andersen, Hans Christian	Hans Andersen’s Fairy Tales: A Selection	9780199555857	06 · Fairy tales	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A233	set book	Carter, Angela	The Bloody Chamber	9780099588115	06 · Fairy tales	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A233	set book	Grimm, Jacob and Wilhelm	Selected Tales	9780199555581	06 · Fairy tales	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A233	set book	Perrault, Charles	The Complete Fairy Tales	9780199585809	06 · Fairy tales	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A233	set book	Armitage, Simon (trans.)	Sir Gawain and the Green Knight	9780571223282	07 · Fantasy	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A233	set book	Gaiman, Neil and Charles Vess	Stardust	9781401287849	08 · Fantasy	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A233	set book	Le Guin, Ursula K.	The Dispossessed	9781857988826	09 · Fantasy	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A233	set book	Shakespeare, William	The Tempest	9780192865878	10 · Fantasy	https://css2.open.ac.uk/outis/descs/courses/A233.htm
+A240	set book	Oscar Wilde	The Picture of Dorian Gray	9780199535989	Block 1 on identity and representation, item 1.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	Zadie Smith	White Teeth	9780140276336	Block 1 on identity and representation, item 2.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	Sylvia Plath	Ariel: The Restored Edition	9780571236091	Block 1 on identity and representation, item 3.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	Colson Whitehead	The Colossus of New York	9780708898765	Block 1 on identity and representation, item 4.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	Samuel Taylor Coleridge and William Wordsworth	Lyrical Ballads: 1798 and 1802	9780199601967	Block 2 on the environment, item 1.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	Anne-Marie Fyfe	No Far Shore: Charting Unknown Waters	9781781725177	Block 2 on the environment, item 2.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	Patricia Grace	Potiki	9780241413555	Block 2 on the environment, item 3.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	William Shakespeare	Measure for Measure	9781904271437	Block 3 on power and politics, item 1.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	Abdulrazak Gurnah	Gravel Heart	9781408881309	Block 3 on power and politics, item 2.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	George Orwell	Essays	9780141183060	Block 3 on power and politics, item 3.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	Thomas More	Utopia	9780141442327	Block 4 on escape and imagination, item 1.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	Mary Elizabeth Braddon	Lady Audley's Secret	9780199577033	Block 4 on escape and imagination, item 2.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	Frances Hodgson Burnett	The Secret Garden	9780199588220	Block 4 on escape and imagination, item 3.	https://www.open.ac.uk/courses/modules/a240/
+A240	set book	Isabel Allende	The Stories of Eva Luna	9781471165665	Block 4 on escape and imagination, item 4.	https://www.open.ac.uk/courses/modules/a240/
+A276	set book	Virgil	The Aeneid	9780140449327	David West translation	https://css2.open.ac.uk/outis/descs/courses/A276.htm
+A276	set book	Livy	The History of Rome, Books 1–5	9780872207233	Valerie Warrior translation	https://css2.open.ac.uk/outis/descs/courses/A276.htm
+A334	set book	Wycherley, William	The Country Wife	9781408179895		https://css2.open.ac.uk/outis/descs/mc_courses/A334.htm
+A334	set book	Shakespeare, William	Julius Caesar	9781903436219	Arden edition	https://css2.open.ac.uk/outis/descs/mc_courses/A334.htm
+A334	set book	Mack, R. L. (ed.)	Arabian Nights’ Entertainments	9780199555871		https://css2.open.ac.uk/outis/descs/mc_courses/A334.htm
+A334	set book	Austen, Jane	Persuasion	9780199535552		https://css2.open.ac.uk/outis/descs/mc_courses/A334.htm
+A334	set book	Molière	The Misanthrope, Tartuffe and Other Plays	9780199540181		https://css2.open.ac.uk/outis/descs/mc_courses/A334.htm
+A334	set book	Swift, Jonathan	Gulliver’s Travels	9780393957242		https://css2.open.ac.uk/outis/descs/mc_courses/A334.htm
+A334	set book	Kyd, Thomas	The Spanish Tragedy	9781408114216		https://css2.open.ac.uk/outis/descs/mc_courses/A334.htm
+A334	set book	Montagu, Lady Mary Wortley	The Turkish Embassy Letters	9781554810420		https://css2.open.ac.uk/outis/descs/mc_courses/A334.htm
+A334	set book	Austen, Jane	Pride and Prejudice	9780198826736		https://css2.open.ac.uk/outis/descs/mc_courses/A334.htm
+A334	set book	Rousseau, Jean-Jacques	Confessions	9780199540037		https://css2.open.ac.uk/outis/descs/mc_courses/A334.htm
+A334	set book	Shakespeare, William	Hamlet	9781472518385	Revised Arden edition	https://css2.open.ac.uk/outis/descs/mc_courses/A334.htm
+A334	set book	Shakespeare, William	As You Like It	9780521732505		https://css2.open.ac.uk/outis/descs/mc_courses/A334.htm
+A335	set book	Dickens, Charles	Bleak House	9780141439723		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Calvino, Italo	The Complete Cosmicomics	9780141189680		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Ford, Ford Madox	The Good Soldier	9781840226539		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Rhys, Jean	Good Morning, Midnight	9780141183930		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Synge, John Millington	The Playboy of the Western World	9781350155497		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Salih, Tayeb	Season of Migration to the North	9780141187204		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Lahiri, Jhumpa	Unaccustomed Earth	9780747596592		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Thomas, Dylan	Under Milk Wood	9781780227245		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Thoreau, Henry David	Walden, Civil Disobedience and Other Writings	9780393930900		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Hare, David	Stuff Happens	9780571234066		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Eliot, T. S.	Four Quartets	9780571068944		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Mayhew, Henry	London Labour and the London Poor	9781840226195		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Mansfield, Katherine	Selected Stories	9780199537358		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Eliot, George	The Mill on the Floss	9780198707530		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Winterson, Jeanette	Oranges Are Not the Only Fruit	9780099598183		https://www.open.ac.uk/courses/modules/a335/
+A335	set book	Woolf, Virginia	Between the Acts	9780199536573		https://www.open.ac.uk/courses/modules/a335/
+A344	set book	Newall, D. (ed.)	Art and its Global Histories: A Reader	9781526119926		https://css2.open.ac.uk/outis/descs/mc_courses/A344.htm
+A350	set book	March, J.	Dictionary of Classical Mythology	9781782976356	2014 edition	https://css2.open.ac.uk/outis/descs/courses/A350.htm
+A350	set book	Euripides	Medea	9780521644792		https://css2.open.ac.uk/outis/descs/courses/A350.htm
+A350	set book	Ovid	Metamorphoses	9780140447897		https://css2.open.ac.uk/outis/descs/courses/A350.htm
+A350	set book	Sophocles	Oedipus the King and Other Tragedies	9780192806857		https://css2.open.ac.uk/outis/descs/courses/A350.htm
+A802	recommended	O'Reilly, S. and Yeh, J. (eds.)	Creative Writing: A Workbook with Readings	9781032036731	Recommended if new to university creative writing. OU e-book ISBN 9781003189169.	https://www.open.ac.uk/postgraduate/modules/a802/
+A802	recommended	Sweeney, E. C., Richardson, H., Neale, D. and Campbell, S. (eds.)	A Creative Writing Handbook: Developing Dramatic Technique, Individual Style and Voice	9781350497795	Recommended if new to university creative writing. OU e-book ISBN 9781350497818.	https://www.open.ac.uk/postgraduate/modules/a802/
+A853	set book	Nigel Warburton	The Basics of Essay Writing	9780415434041	Set book to buy.	https://www.open.ac.uk/postgraduate/modules/a853/
+A853	studied	Plato	Meno		Block 2 focuses on this dialogue. No purchase identified.	https://www.open.ac.uk/postgraduate/modules/a853/
+A854	set book	Hannah Arendt	On Violence	9780156695008	Set book to buy.	https://www.open.ac.uk/postgraduate/modules/a854/
+A854	set book	Friedrich Nietzsche	Nietzsche: On the Genealogy of Morality and Other Writings	9781316602591	Edited by Keith Ansell-Pearson.	https://www.open.ac.uk/postgraduate/modules/a854/
+A854	set book	Paul Rabinow (ed.)	The Foucault Reader: An Introduction to Foucault's Thought	9780241435144	OU identifies 9780140124866 as the previous version.	https://www.open.ac.uk/postgraduate/modules/a854/
+A868	set book	Neville Morley	Classics: Why It Matters	9781509517930	Set book to buy.	https://www.open.ac.uk/postgraduate/modules/a868/
+A883	set book	John Tosh	The Pursuit of History: Aims, Methods, and New Directions in the Study of History	9780367902469	Seventh edition. OU also accepts the sixth edition (9781138808089).	https://www.open.ac.uk/postgraduate/modules/a883/
+A893	set book	Joseph Conrad	Heart of Darkness	9780393264869	Foundation block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	set book	Wilkie Collins	The Moonstone	9780198819394	Block 1.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	set book	John Milton	Paradise Lost	9780393617085	Block 2. Second edition.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	set book	Anita Desai	The Complete Stories	9781784706647	Block 3.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Nathaniel Hawthorne	Young Goodman Brown and Other Tales	9780199555154	Block 1, strand 1. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	George Eliot	Middlemarch	9780198815518	Block 1, strand 1. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Elizabeth Gaskell	North and South	9780199537006	Block 1, strand 1. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	William Shakespeare	The History of King Lear	9780199535828	Block 1, strand 2. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Aristotle	Poetics	9780199608362	Block 1, strand 2. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Dorothy B. Hughes	In a Lonely Place	9780141192314	Block 1, strand 2. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Edgar Allan Poe	The Selected Writings of Edgar Allan Poe	9780393972856	Block 1, strand 3. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Agatha Christie	The Murder of Roger Ackroyd	9780007527526	Block 1, strand 3. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Anonymous	Celebrated Cases of Judge Dee (Dee Goong An): An Authentic Eighteenth-Century Detective Novel	9780486233376	Block 1, strand 3. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	William Gibson	Pattern Recognition	9780241953532	Block 2, strand 1. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Johann Wolfgang von Goethe	The Sorrows of Young Werther	9780140445039	Block 2, strand 1. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Tony Harrison	Selected Poems	9780241964842	Block 2, strand 2. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Emily Dickinson	Poems as She Preserved Them	9780674737969	Block 2, strand 2. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	C. L. R. James	Toussaint Louverture. The Story of the Only Successful Slave Revolt in History. A Play in Three Acts	9780822353140	Block 2, strand 3. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	William Wordsworth	The Prelude: 1799, 1805, 1850	9780393090710	Block 2, strand 3. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	William Godwin	Caleb Williams	9780199232062	Block 2, strand 3. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Henri Barbusse	Under Fire	9780141393438	Block 3, strand 1. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Ngũgĩ wa Thiong'o	A Grain of Wheat	9780141186993	Block 3, strand 1. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Rabindranath Tagore	Gitanjali		Block 3, strand 1. Choose one strand per block. Named in the strand description only. No purchase identified.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Anton Chekhov	About Love and Other Stories	9780199536689	Block 3, strand 2. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Primo Levi	The Periodic Table	9780241956816	Block 3, strand 2. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Chimamanda Ngozi Adichie	The Thing Around Your Neck	9780007306213	Block 3, strand 2. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	John Clare	Major Works	9780199549795	Block 3, strand 3. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	Kamila Shamsie	Home Fire	9781408886793	Block 3, strand 3. Choose one strand per block.	https://www.open.ac.uk/postgraduate/modules/a893/
+A893	option	William Howitt	The Homes and Haunts of the Most Eminent British Poets		Block 3, strand 3. Choose one strand per block. Named in the strand description only. No purchase identified.	https://www.open.ac.uk/postgraduate/modules/a893/
+D217	supplied		Economic essentials: macro perspectives		Module textbook	https://www.open.ac.uk/courses/modules/d217/
+D217	supplied		Economic essentials: micro perspectives		Module textbook	https://www.open.ac.uk/courses/modules/d217/
+DD218	supplied		Understanding Digital Societies		Module textbook	https://css2.open.ac.uk/outis/descs/courses/DD218.htm
+DD316	set book	George Orwell	Nineteen Eighty-Four	9780141187761	The module also supplies a separate printed textbook.	https://www.open.ac.uk/courses/modules/dd316/
+E104	supplied	The Open University	An introduction to childhood and youth studies and psychology		E104 reader, 14 chapters	https://css2.open.ac.uk/outis/descs/courses/E104.htm
+E225	supplied		Child development: birth to adolescence		Includes an audiobook	https://css2.open.ac.uk/outis/descs/mc_courses/E225.htm
+E229	supplied	Alison Clark	Listening to Young Children		Print	https://css2.open.ac.uk/outis/descs/courses/E229.htm
+K310	supplied		Health Promotion: Global Principles and Practice		Module textbook	https://css2.open.ac.uk/outis/descs/mc_courses/K310.htm
+L301	option	Atta, Dean	The Black Flamingo	9781444948608	Block 2 · Pick one of three in Unit 7.	https://css2.open.ac.uk/outis/descs/courses/L301.htm
+L301	set book	Brahmachari, Sita	Tender Earth	9781509812509		https://css2.open.ac.uk/outis/descs/courses/L301.htm
+L301	set book	Taylor, Mildred D.	Roll of Thunder, Hear My Cry	9780141354873		https://css2.open.ac.uk/outis/descs/courses/L301.htm
+L301	set book	Sachar, Louis	Holes	9781408865231		https://css2.open.ac.uk/outis/descs/courses/L301.htm
+L301	set book	Love, Jessica	Julián Is a Mermaid	9781406386424		https://css2.open.ac.uk/outis/descs/courses/L301.htm
+L301	set book	Milner, Kate	It’s a No-Money Day	9781781128817		https://css2.open.ac.uk/outis/descs/courses/L301.htm
+L301	option	Bell, Cece	El Deafo	9781419712173	Block 2 · Pick one of three in Unit 7.	https://css2.open.ac.uk/outis/descs/courses/L301.htm
+L301	option	Benjamin, Floella	Coming to England	9781529045444	Block 2 · Pick one of three in Unit 7.	https://css2.open.ac.uk/outis/descs/courses/L301.htm
+L301	set book	Pearce, Philippa	Tom’s Midnight Garden	9780192734501		https://css2.open.ac.uk/outis/descs/courses/L301.htm
+M250	supplied	Barnes and Kölling	Objects First with BlueJ		Print and electronic	https://css2.open.ac.uk/outis/descs/mc_courses/M250.htm
+M811	supplied		IT Governance: An International Guide to Data Security and ISO27001/ISO27002		Downloadable module book · November 2025	https://css2.open.ac.uk/Outis/Descs/Courses/M811.htm
+M816	supplied	DAMA International	The DAMA-DMBOK Data Management Body of Knowledge		2nd edition, PDF	https://www.open.ac.uk/postgraduate/modules/m816/
+M820	recommended	Mary Boas	Mathematical Methods for the Physical Sciences		Preparatory option. Chapters 1–8 and 13–14.	https://learn1.open.ac.uk/course/view.php?id=100193&cmid=55110
+M820	recommended	Erwin Kreyszig	Advanced Engineering Mathematics		Preparatory option. Chapters 1–16.	https://learn1.open.ac.uk/course/view.php?id=100193&cmid=55110
+M821	set book	D. W. Jordan and P. Smith	Nonlinear Ordinary Differential Equations	9780199208258	Fourth edition.	https://www.open.ac.uk/postgraduate/modules/m821/
+M821	recommended	Mary Boas	Mathematical Methods for the Physical Sciences		Preparatory option. Chapters 1–8 and 13–14.	https://learn1.open.ac.uk/course/view.php?id=100193&cmid=55110
+M821	recommended	Erwin Kreyszig	Advanced Engineering Mathematics		Preparatory option. Chapters 1–16.	https://learn1.open.ac.uk/course/view.php?id=100193&cmid=55110
+M823	set book	T. M. Apostol	Introduction to Analytic Number Theory	9780387901633	Selected sections in chapters 1–7 and 9.	https://www.open.ac.uk/postgraduate/modules/m823/
+M833	set book	D. Richards	Advanced Mathematical Methods with Maple	9780521135061	Two-part paperback set.	https://www.open.ac.uk/postgraduate/modules/m833/
+M833	recommended	Mary Boas	Mathematical Methods for the Physical Sciences		Preparatory option. Chapters 1–8 and 13–14.	https://learn1.open.ac.uk/course/view.php?id=100193&cmid=55110
+M833	recommended	Erwin Kreyszig	Advanced Engineering Mathematics		Preparatory option. Chapters 1–16.	https://learn1.open.ac.uk/course/view.php?id=100193&cmid=55110
+M835	set book	K. J. Falconer	Fractal Geometry: Mathematical Foundations and Applications	9781119942399	Third edition. Chapters 2–4 introduce dimension.	https://www.open.ac.uk/postgraduate/modules/m835/
+M836	set book	R. Hill	A First Course in Coding Theory	9780198538035	Oxford University Press.	https://www.open.ac.uk/postgraduate/modules/m836/
+M838	set book	Ian Stewart	Galois Theory	9781482245820	Fourth edition. The fifth edition (9781032101583) is an alternative with OU supplements.	https://www.open.ac.uk/postgraduate/modules/m838/
+S818	set book	P. Fortescue, G. Swinerd and J. Stark (eds.)	Spacecraft Systems Engineering	9780470750124	Module lists the editors and ISBN.	https://www.open.ac.uk/postgraduate/modules/s818/
+S826	set book	J. Cromby, D. Harper and P. Reavey	Psychology, Mental Health and Distress	9780230549562	One of two set books.	https://www.open.ac.uk/postgraduate/modules/s826/
+S826	set book	N. R. Carlson and M. A. Birkett	Physiology of Behavior	9781292430287	13th global edition. One of two set books.	https://www.open.ac.uk/postgraduate/modules/s826/
+S840	recommended	Nygaard, L. P.	Writing Your Master's Thesis	9781473903937	Suggested for preparation and reference.	https://www.open.ac.uk/postgraduate/modules/s840/
+S840	recommended	Biggam, J.	Succeeding with Your Master's Dissertation	9780335264483	Suggested for preparation and reference.	https://www.open.ac.uk/postgraduate/modules/s840/
+SD816	set book	J. Cromby, D. Harper and P. Reavey	Psychology, Mental Health and Distress	9780230549562	One of two set books.	https://www.open.ac.uk/postgraduate/modules/sd816/
+SD816	set book	N. R. Carlson and M. A. Birkett	Physiology of Behavior	9781292430287	13th global edition. One of two set books.	https://www.open.ac.uk/postgraduate/modules/sd816/
+SXH890	recommended	Biggam, J.	Succeeding with Your Master's Dissertation: A Step-by-Step Handbook	9780335249817	Suggested for preparation and reference. Fifth edition.	https://www.open.ac.uk/postgraduate/modules/sxh890/
+SXH890	recommended	Dawson, M., Dawson, B. and Overfield, A.	Communication Skills for Biosciences	9780470863930	Suggested for preparation and reference.	https://www.open.ac.uk/postgraduate/modules/sxh890/
+SXH890	recommended	Divan, A.	Communication Skills for the Biosciences: A Graduate Guide	9780199226351	Suggested for preparation and reference.	https://www.open.ac.uk/postgraduate/modules/sxh890/
+SXH890	recommended	Nygaard, L. P.	Writing Your Master's Thesis	9781473903937	Suggested for preparation and reference.	https://www.open.ac.uk/postgraduate/modules/sxh890/
+T213	supplied	Everett, Peake and Warren	Energy Systems and Sustainability: Power for a Sustainable Future		3rd edition · print	https://css2.open.ac.uk/outis/descs/mc_courses/T213.htm
+T313	supplied	Peake, S.	Renewable Energy: Power for a Sustainable Future		4th edition	https://css2.open.ac.uk/outis/descs/courses/T313.htm
+TM356	supplied	Sharp, Rogers and Preece	Interaction Design: Beyond Human-Computer Interaction		2019 edition alongside four block booklets	https://css2.open.ac.uk/outis/descs/mc_courses/TM356.htm
+W111	supplied	Loveless, Allen and Derry	Complete Criminal Law: Text, Cases and Materials		9th edition · Law Trove	https://css2.open.ac.uk/outis/descs/courses/W111.htm
+W112	supplied	Horsey and Rackley	Tort Law		9th edition · Law Trove · October 2025 and February 2026	https://css2.open.ac.uk/outis/descs/courses/W112.htm
+W211	supplied	Stanton and Prescott	Public Law		4th edition · Law Trove	https://css2.open.ac.uk/outis/descs/courses/W211.htm
+W212	supplied	Merkin and Saintier	Poole’s Casebook on Contract Law		16th edition · Law Trove	https://css2.open.ac.uk/outis/descs/courses/W212.htm
+W230	supplied	Lamont, R. (ed.)	Family Law		3rd edition · Law Trove	https://css2.open.ac.uk/outis/descs/courses/W230.htm
+W240	supplied	Roach, L.	Company Law		3rd edition · Law Trove	https://www.open.ac.uk/courses/modules/w240/
+W240	supplied	Smith, I. and Warnock, O.	Smith & Wood’s Employment Law		17th edition · Law Trove	https://www.open.ac.uk/courses/modules/w240/
+W250	supplied	Keane and McKeown	The Modern Law of Evidence		15th edition · Law Trove	https://css2.open.ac.uk/outis/descs/courses/W250.htm
+W311	supplied	Barr and Picton	Pearce & Stevens’ Trusts and Equitable Obligations		8th edition · Law Trove	https://css2.open.ac.uk/outis/descs/courses/W311.htm
+W312	supplied	Bevan, Chris	Land Law		5th edition · Law Trove	https://www.open.ac.uk/courses/modules/w312/
+W330	supplied	Craig and de Búrca	EU Law: Text, Cases, and Materials		UK version · Law Trove	https://www.open.ac.uk/courses/modules/w330/

@@ -4,6 +4,8 @@
 
 ## What would I read at a particular college?
 
+[The Open University](reading-room/source/ou/README.md) · Search 348 modules by book, course or qualification. See where *The Dispossessed* fits in English literature, or try a maths assignment and compare a student's solution with the tutor's comments.
+
 | College | What you can read from the documented courses |
 | --- | --- |
 | [Florida State University](where%20would%20I%20read%20this%20and%20who%20would%20I%20read%20it%20with/Florida%20State%20University/README.md) | Ethical Theory in reading order and the Philosophy of Religion anthology, both from historical offerings with partial evidence. |
