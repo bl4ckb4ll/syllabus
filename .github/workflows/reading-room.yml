@@ -17,4 +17,4 @@ jobs:
       - run: node --test reading-room/source/history/*.test.mjs planning/2026-12-18-history/*/*.test.mjs planning/2026-12-21-history/*/*.test.mjs planning/2026-12-21-history/batch/editions/*.test.mjs
       - run: node --test reading-room/source/philosophy/*.test.mjs
       - run: node reading-room/source/check-shelf.mjs
-      - run: node --test reading-room/source/check-open-study.mjs
+      - run: node --test reading-room/source/check-open-study.mjs reading-room/source/check-syllabi.mjs
