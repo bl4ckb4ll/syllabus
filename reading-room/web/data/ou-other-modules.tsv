@@ -1,0 +1,168 @@
+qualification_code	qualification	stage	module_code	role	rule	source_url
+Q78	Top-up Bachelor of Engineering (Honours)	3	T452	required	Module worth 30 credits.	https://www.open.ac.uk/courses/engineering/degrees/top-up-bachelor-of-engineering-q78/
+Q90	Top-up BA (Honours) Early Childhood	3	KE324	required	Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/early-years/degrees/top-up-ba-early-childhood-q90/
+Q68	Top-up BSc (Honours) Computing and IT Practice	3	TM311	choice	Group 1. Choose three. Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/top-up-bsc-computing-it-practice-q68/
+Q68	Top-up BSc (Honours) Computing and IT Practice	3	TM358	choice	Group 1. Choose three. Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/top-up-bsc-computing-it-practice-q68/
+Q68	Top-up BSc (Honours) Computing and IT Practice	3	TM359	choice	Group 1. Choose three. Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/top-up-bsc-computing-it-practice-q68/
+Q68	Top-up BSc (Honours) Computing and IT Practice	3	TM470	required	Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/top-up-bsc-computing-it-practice-q68/
+R82	Bachelor of Laws (Honours) (graduate entry)	2	W321	route-required	Final route 1. Module worth 30 credits.	https://www.open.ac.uk/courses/law/degrees/bachelor-of-laws-graduate-entry-r82/
+R82	Bachelor of Laws (Honours) (graduate entry)	2	W322	route-required	Final route 1. Module worth 30 credits.	https://www.open.ac.uk/courses/law/degrees/bachelor-of-laws-graduate-entry-r82/
+R82	Bachelor of Laws (Honours) (graduate entry)	2	W323	route-required	Final route 1. Module worth 30 credits.	https://www.open.ac.uk/courses/law/degrees/bachelor-of-laws-graduate-entry-r82/
+R82	Bachelor of Laws (Honours) (graduate entry)	2	W360	route-choice	Final route 2. Listed in a 120-credit stage. Selection conditions unclear. Module worth 30 credits.	https://www.open.ac.uk/courses/law/degrees/bachelor-of-laws-graduate-entry-r82/
+R82	Bachelor of Laws (Honours) (graduate entry)	2	W321	route-required	Final route 3. Module worth 30 credits.	https://www.open.ac.uk/courses/law/degrees/bachelor-of-laws-graduate-entry-r82/
+R82	Bachelor of Laws (Honours) (graduate entry)	2	W322	route-required	Final route 3. Module worth 30 credits.	https://www.open.ac.uk/courses/law/degrees/bachelor-of-laws-graduate-entry-r82/
+R82	Bachelor of Laws (Honours) (graduate entry)	2	W323	route-required	Final route 3. Module worth 30 credits.	https://www.open.ac.uk/courses/law/degrees/bachelor-of-laws-graduate-entry-r82/
+R82	Bachelor of Laws (Honours) (graduate entry)	2	W360	route-choice	Final route 3. Group 1. Choose one. Module worth 30 credits.	https://www.open.ac.uk/courses/law/degrees/bachelor-of-laws-graduate-entry-r82/
+Q76	BSc (Honours) Sport, Fitness and Coaching	2	E238	required	Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/education/degrees/bsc-sport-fitness-coaching-q76/
+R74	BSc (Honours) Sport and Exercise Science	2	E239	required	Planned for 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/sport-fitness/degrees/bsc-sport-exercise-science-r74/
+R74	BSc (Honours) Sport and Exercise Science	3	E316	required	Planned for 2028. Module worth 60 credits.	https://www.open.ac.uk/courses/sport-fitness/degrees/bsc-sport-exercise-science-r74/
+R57	BA (Honours) Sociology	3	D328	required	Module worth 60 credits.	https://www.open.ac.uk/courses/sociology/degrees/ba-sociology-r57/
+Q42	BA (Honours) Social Work (Wales)	2	K273	required	Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/health-social-care/degrees/ba-social-work-wales-q42/
+Q42	BA (Honours) Social Work (Wales)	2	K246	required	Planned for February 2028. Module worth 60 credits.	https://www.open.ac.uk/courses/health-social-care/degrees/ba-social-work-wales-q42/
+Q42	BA (Honours) Social Work (Wales)	3	KE324	choice	Group 1. Choose one. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/health-social-care/degrees/ba-social-work-wales-q42/
+Q42	BA (Honours) Social Work (Wales)	3	K355	required	Module worth 60 credits.	https://www.open.ac.uk/courses/health-social-care/degrees/ba-social-work-wales-q42/
+Q41	BA (Honours) Social Work (Scotland)	3	K246	required	Planned for February 2028. Module worth 60 credits.	https://www.open.ac.uk/courses/social-work/degrees/ba-social-work-scotland-q41/
+Q41	BA (Honours) Social Work (Scotland)	3	K273	required	Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/social-work/degrees/ba-social-work-scotland-q41/
+Q41	BA (Honours) Social Work (Scotland)	4	K355	required	Module worth 60 credits.	https://www.open.ac.uk/courses/social-work/degrees/ba-social-work-scotland-q41/
+Q32	BA (Honours) Social Work (England)	2	K246	required	Planned for February 2028. Module worth 60 credits.	https://www.open.ac.uk/courses/health-social-care/degrees/ba-social-work-england-q32/
+Q32	BA (Honours) Social Work (England)	2	K273	required	Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/health-social-care/degrees/ba-social-work-england-q32/
+Q32	BA (Honours) Social Work (England)	3	KE324	choice	Group 1. Choose one. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/health-social-care/degrees/ba-social-work-england-q32/
+Q32	BA (Honours) Social Work (England)	3	K355	required	Module worth 60 credits.	https://www.open.ac.uk/courses/health-social-care/degrees/ba-social-work-england-q32/
+R23	BA (Honours) Social Sciences	3	DD315	route-required	Criminology route, dissertation. Choose another 60 credits from the stage 3 options list. Module worth 60 credits.	https://www.open.ac.uk/courses/sociology/degrees/ba-social-sciences-r23/
+R23	BA (Honours) Social Sciences	3	DA333	route-required	Philosophy route. Choose another 60 credits from the stage 3 options list. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/sociology/degrees/ba-social-sciences-r23/
+R23	BA (Honours) Social Sciences	3	D328	route-required	Sociology route, dissertation. Choose another 60 credits from the stage 3 options list. Module worth 60 credits.	https://www.open.ac.uk/courses/sociology/degrees/ba-social-sciences-r23/
+Q83	BSc (Honours) Social Psychology	2	DE200	required	Module worth 60 credits.	https://www.open.ac.uk/courses/social-sciences/degrees/bsc-social-psychology-q83/
+Q83	BSc (Honours) Social Psychology	3	DE300	required	Module worth 60 credits.	https://www.open.ac.uk/courses/social-sciences/degrees/bsc-social-psychology-q83/
+R45	BA (Honours) Religion, Philosophy and Ethics	3	DA333	required	Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/philosophy/degrees/ba-religion-philosophy-ethics-r45/
+Q84	BSc (Honours) Psychology with Counselling	2	DE200	required	Module worth 60 credits.	https://www.open.ac.uk/courses/social-sciences/degrees/bsc-psychology-with-counselling-q84/
+Q84	BSc (Honours) Psychology with Counselling	3	DE300	required	Module worth 60 credits.	https://www.open.ac.uk/courses/social-sciences/degrees/bsc-psychology-with-counselling-q84/
+Q07	BSc (Honours) Psychology	2	DE200	required	Module worth 60 credits.	https://www.open.ac.uk/courses/psychology/degrees/bsc-psychology-q07/
+Q07	BSc (Honours) Psychology	3	DE300	required	Module worth 60 credits.	https://www.open.ac.uk/courses/psychology/degrees/bsc-psychology-q07/
+Q45	BA (Honours) Politics, Philosophy and Economics	3	DA333	choice	Group 1. Choose two subjects, one module per subject. Philosophy. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/politics/degrees/ba-politics-philosophy-economics-q45/
+R51	BSc (Honours) Physics	1	S287	route-choice	Advanced start. Group 1. Choose one. Further selections allowed in group 2. Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/physics/degrees/bsc-physics-r51/
+Q43	BA (Honours) Philosophy and Psychological Studies	3	DA333	required	Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-philosophy-and-psychological-studies-q43/
+QD	BA/BSc (Honours) Open degree	1	TM111	example	Computing example. Pair with 60 other credits at this stage. Module worth 30 credits.	https://www.open.ac.uk/courses/combined-studies/degrees/open-degree-qd/
+QD	BA/BSc (Honours) Open degree	2	E238	example	Sport example. Pair with 60 other credits at this stage. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/combined-studies/degrees/open-degree-qd/
+R39	BSc (Honours) Nursing	1	KYN102	required	Module worth 60 credits.	https://www.open.ac.uk/courses/nursing-healthcare/degrees/bsc-nursing-r39/
+R39	BSc (Honours) Nursing	1	KYN104	required	Module worth 60 credits.	https://www.open.ac.uk/courses/nursing-healthcare/degrees/bsc-nursing-r39/
+R39	BSc (Honours) Nursing	2	KYN210	required	Module worth 60 credits.	https://www.open.ac.uk/courses/nursing-healthcare/degrees/bsc-nursing-r39/
+R39	BSc (Honours) Nursing	2	KYN211	required	Module worth 60 credits.	https://www.open.ac.uk/courses/nursing-healthcare/degrees/bsc-nursing-r39/
+R39	BSc (Honours) Nursing	3	KYN325	required	Module worth 60 credits.	https://www.open.ac.uk/courses/nursing-healthcare/degrees/bsc-nursing-r39/
+R39	BSc (Honours) Nursing	3	KYN326	choice	Group 1. Choose one. Module worth 60 credits.	https://www.open.ac.uk/courses/nursing-healthcare/degrees/bsc-nursing-r39/
+R39	BSc (Honours) Nursing	3	KYN327	choice	Group 1. Choose one. Module worth 60 credits.	https://www.open.ac.uk/courses/nursing-healthcare/degrees/bsc-nursing-r39/
+R39	BSc (Honours) Nursing	3	KYN328	choice	Group 1. Choose one. Module worth 60 credits.	https://www.open.ac.uk/courses/nursing-healthcare/degrees/bsc-nursing-r39/
+R39	BSc (Honours) Nursing	3	KYN329	choice	Group 1. Choose one. Module worth 60 credits.	https://www.open.ac.uk/courses/nursing-healthcare/degrees/bsc-nursing-r39/
+Q64	BSc (Honours) Natural Sciences	2	S287	route-required	Astronomy and planetary science. Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/biology/degrees/bsc-natural-sciences-q64/
+Q64	BSc (Honours) Natural Sciences	3	SK322	route-choice	Broad science. Group 1. Choose 60 credits. Further selections allowed in group 2. Module worth 30 credits.	https://www.open.ac.uk/courses/biology/degrees/bsc-natural-sciences-q64/
+Q64	BSc (Honours) Natural Sciences	3	SK322	route-choice	Biology. Group 1. Choose one. Module worth 30 credits.	https://www.open.ac.uk/courses/biology/degrees/bsc-natural-sciences-q64/
+Q64	BSc (Honours) Natural Sciences	3	SK322	route-choice	Chemistry. Group 1. Choose one. Module worth 30 credits.	https://www.open.ac.uk/courses/biology/degrees/bsc-natural-sciences-q64/
+R25	BA (Honours) Music	3	A346	required	Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-music-r25/
+R25	BA (Honours) Music	3	CTLU302	required	Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-music-r25/
+Q36	BSc (Honours) Mathematics and Statistics	2	M272	required	Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/maths/degrees/bsc-mathematics-and-statistics-q36/
+R84	BA (Honours) Marketing and Business Management	1	B129	choice	Group 1. Choose one. Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/marketing/degrees/ba-marketing-business-management-r84/
+R81	Bachelor of Laws (Honours) (LLB)	3	W360	route-choice	Academic Law Degree route. Group 1. Choose three. Module worth 30 credits.	https://www.open.ac.uk/courses/criminology/degrees/bachelor-of-laws-llb-r81/
+R81	Bachelor of Laws (Honours) (LLB)	3	W360	route-choice	Foundations of Legal Knowledge route. Group 1. Choose one. Module worth 30 credits.	https://www.open.ac.uk/courses/criminology/degrees/bachelor-of-laws-llb-r81/
+R81	Bachelor of Laws (Honours) (LLB)	3	W321	route-required	Solicitors Qualifying Examination route. Module worth 30 credits.	https://www.open.ac.uk/courses/criminology/degrees/bachelor-of-laws-llb-r81/
+R81	Bachelor of Laws (Honours) (LLB)	3	W322	route-required	Solicitors Qualifying Examination route. Module worth 30 credits.	https://www.open.ac.uk/courses/criminology/degrees/bachelor-of-laws-llb-r81/
+R81	Bachelor of Laws (Honours) (LLB)	3	W323	route-required	Solicitors Qualifying Examination route. Module worth 30 credits.	https://www.open.ac.uk/courses/criminology/degrees/bachelor-of-laws-llb-r81/
+R81	Bachelor of Laws (Honours) (LLB)	3	W360	route-choice	Solicitors Qualifying Examination route. Group 1. Choose one. Module worth 30 credits.	https://www.open.ac.uk/courses/criminology/degrees/bachelor-of-laws-llb-r81/
+Q01	BA (Honours) History	3	A345	choice	Group 2. Choose one here or another from the preceding group. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/history/degrees/ba-history-q01/
+Q71	BSc (Honours) Health Sciences	3	SK322	required	Module worth 30 credits.	https://www.open.ac.uk/courses/health-social-care/degrees/bsc-health-sciences-q71/
+R26	BA (Honours) Health and Social Care	3	KE324	choice	Group 1. Choose one. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/health-wellbeing/degrees/ba-health-social-care-r26/
+Q82	BSc (Honours) Forensic Psychology	2	DE200	required	Module worth 60 credits.	https://www.open.ac.uk/courses/psychology/degrees/bsc-forensic-psychology-q82/
+Q82	BSc (Honours) Forensic Psychology	3	DE300	required	Module worth 60 credits.	https://www.open.ac.uk/courses/psychology/degrees/bsc-forensic-psychology-q82/
+R90	BA (Honours) Film and Media	1	P101	required	Planned for October 2028. Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-film-media-r90/
+R90	BA (Honours) Film and Media	2	P200	required	Planned for October 2029. Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-film-media-r90/
+R90	BA (Honours) Film and Media	2	P201	required	Planned for October 2029. Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-film-media-r90/
+R90	BA (Honours) Film and Media	3	P300	required	Planned for October 2030. Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-film-media-r90/
+R90	BA (Honours) Film and Media	3	P350	required	Planned for October 2030. Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-film-media-r90/
+Q65	Bachelor of Engineering (Honours)	1	T176	required	Module worth 30 credits.	https://www.open.ac.uk/courses/design/degrees/bachelor-of-engineering-q65/
+Q65	Bachelor of Engineering (Honours)	2	T276	required	Module worth 30 credits.	https://www.open.ac.uk/courses/design/degrees/bachelor-of-engineering-q65/
+Q65	Bachelor of Engineering (Honours)	3	T452	required	Module worth 30 credits.	https://www.open.ac.uk/courses/design/degrees/bachelor-of-engineering-q65/
+Q15	BSc (Honours) Economics and Mathematical Sciences	1	B129	route-choice	Intensive start. Group 1. Choose one. Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/economics/degrees/bsc-economics-mathematical-sciences-q15/
+Q89	BA (Honours) Early Childhood	1	E120	required	Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/education/degrees/ba-early-childhood-q89/
+Q89	BA (Honours) Early Childhood	3	KE324	required	Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/education/degrees/ba-early-childhood-q89/
+Q61	BA/BSc (Honours) Design and Innovation	1	E120	route-choice	BA. Group 1. Choose one. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/engineering/degrees/ba-bsc-design-and-innovation-q61/
+Q61	BA/BSc (Honours) Design and Innovation	1	TM113	route-choice	BSc. Group 1. Choose 60 credits. Module worth 30 credits.	https://www.open.ac.uk/courses/engineering/degrees/ba-bsc-design-and-innovation-q61/
+Q61	BA/BSc (Honours) Design and Innovation	3	A346	route-choice	BA. Group 1. Choose 60 credits. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/engineering/degrees/ba-bsc-design-and-innovation-q61/
+Q61	BA/BSc (Honours) Design and Innovation	3	KE322	route-choice	BA. Group 1. Choose 60 credits. Module worth 60 credits.	https://www.open.ac.uk/courses/engineering/degrees/ba-bsc-design-and-innovation-q61/
+Q61	BA/BSc (Honours) Design and Innovation	3	KE324	route-choice	BA. Group 1. Choose 60 credits. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/engineering/degrees/ba-bsc-design-and-innovation-q61/
+Q61	BA/BSc (Honours) Design and Innovation	3	T452	route-choice	BSc. Group 1. Choose 60 credits. Module worth 30 credits.	https://www.open.ac.uk/courses/engineering/degrees/ba-bsc-design-and-innovation-q61/
+R63	Bachelor of Design (Honours)	3	T390	required	Planned for October 2028. Module worth 60 credits.	https://www.open.ac.uk/courses/design/degrees/bachelor-of-design-r63/
+R38	BSc (Honours) Data Science	1	TM113	required	Module worth 30 credits.	https://www.open.ac.uk/courses/statistics/degrees/bsc-data-science-r38/
+R38	BSc (Honours) Data Science	2	M272	required	Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/statistics/degrees/bsc-data-science-r38/
+R38	BSc (Honours) Data Science	3	TM358	required	Module worth 30 credits.	https://www.open.ac.uk/courses/statistics/degrees/bsc-data-science-r38/
+R60	BSc (Honours) Cyber Security	1	TM113	required	Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-cyber-security-r60/
+R60	BSc (Honours) Cyber Security	2	TM256	required	Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-cyber-security-r60/
+R60	BSc (Honours) Cyber Security	3	TM311	required	Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-cyber-security-r60/
+R60	BSc (Honours) Cyber Security	3	TM359	required	Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-cyber-security-r60/
+R60	BSc (Honours) Cyber Security	3	TM470	required	Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-cyber-security-r60/
+R46	BA (Honours) Criminology and Sociology	3	DD315	route-required	Criminology dissertation route. Module worth 60 credits.	https://www.open.ac.uk/courses/social-sciences/degrees/ba-criminology-and-sociology-r46/
+R46	BA (Honours) Criminology and Sociology	3	D328	route-required	Sociology dissertation route. Module worth 60 credits.	https://www.open.ac.uk/courses/social-sciences/degrees/ba-criminology-and-sociology-r46/
+R21	BA (Honours) Criminology	3	DD315	required	Module worth 60 credits.	https://www.open.ac.uk/courses/criminology/degrees/ba-criminology-r21/
+R62	BSc (Honours) Computing with Electronic Engineering	1	TM113	required	Module worth 30 credits.	https://www.open.ac.uk/courses/engineering/degrees/bsc-computing-and-electronic-engineering-r62/
+R62	BSc (Honours) Computing with Electronic Engineering	3	TM358	choice	Group 1. Choose two. Module worth 30 credits.	https://www.open.ac.uk/courses/engineering/degrees/bsc-computing-and-electronic-engineering-r62/
+R62	BSc (Honours) Computing with Electronic Engineering	3	TM470	choice	Group 2. Choose one. Module worth 30 credits.	https://www.open.ac.uk/courses/engineering/degrees/bsc-computing-and-electronic-engineering-r62/
+R62	BSc (Honours) Computing with Electronic Engineering	3	T452	choice	Group 2. Choose one. Module worth 30 credits.	https://www.open.ac.uk/courses/engineering/degrees/bsc-computing-and-electronic-engineering-r62/
+Q62	BSc (Honours) Computing and IT	1	TM113	required	Module worth 30 credits.	https://www.open.ac.uk/courses/artificial-intelligence/degrees/bsc-computing-and-it-q62/
+Q62	BSc (Honours) Computing and IT	2	TM256	route-choice	Broad route. Group 1. Choose two. Module worth 30 credits.	https://www.open.ac.uk/courses/artificial-intelligence/degrees/bsc-computing-and-it-q62/
+Q62	BSc (Honours) Computing and IT	3	TM358	route-choice	Broad route. Group 1. Choose three. Module worth 30 credits.	https://www.open.ac.uk/courses/artificial-intelligence/degrees/bsc-computing-and-it-q62/
+Q62	BSc (Honours) Computing and IT	3	TM359	route-choice	Broad route. Group 1. Choose three. Module worth 30 credits.	https://www.open.ac.uk/courses/artificial-intelligence/degrees/bsc-computing-and-it-q62/
+Q62	BSc (Honours) Computing and IT	3	TM470	route-required	Broad route. Module worth 30 credits.	https://www.open.ac.uk/courses/artificial-intelligence/degrees/bsc-computing-and-it-q62/
+Q62	BSc (Honours) Computing and IT	3	TM470	route-required	Communications and networking. Module worth 30 credits.	https://www.open.ac.uk/courses/artificial-intelligence/degrees/bsc-computing-and-it-q62/
+Q62	BSc (Honours) Computing and IT	3	TM470	route-required	Communications and software. Module worth 30 credits.	https://www.open.ac.uk/courses/artificial-intelligence/degrees/bsc-computing-and-it-q62/
+Q62	BSc (Honours) Computing and IT	3	TM358	route-choice	Software. Group 1. Choose one. Module worth 30 credits.	https://www.open.ac.uk/courses/artificial-intelligence/degrees/bsc-computing-and-it-q62/
+Q62	BSc (Honours) Computing and IT	3	TM470	route-required	Software. Module worth 30 credits.	https://www.open.ac.uk/courses/artificial-intelligence/degrees/bsc-computing-and-it-q62/
+Q67	BSc (Honours) Computing & IT and a second subject	1	TM113	required	Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-computing-it-second-subject-q67/
+Q67	BSc (Honours) Computing & IT and a second subject	2	M272	route-required	Statistics. Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-computing-it-second-subject-q67/
+Q67	BSc (Honours) Computing & IT and a second subject	3	TM470	required	Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-computing-it-second-subject-q67/
+R88	BSc (Honours) Computer Science with Artificial Intelligence	1	TM113	required	Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-computer-science-with-artificial-intelligence-r88/
+R88	BSc (Honours) Computer Science with Artificial Intelligence	2	TM253	required	Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-computer-science-with-artificial-intelligence-r88/
+R88	BSc (Honours) Computer Science with Artificial Intelligence	2	M272	required	Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-computer-science-with-artificial-intelligence-r88/
+R88	BSc (Honours) Computer Science with Artificial Intelligence	2	TM258	required	Planned for February 2028. Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-computer-science-with-artificial-intelligence-r88/
+R88	BSc (Honours) Computer Science with Artificial Intelligence	3	TM358	required	Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-computer-science-with-artificial-intelligence-r88/
+R88	BSc (Honours) Computer Science with Artificial Intelligence	3	TM343	required	Planned for October 2028. Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-computer-science-with-artificial-intelligence-r88/
+R88	BSc (Honours) Computer Science with Artificial Intelligence	3	TM342	required	Planned for February 2029. Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-computer-science-with-artificial-intelligence-r88/
+R88	BSc (Honours) Computer Science with Artificial Intelligence	3	TM470	required	Module worth 30 credits.	https://www.open.ac.uk/courses/computing-it/degrees/bsc-computer-science-with-artificial-intelligence-r88/
+Q85	BA (Honours) Classical Studies	3	A345	required	Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-classical-studies-q85/
+Q23	BA (Honours) Childhood and Youth Studies	3	KE324	choice	Group 1. Choose one. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/education/degrees/ba-childhood-and-youth-studies-q23/
+Q91	BA (Honours) Business Management	1	B129	route-choice	Broad study of business management route. Group 1. Choose 60 credits. Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/business-management/degrees/ba-business-management-q91/
+Q91	BA (Honours) Business Management	1	B129	route-required	Accounting route. Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/business-management/degrees/ba-business-management-q91/
+Q91	BA (Honours) Business Management	1	B129	route-choice	Innovation and enterprise route. Group 1. Choose 60 credits. Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/business-management/degrees/ba-business-management-q91/
+Q91	BA (Honours) Business Management	1	B129	route-choice	Leadership practice route. Group 1. Choose 60 credits. Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/business-management/degrees/ba-business-management-q91/
+Q91	BA (Honours) Business Management	2	BXI251	route-choice	Broad study of business management route. Group 1. Choose 60 credits. Module worth 30 credits.	https://www.open.ac.uk/courses/business-management/degrees/ba-business-management-q91/
+R87	BSc (Honours) Biomedical Sciences	2	S291	required	Module worth 60 credits.	https://www.open.ac.uk/courses/science/degrees/bsc-biomedical-sciences-r87/
+R87	BSc (Honours) Biomedical Sciences	3	SK322	required	Module worth 30 credits.	https://www.open.ac.uk/courses/science/degrees/bsc-biomedical-sciences-r87/
+R14	BA (Honours) Arts and Humanities	3	A345	route-choice	Classical studies. Group 1. Choose one. Specialist slot only. Choose 60 further credits. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-arts-humanities-r14/
+R14	BA (Honours) Arts and Humanities	3	A346	route-choice	Music. Group 1. Choose one. Specialist slot only. Choose 60 further credits. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-arts-humanities-r14/
+R14	BA (Honours) Arts and Humanities	3	CTLU302	route-choice	Music. Group 1. Choose one. Specialist slot only. Choose 60 further credits. Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-arts-humanities-r14/
+R14	BA (Honours) Arts and Humanities	3	DA333	route-required	Philosophy. Specialist slot only. Choose 60 further credits. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/arts/degrees/ba-arts-humanities-r14/
+R52	BSc (Honours) Accounting and Finance	1	B129	required	Planned for October 2027. Module worth 30 credits.	https://www.open.ac.uk/courses/accounting/degrees/bsc-accounting-finance-r52/
+R52	BSc (Honours) Accounting and Finance	2	BXI250	required	Module worth 30 credits.	https://www.open.ac.uk/courses/accounting/degrees/bsc-accounting-finance-r52/
+R52	BSc (Honours) Accounting and Finance	2	BXI251	required	Module worth 30 credits.	https://www.open.ac.uk/courses/accounting/degrees/bsc-accounting-finance-r52/
+R52	BSc (Honours) Accounting and Finance	2	B252	required	Module worth 30 credits.	https://www.open.ac.uk/courses/accounting/degrees/bsc-accounting-finance-r52/
+R52	BSc (Honours) Accounting and Finance	2	B253	required	Module worth 30 credits.	https://www.open.ac.uk/courses/accounting/degrees/bsc-accounting-finance-r52/
+R52	BSc (Honours) Accounting and Finance	3	B350	required	Module worth 30 credits.	https://www.open.ac.uk/courses/accounting/degrees/bsc-accounting-finance-r52/
+R52	BSc (Honours) Accounting and Finance	3	B352	required	Module worth 30 credits.	https://www.open.ac.uk/courses/accounting/degrees/bsc-accounting-finance-r52/
+R61	BA (Honours) Social Work (Northern Ireland)	2	K246	required	Planned for February 2028. Module worth 60 credits.	https://www.open.ac.uk/courses/social-work/degrees/ba-social-work-northern-ireland-r61/
+R61	BA (Honours) Social Work (Northern Ireland)	2	K273	required	Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/social-work/degrees/ba-social-work-northern-ireland-r61/
+R61	BA (Honours) Social Work (Northern Ireland)	3	KE324	choice	Group 1. Choose one. Planned for October 2027. Module worth 60 credits.	https://www.open.ac.uk/courses/social-work/degrees/ba-social-work-northern-ireland-r61/
+R61	BA (Honours) Social Work (Northern Ireland)	3	K355	required	Module worth 60 credits.	https://www.open.ac.uk/courses/social-work/degrees/ba-social-work-northern-ireland-r61/
+F45	MA in Art History	Part 2	A846	required	Complete after A845. Planned for Sept 2027.	https://www.open.ac.uk/postgraduate/qualifications/f45/
+F55	MA in Childhood and Youth	Module 2	EE809	required	Study in order. E808 → EE809 → E822. Planned for October 2027.	https://www.open.ac.uk/postgraduate/qualifications/f55/
+F70	Masters degree in Education	Second module	EE848	option	Choose one 60-credit module. This sets the dissertation specialism for the master’s degree. Planned for October 2027.	https://www.open.ac.uk/postgraduate/qualifications/f70/
+F25	Master of Laws (LLM)	Core	W812	required	Complete W811 and W812 and W813 for this qualification. Planned for November 2027.	https://www.open.ac.uk/postgraduate/qualifications/f25/
+F25	Master of Laws (LLM)	Core	W813	required	Complete W811 and W812 and W813 for this qualification. Planned for November 2028.	https://www.open.ac.uk/postgraduate/qualifications/f25/
+H06	MBA (Master of Business Administration)	Core	B808	required	All four modules are required across routes. Planned for November 2028.	https://www.open.ac.uk/postgraduate/qualifications/h06/
+H06	MBA (Master of Business Administration)	Core	B809	required	All four modules are required across routes. Planned for May 2029.	https://www.open.ac.uk/postgraduate/qualifications/h06/
+L06	Postgraduate Diploma in Business Administration	Core	B808	required	Study all three for 90 credits. Planned for November 2028.	https://www.open.ac.uk/postgraduate/qualifications/l06/
+E93	Postgraduate Diploma in Childhood and Youth Studies	Core	EE809	required	Complete E808 and EE809 for this qualification. Planned for October 2027.	https://www.open.ac.uk/postgraduate/qualifications/e93/
+L02	Postgraduate Diploma in Law	Core	W812	required	Complete W811 and W812 for this qualification. Planned for November 2027.	https://www.open.ac.uk/postgraduate/qualifications/l02/
+E88	Postgraduate Diploma in Professional Studies in Education	Second module	EE848	option	Choose one 60-credit module. This sets the dissertation specialism for the master’s degree. Planned for October 2027.	https://www.open.ac.uk/postgraduate/qualifications/e88/
+C90	Postgraduate Certificate in Mathematics	Options	M829	option	Choose 30 credits, including any unused core choices. No start date listed on this qualification page.	https://www.open.ac.uk/postgraduate/qualifications/c90/
+K36	Postgraduate Certificate in Education in Wales	Year 1, salaried route	EE306	required	Take EE306 then EE806 on this route.	https://www.open.ac.uk/postgraduate/qualifications/k36/
+K36	Postgraduate Certificate in Education in Wales	Year 1, part-time self-funded route	EEXP306	required	Take EEXP306 then EEXP806 on this route.	https://www.open.ac.uk/postgraduate/qualifications/k36/
+M04	Master of Engineering	Stage 1	T176	required	All four modules are required.	https://www.open.ac.uk/courses/engineering/degrees/integrated-master-of-engineering-m04/
+M04	Master of Engineering	Stage 2	T276	required	These three modules are required across routes.	https://www.open.ac.uk/courses/engineering/degrees/integrated-master-of-engineering-m04/
+M04	Master of Engineering	Stage 4	T460	required	Complete the individual project on every route.	https://www.open.ac.uk/courses/engineering/degrees/integrated-master-of-engineering-m04/
+M06	Master of Physics	Stage 1, advanced start	S287	option	Choose two modules including S284 or S287 or both. Planned for October 2027.	https://www.open.ac.uk/courses/science/degrees/integrated-master-of-physics-m06/
